@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://dasdnogxhvaux"
+path="res://.godot/imported/GP.map-6defa9671064ad1ce63e44a33bc0043e.tres"
+
+[deps]
+
+source_file="res://Trenchbroom/maps/GP.map"
+dest_files=["res://.godot/imported/GP.map-6defa9671064ad1ce63e44a33bc0043e.tres"]
+
+[params]
+
