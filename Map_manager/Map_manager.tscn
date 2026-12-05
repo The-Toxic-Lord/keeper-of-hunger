@@ -1,0 +1,114 @@
+[gd_scene format=3 uid="uid://c7okl30ua17wv"]
+
+[ext_resource type="PackedScene" uid="uid://bthy28se118du" path="res://Char_controller/Player.tscn" id="1_2ckh6"]
+[ext_resource type="Script" uid="uid://bclhvjwvy467y" path="res://Map_manager/map_manager.gd" id="1_udo0b"]
+[ext_resource type="PackedScene" uid="uid://cssij6tbx3gjh" path="res://Blender/Pole/pole_light.tscn" id="4_lfklc"]
+[ext_resource type="PackedScene" uid="uid://58iqrk54j8ok" path="res://Map_manager/map_pre.tscn" id="4_udo0b"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2ea6k"]
+
+[sub_resource type="Sky" id="Sky_eaa6k"]
+sky_material = SubResource("ProceduralSkyMaterial_2ea6k")
+
+[sub_resource type="Environment" id="Environment_ehygg"]
+background_mode = 2
+sky = SubResource("Sky_eaa6k")
+ambient_light_source = 3
+ambient_light_sky_contribution = 0.0
+tonemap_mode = 4
+glow_enabled = true
+fog_mode = 1
+fog_density = 1.0
+fog_sky_affect = 0.5
+fog_depth_begin = 5.0
+fog_depth_end = 60.0
+
+[sub_resource type="Gradient" id="Gradient_ehygg"]
+offsets = PackedFloat32Array(0, 0.5046729, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0.8504673, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_ehygg"]
+gradient = SubResource("Gradient_ehygg")
+
+[sub_resource type="Curve" id="Curve_h1fgi"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.112500004, 1), -1.4446223, -1.4446223, 0, 0, Vector2(0.9750001, 0.49438208), 0.43146077, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_eaa6k"]
+curve = SubResource("Curve_h1fgi")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_01oan"]
+emission_shape = 3
+emission_box_extents = Vector3(25, 1, 25)
+direction = Vector3(0, -1, 0)
+initial_velocity_min = 3.0
+initial_velocity_max = 6.0
+gravity = Vector3(0, -1, 0)
+damping_max = 4.0
+scale_min = 0.5
+scale_curve = SubResource("CurveTexture_eaa6k")
+color = Color(0.9340804, 0.9340805, 0.93408036, 1)
+color_ramp = SubResource("GradientTexture1D_ehygg")
+collision_mode = 2
+
+[sub_resource type="Gradient" id="Gradient_eaa6k"]
+offsets = PackedFloat32Array(0.27522936, 0.7385321)
+colors = PackedColorArray(1, 1, 1, 1, 0.30588236, 0.30588236, 0.30588236, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_h1fgi"]
+gradient = SubResource("Gradient_eaa6k")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ehygg"]
+transparency = 1
+shading_mode = 0
+albedo_texture = SubResource("GradientTexture2D_h1fgi")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_eaa6k"]
+material = SubResource("StandardMaterial3D_ehygg")
+size = Vector2(0.25, 0.25)
+
+[node name="Map_manager" type="Node3D" unique_id=1434210154 node_paths=PackedStringArray("player")]
+script = ExtResource("1_udo0b")
+player = NodePath("Node3D")
+
+[node name="map_pre" parent="." unique_id=579535958 instance=ExtResource("4_udo0b")]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=586952497]
+transform = Transform3D(1, 0, 0, 0, 0.03730905, 0.9993038, 0, -0.9993038, 0.03730905, 0, -11.685249, 0)
+visible = false
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1134999923]
+environment = SubResource("Environment_ehygg")
+
+[node name="Node3D" parent="." unique_id=1427418035 instance=ExtResource("1_2ckh6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2833738, 0, -0.005133748)
+walk_speed = 4.0
+crouch_speed = 2.0
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="Node3D" unique_id=869849748]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 15, 0)
+amount = 5000
+lifetime = 3.5
+visibility_aabb = AABB(-33.94666, -50.713654, -34.86191, 68.8593, 51.9545, 69.81949)
+trail_lifetime = 4.31
+process_material = SubResource("ParticleProcessMaterial_01oan")
+draw_pass_1 = SubResource("QuadMesh_eaa6k")
+
+[node name="GPUParticlesCollisionHeightField3D" type="GPUParticlesCollisionHeightField3D" parent="Node3D" unique_id=305679331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.44136143, 0)
+size = Vector3(30, 20, 30)
+
+[node name="Car" type="CSGBox3D" parent="." unique_id=930932195]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.186539, 1.7987945, 0)
+visible = false
+size = Vector3(3.5, 1, 2)
+
+[node name="Pole_light2" parent="." unique_id=304096687 instance=ExtResource("4_lfklc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.99334, -9.536743e-07, -3.1770687)
