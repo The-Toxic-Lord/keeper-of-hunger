@@ -23,7 +23,9 @@ Pickup models
 
 Map generator
 
-
+Models:
+	Camera
+	
 
 
 

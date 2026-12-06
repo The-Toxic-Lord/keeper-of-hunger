@@ -6,6 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://58iqrk54j8ok" path="res://Map_manager/map_pre.tscn" id="4_udo0b"]
 [ext_resource type="PackedScene" uid="uid://43eytpqorapd" path="res://Blender/Cable/Cable.glb" id="5_lfklc"]
 [ext_resource type="Script" uid="uid://uw1645yc2v2c" path="res://Blender/Cable/Cable.gd" id="6_cmg7n"]
+[ext_resource type="Script" uid="uid://dro2f01p58h1c" path="res://Map_manager/weather_manager.gd" id="7_cmg7n"]
+[ext_resource type="PackedScene" uid="uid://dg14eqoc6iie6" path="res://Blender/Pole/Pole.glb" id="8_na4nf"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2ea6k"]
 
@@ -15,9 +17,8 @@ sky_material = SubResource("ProceduralSkyMaterial_2ea6k")
 [sub_resource type="Environment" id="Environment_ehygg"]
 background_mode = 2
 sky = SubResource("Sky_eaa6k")
-ambient_light_source = 2
+ambient_light_source = 3
 ambient_light_color = Color(0.14406255, 0.14406255, 0.14406255, 1)
-ambient_light_sky_contribution = 0.0
 ambient_light_energy = 0.5
 tonemap_mode = 4
 glow_enabled = true
@@ -82,16 +83,41 @@ size = Vector2(0.25, 0.25)
 script = ExtResource("1_udo0b")
 player = NodePath("Node3D")
 
+[node name="Managers" type="Node" parent="." unique_id=763085953]
+
+[node name="Weather_manager" type="Node" parent="Managers" unique_id=738163743]
+unique_name_in_owner = true
+script = ExtResource("7_cmg7n")
+cable_param_sets = Dictionary[String, Dictionary]({
+"medium": {
+"deform": 25.0,
+"wind": Vector2(-10, 0.3)
+},
+"small": {
+"deform": 20.0,
+"wind": Vector2(-5, 0)
+},
+"still": {
+"deform": 20.0,
+"wind": Vector2(0, 0)
+},
+"strong": {
+"deform": 30.0,
+"wind": Vector2(-10, 0.6)
+}
+})
+
 [node name="map_pre" parent="." unique_id=579535958 instance=ExtResource("4_udo0b")]
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=586952497]
-transform = Transform3D(1, 0, 0, 0, 0.03730905, 0.9993038, 0, -0.9993038, 0.03730905, 0, -11.685249, 0)
+transform = Transform3D(1, 0, 0, 0, -0.69276756, 0.72116095, 0, -0.72116095, -0.69276756, 0, -11.685249, 0)
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1134999923]
 environment = SubResource("Environment_ehygg")
 
 [node name="Node3D" parent="." unique_id=1427418035 instance=ExtResource("1_2ckh6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2833738, 0, -0.005133748)
+visible = false
 walk_speed = 4.0
 crouch_speed = 2.0
 
@@ -114,6 +140,7 @@ visible = false
 size = Vector3(3.5, 1, 2)
 
 [node name="Pole_holder" type="Node3D" parent="." unique_id=957632248]
+unique_name_in_owner = true
 
 [node name="Pole_light_01" parent="Pole_holder" unique_id=304096687 instance=ExtResource("4_lfklc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.993, 0, -3)
@@ -130,4 +157,11 @@ script = ExtResource("6_cmg7n")
 
 [node name="Cable2" parent="Pole_holder" unique_id=1499743274 instance=ExtResource("5_lfklc")]
 transform = Transform3D(-2.1855694e-08, 0, 30, 0, 1, 0, -0.5, 0, -1.3113416e-06, 119.993, 7.317, -3)
+script = ExtResource("6_cmg7n")
+
+[node name="Pole" parent="Pole_holder" unique_id=21488742 instance=ExtResource("8_na4nf")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6, 0, 0)
+
+[node name="Cable3" parent="Pole_holder" unique_id=505052072 instance=ExtResource("5_lfklc")]
+transform = Transform3D(-0.039229527, 0, 17.944511, 0, 1, 0, -0.49845865, 0, -1.4122629, 12, 7.317, -1.577)
 script = ExtResource("6_cmg7n")

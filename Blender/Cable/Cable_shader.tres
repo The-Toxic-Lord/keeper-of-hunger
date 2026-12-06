@@ -69,6 +69,12 @@ operator = 2
 
 [sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_5o1tl"]
 
+[sub_resource type="VisualShaderNodeFloatParameter" id="VisualShaderNodeFloatParameter_qfcm3"]
+parameter_name = "Time_shift"
+default_value_enabled = true
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_pp452"]
+
 [sub_resource type="VisualShaderNodeVectorDecompose" id="VisualShaderNodeVectorDecompose_nlspj"]
 
 [sub_resource type="VisualShaderNodeFloatParameter" id="VisualShaderNodeFloatParameter_5me6l"]
@@ -120,7 +126,7 @@ nodes/vertex/20/position = Vector2(-1400, 340)
 nodes/vertex/21/node = SubResource("VisualShaderNodeVec2Parameter_nlspj")
 nodes/vertex/21/position = Vector2(-1000, 1120)
 nodes/vertex/22/node = SubResource("VisualShaderNodeInput_kqll5")
-nodes/vertex/22/position = Vector2(-820, 1500)
+nodes/vertex/22/position = Vector2(-1120, 1500)
 nodes/vertex/26/node = SubResource("VisualShaderNodeVectorDecompose_xsrhm")
 nodes/vertex/26/position = Vector2(-580, 1200)
 nodes/vertex/27/node = SubResource("VisualShaderNodeFloatFunc_nlspj")
@@ -137,7 +143,11 @@ nodes/vertex/32/node = SubResource("VisualShaderNodeVectorOp_5ywtb")
 nodes/vertex/32/position = Vector2(540, 1200)
 nodes/vertex/33/node = SubResource("VisualShaderNodeVectorOp_5o1tl")
 nodes/vertex/33/position = Vector2(1577.8031, 312.4645)
-nodes/vertex/connections = PackedInt32Array(2, 0, 4, 0, 9, 0, 10, 1, 10, 0, 11, 0, 11, 0, 12, 0, 12, 0, 13, 0, 6, 0, 13, 1, 14, 0, 15, 0, 15, 0, 16, 0, 15, 1, 17, 0, 17, 0, 16, 1, 4, 2, 19, 0, 19, 0, 10, 0, 3, 0, 20, 0, 20, 0, 19, 1, 3, 0, 9, 1, 8, 0, 9, 0, 22, 0, 27, 0, 21, 0, 26, 0, 31, 0, 32, 0, 16, 0, 33, 0, 32, 0, 33, 1, 33, 0, 0, 0, 26, 0, 29, 1, 26, 1, 30, 1, 11, 0, 29, 0, 11, 0, 30, 0, 29, 0, 31, 0, 30, 0, 31, 2, 27, 0, 28, 0, 28, 0, 32, 1, 15, 2, 16, 2, 13, 0, 17, 1)
+nodes/vertex/34/node = SubResource("VisualShaderNodeFloatParameter_qfcm3")
+nodes/vertex/34/position = Vector2(-1120, 1620)
+nodes/vertex/35/node = SubResource("VisualShaderNodeFloatOp_pp452")
+nodes/vertex/35/position = Vector2(-680, 1440)
+nodes/vertex/connections = PackedInt32Array(2, 0, 4, 0, 9, 0, 10, 1, 10, 0, 11, 0, 11, 0, 12, 0, 12, 0, 13, 0, 6, 0, 13, 1, 14, 0, 15, 0, 15, 0, 16, 0, 15, 1, 17, 0, 17, 0, 16, 1, 4, 2, 19, 0, 19, 0, 10, 0, 3, 0, 20, 0, 20, 0, 19, 1, 3, 0, 9, 1, 8, 0, 9, 0, 21, 0, 26, 0, 31, 0, 32, 0, 16, 0, 33, 0, 32, 0, 33, 1, 33, 0, 0, 0, 26, 0, 29, 1, 26, 1, 30, 1, 11, 0, 29, 0, 11, 0, 30, 0, 29, 0, 31, 0, 30, 0, 31, 2, 27, 0, 28, 0, 28, 0, 32, 1, 15, 2, 16, 2, 13, 0, 17, 1, 34, 0, 35, 0, 22, 0, 35, 1, 35, 0, 27, 0)
 nodes/fragment/2/node = SubResource("VisualShaderNodeColorConstant_nlspj")
 nodes/fragment/2/position = Vector2(14.857034, 163.49802)
 nodes/fragment/connections = PackedInt32Array(2, 0, 0, 0)

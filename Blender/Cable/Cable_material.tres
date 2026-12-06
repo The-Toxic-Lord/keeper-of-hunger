@@ -7,5 +7,5 @@ resource_local_to_scene = true
 render_priority = 0
 shader = ExtResource("1_t0c0q")
 shader_parameter/Cable_length = 2.0
-shader_parameter/power = 30.0
+shader_parameter/power = 20.0
 shader_parameter/wind = Vector2(0, 0)
