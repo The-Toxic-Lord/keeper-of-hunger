@@ -4,6 +4,8 @@
 [ext_resource type="Script" uid="uid://bclhvjwvy467y" path="res://Map_manager/map_manager.gd" id="1_udo0b"]
 [ext_resource type="PackedScene" uid="uid://cssij6tbx3gjh" path="res://Blender/Pole/pole_light.tscn" id="4_lfklc"]
 [ext_resource type="PackedScene" uid="uid://58iqrk54j8ok" path="res://Map_manager/map_pre.tscn" id="4_udo0b"]
+[ext_resource type="PackedScene" uid="uid://43eytpqorapd" path="res://Blender/Cable/Cable.glb" id="5_lfklc"]
+[ext_resource type="Script" uid="uid://uw1645yc2v2c" path="res://Blender/Cable/Cable.gd" id="6_cmg7n"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2ea6k"]
 
@@ -13,11 +15,14 @@ sky_material = SubResource("ProceduralSkyMaterial_2ea6k")
 [sub_resource type="Environment" id="Environment_ehygg"]
 background_mode = 2
 sky = SubResource("Sky_eaa6k")
-ambient_light_source = 3
+ambient_light_source = 2
+ambient_light_color = Color(0.14406255, 0.14406255, 0.14406255, 1)
 ambient_light_sky_contribution = 0.0
+ambient_light_energy = 0.5
 tonemap_mode = 4
 glow_enabled = true
 fog_mode = 1
+fog_light_color = Color(0, 0, 0, 1)
 fog_density = 1.0
 fog_sky_affect = 0.5
 fog_depth_begin = 5.0
@@ -62,7 +67,6 @@ fill_from = Vector2(0.5, 0.5)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ehygg"]
 transparency = 1
-shading_mode = 0
 albedo_texture = SubResource("GradientTexture2D_h1fgi")
 billboard_mode = 3
 billboard_keep_scale = true
@@ -82,7 +86,6 @@ player = NodePath("Node3D")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=586952497]
 transform = Transform3D(1, 0, 0, 0, 0.03730905, 0.9993038, 0, -0.9993038, 0.03730905, 0, -11.685249, 0)
-visible = false
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1134999923]
 environment = SubResource("Environment_ehygg")
@@ -94,7 +97,7 @@ crouch_speed = 2.0
 
 [node name="GPUParticles3D" type="GPUParticles3D" parent="Node3D" unique_id=869849748]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 15, 0)
-amount = 5000
+amount = 50000
 lifetime = 3.5
 visibility_aabb = AABB(-33.94666, -50.713654, -34.86191, 68.8593, 51.9545, 69.81949)
 trail_lifetime = 4.31
@@ -110,5 +113,21 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.186539, 1.7987945, 0)
 visible = false
 size = Vector3(3.5, 1, 2)
 
-[node name="Pole_light2" parent="." unique_id=304096687 instance=ExtResource("4_lfklc")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.99334, -9.536743e-07, -3.1770687)
+[node name="Pole_holder" type="Node3D" parent="." unique_id=957632248]
+
+[node name="Pole_light_01" parent="Pole_holder" unique_id=304096687 instance=ExtResource("4_lfklc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.993, 0, -3)
+
+[node name="Pole_light_02" parent="Pole_holder" unique_id=189772328 instance=ExtResource("4_lfklc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 90, 0, -3)
+
+[node name="Pole_light_03" parent="Pole_holder" unique_id=3124649 instance=ExtResource("4_lfklc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 150, 0, -3)
+
+[node name="Cable" parent="Pole_holder" unique_id=342094768 instance=ExtResource("5_lfklc")]
+transform = Transform3D(-2.1855694e-08, 0, 30, 0, 1, 0, -0.5, 0, -1.3113416e-06, 59.993, 7.317, -3)
+script = ExtResource("6_cmg7n")
+
+[node name="Cable2" parent="Pole_holder" unique_id=1499743274 instance=ExtResource("5_lfklc")]
+transform = Transform3D(-2.1855694e-08, 0, 30, 0, 1, 0, -0.5, 0, -1.3113416e-06, 119.993, 7.317, -3)
+script = ExtResource("6_cmg7n")

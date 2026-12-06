@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bfxfhj5bqsel1"]
+
+[ext_resource type="Shader" uid="uid://d4axb3c05yev8" path="res://Blender/Cable/Cable_shader.tres" id="1_t0c0q"]
+
+[resource]
+resource_local_to_scene = true
+render_priority = 0
+shader = ExtResource("1_t0c0q")
+shader_parameter/Cable_length = 2.0
+shader_parameter/power = 30.0
+shader_parameter/wind = Vector2(0, 0)

@@ -7,6 +7,8 @@ Coprpses models
 Car models
 Houses
 Fences
+	plots fence
+	main fence
 Sfx
 
 Player UI
