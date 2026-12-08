@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Fence_data" format=3 uid="uid://dqmujjk2x7gdm"]
+
+[ext_resource type="ArrayMesh" uid="uid://717nf7kpd4r4" path="res://Blender/LowPolyFenceBundle/Fence.tres" id="1_s7ut1"]
+[ext_resource type="Script" uid="uid://deb4ic046yony" path="res://Map_manager/Fence_generator/Fence_data.gd" id="2_4tbuo"]
+[ext_resource type="ArrayMesh" uid="uid://c14qn5jbl0kai" path="res://Blender/LowPolyFenceBundle/Pole.tres" id="2_vo8wp"]
+
+[resource]
+script = ExtResource("2_4tbuo")
+skip_sides = Array[int]([0, 2])
+mesh = ExtResource("1_s7ut1")
+mesh_length = 4.0
+mesh_collision = Vector3(4, 1.5, 0.05)
+plot_size = Vector2(28, 40)
+gates_pos = Array[Vector3]([Vector3(0, 0.59618723, 0), Vector3(0, 0, -20)])
+gates_size = Array[Vector3]([Vector3(1, 1, 1), Vector3(1, 1, 1)])
+gates_q = Array[Quaternion]([Quaternion(0, 0, 0, 1), Quaternion(0, 0, 0, 1)])
+pole_mesh = ExtResource("2_vo8wp")

@@ -39,6 +39,7 @@ func load_fences():
 			else:
 				fence_data = fences_data.pick_random()
 			var new_fence : Fence_generator = fence_gen.duplicate(true).instantiate()
+			new_fence.debug = false
 			fence_holder.add_child(new_fence)
 			new_fence.global_position = child.global_position
 			await get_tree().process_frame

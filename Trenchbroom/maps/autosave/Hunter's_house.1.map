@@ -1,0 +1,27 @@
+// Game: Keeper_Of_Hunger
+// Format: Valve
+// entity 0
+{
+"mapversion" "220"
+"wad" ""
+"classname" "worldspawn"
+"_tb_mod" "Trenchbroom"
+// brush 0
+{
+( -608 352 -16 ) ( -608 353 -16 ) ( -608 352 -15 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 544 -480 -16 ) ( 544 -480 -15 ) ( 545 -480 -16 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 544 352 -16 ) ( 545 352 -16 ) ( 544 353 -16 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 672 480 16 ) ( 672 481 16 ) ( 673 480 16 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 672 480 16 ) ( 673 480 16 ) ( 672 480 17 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 672 480 16 ) ( 672 480 17 ) ( 672 481 16 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 1
+{
+( -192 -160 0 ) ( -192 -159 0 ) ( -192 -160 1 ) tamal_PSX_Horror_Textures/Wood/wood_planks_rotten_64 [ 0 -1 0 96 ] [ 0 0 -1 0 ] 0 1 1
+( -128 -160 0 ) ( -128 -160 1 ) ( -127 -160 0 ) tamal_PSX_Horror_Textures/Wood/wood_planks_rotten_64 [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( -128 -160 0 ) ( -127 -160 0 ) ( -128 -159 0 ) tamal_PSX_Horror_Textures/Wood/wood_planks_rotten_64 [ -1 0 0 0 ] [ 0 -1 0 96 ] 90 1 1
+( 512 352 32 ) ( 512 353 32 ) ( 513 352 32 ) tamal_PSX_Horror_Textures/Wood/wood_planks_rotten_64 [ 1 0 0 0 ] [ 0 -1 0 96 ] 90 1 1
+( 512 352 32 ) ( 513 352 32 ) ( 512 352 33 ) tamal_PSX_Horror_Textures/Wood/wood_planks_rotten_64 [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 512 352 32 ) ( 512 352 33 ) ( 512 353 32 ) tamal_PSX_Horror_Textures/Wood/wood_planks_rotten_64 [ 0 1 0 -96 ] [ 0 0 -1 0 ] 90 1 1
+}
+}

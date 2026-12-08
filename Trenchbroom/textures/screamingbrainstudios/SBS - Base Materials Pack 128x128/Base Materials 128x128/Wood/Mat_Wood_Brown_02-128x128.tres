@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cbtsi4tttvc77"]
+
+[ext_resource type="Texture2D" uid="uid://ddc148t2mc4mh" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Base Materials Pack 128x128/Base Materials 128x128/Wood/Mat_Wood_Brown_02-128x128.png" id="1_4x33f"]
+
+[resource]
+albedo_texture = ExtResource("1_4x33f")
+metallic_specular = 0.0
+texture_filter = 2

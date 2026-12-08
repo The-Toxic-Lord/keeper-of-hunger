@@ -40,7 +40,7 @@ Map generator:
 	generation algorithm
 
 
-
+fix crouch
 
 
 

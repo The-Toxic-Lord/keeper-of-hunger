@@ -10,6 +10,7 @@ class_name Fence_generator
 @export var mesh_length := 2.0
 @export var plot_size := Vector2(30, 40)
 @export var plot_offset := Vector2(0, 0)
+@export var skip_sides : Array[int] = []
 
 @export var gate_nodes : Array[Area3D] = []
 @onready var pos_node: Node3D = %node_pos
@@ -19,12 +20,16 @@ var fence_finished := false
 
 @export var debug := false
 func _ready() -> void:
+	var multi := MultiMeshInstance3D.new()
+	add_child(multi)
 	if debug:
 		start(gate_data)
+	elif !Engine.is_editor_hint():
+		$Camera3D.queue_free()
 
 func start(_gate_data : Fence_data = null) -> void:
-	if gate_data:
-		await set_data()
+	if _gate_data:
+		await set_data(_gate_data)
 	else:
 		await set_data(Fence_data.new())
 	await get_tree().process_frame
@@ -33,21 +38,28 @@ func start(_gate_data : Fence_data = null) -> void:
 		gate_nodes.append(child)
 	await make_multi()
 	fence_finished = true
+	 
+	if _gate_data.pole_mesh:
+		make_multi_poles(_gate_data.pole_mesh)
 
 @export var mesh_collision := Vector3(2, 2, 0.05)
 @onready var fence_collision: StaticBody3D = %Fence_collision
 
 @export_tool_button("load_gates") var gate_load_bt = set_data
 func set_data(_gate_data : Fence_data = gate_data):
+	var multimesh : MultiMesh = multi_mesh_instance_3d.multimesh
+	multimesh.mesh = _gate_data.mesh
 	for child : Area3D in %Gates_holder.get_children():
+		if Engine.is_editor_hint():
+			break
 		child.queue_free()
 	for i in _gate_data.gates_pos.size():
 		await make_gate_node(_gate_data.gates_pos[i], _gate_data.gates_size[i], _gate_data.gates_q[i])
 	for prop_name in export_props:
 		set(prop_name, _gate_data.get(prop_name))
 
-@export var export_props : Array[String] = [
-	"mesh", "mesh_length", "plot_offset", "plot_size"
+var export_props : Array[String] = [
+	"mesh", "mesh_length", "plot_offset", "plot_size", "mesh_collision", "skip_sides"
 ]
 @export_tool_button("bake_gates") var gate_bt = bake_data
 @export var gate_data : Fence_data
@@ -72,7 +84,7 @@ func make_multi():
 	var transforms : Array[Transform3D] = []
 	
 	for i in 4:
-		if gate_data.skip_sides.has(i):
+		if skip_sides.has(i):
 			continue
 		transforms.append_array(await make_wall(i, area))
 	
@@ -183,6 +195,34 @@ func make_gate_node(pos : Vector3, size : Vector3, q : Quaternion):
 	gate_node.position = pos
 	gate_col.shape.size = size
 	gate_node.quaternion = q
+
+func make_multi_poles(pole_mesh : Mesh):
+	var multi := MultiMeshInstance3D.new()
+	add_child(multi)
+	var multimesh := MultiMesh.new()
+	multimesh.transform_format = MultiMesh.TRANSFORM_3D
+	multimesh.mesh = pole_mesh
+	multi.multimesh = multimesh
+	
+	var fence_multimesh : MultiMesh = multi_mesh_instance_3d.multimesh
+	
+	var pos : Array[Vector3] = []
+	for i in fence_multimesh.instance_count:
+		var fence_tr : Transform3D = fence_multimesh.get_instance_transform(i)
+		pos_node.transform = fence_tr
+		var fence_pos := fence_tr.origin
+		var pole_pos := fence_pos + Vector3(mesh_length/2, 0, 0).rotated(Vector3.UP, pos_node.rotation.y)
+		if !pos.has(pole_pos):
+			pos.append(pole_pos)
+		pole_pos = fence_pos - Vector3(mesh_length/2, 0, 0).rotated(Vector3.UP, pos_node.rotation.y)
+		if !pos.has(pole_pos):
+			pos.append(pole_pos)
+	multimesh.instance_count = pos.size()
+	for i in pos.size():
+		multimesh.set_instance_transform(i, Transform3D(Basis.IDENTITY, pos[i]))
+	
+
+
 
 
 
