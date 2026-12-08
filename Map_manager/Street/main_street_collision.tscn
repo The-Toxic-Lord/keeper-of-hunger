@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://fpwjs2rk5exr"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_tbq6t"]
+points = PackedVector3Array(1.25, -0.25, 7.5, 1.25, -1, 7.5, 0.75, -0.25, 7.5, 0.75, -1, 7.5, 1.25, -0.25, -7.5, 1.25, -1, -7.5, 0.75, -0.25, -7.5, 0.75, -1, -7.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_flg36"]
+points = PackedVector3Array(3, 0, 7.5, 3, -1, 7.5, 1.5, 0, 7.5, 1.25, -1, 7.5, 1.25, -0.24999994, 7.5, 3, 0, -7.5, 3, -1, -7.5, 1.5, 0, -7.5, 1.25, -1, -7.5, 1.25, -0.24999994, -7.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_07xmr"]
+points = PackedVector3Array(0.75, -0.25000003, 7.5, 0.75, -1, 7.5, 0.49999997, 0, 7.5, -0.49999997, 0, 7.5, -0.75, -1, 7.5, -0.75, -0.25000003, 7.5, 0.75, -0.25000003, -7.5, 0.75, -1, -7.5, 0.49999997, 0, -7.5, -0.49999997, 0, -7.5, -0.75, -1, -7.5, -0.75, -0.25000003, -7.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_fo6i1"]
+points = PackedVector3Array(-0.75, -0.25, 7.5, -0.75, -1, 7.5, -1.25, -0.25, 7.5, -1.25, -1, 7.5, -0.75, -0.25, -7.5, -0.75, -1, -7.5, -1.25, -0.25, -7.5, -1.25, -1, -7.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_b4wh0"]
+points = PackedVector3Array(-1.25, -0.24999994, 7.5, -1.25, -1, 7.5, -1.5, 0, 7.5, -3, 0, 7.5, -3, -1, 7.5, -1.25, -0.24999994, -7.5, -1.25, -1, -7.5, -1.5, 0, -7.5, -3, 0, -7.5, -3, -1, -7.5)
+
+[node name="Street" type="Node3D" unique_id=2056640127]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="entity_0_brush_0_collision_shape" type="CollisionShape3D" parent="." unique_id=1912410971]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("ConvexPolygonShape3D_tbq6t")
+
+[node name="entity_0_brush_1_collision_shape" type="CollisionShape3D" parent="." unique_id=592965758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("ConvexPolygonShape3D_flg36")
+
+[node name="entity_0_brush_2_collision_shape" type="CollisionShape3D" parent="." unique_id=971938929]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("ConvexPolygonShape3D_07xmr")
+
+[node name="entity_0_brush_3_collision_shape" type="CollisionShape3D" parent="." unique_id=1975721501]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("ConvexPolygonShape3D_fo6i1")
+
+[node name="entity_0_brush_4_collision_shape" type="CollisionShape3D" parent="." unique_id=1544426372]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("ConvexPolygonShape3D_b4wh0")

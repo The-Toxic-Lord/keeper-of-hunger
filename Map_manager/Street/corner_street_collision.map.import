@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bq0y64x4yokp0"
+path="res://.godot/imported/corner_street_collision.map-4382130bceb8325d98deeca33e9538db.tres"
+
+[deps]
+
+source_file="res://Map_manager/Street/corner_street_collision.map"
+dest_files=["res://.godot/imported/corner_street_collision.map-4382130bceb8325d98deeca33e9538db.tres"]
+
+[params]
+

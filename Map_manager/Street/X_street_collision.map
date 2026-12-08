@@ -1,0 +1,290 @@
+// Game: Keeper_Of_Hunger
+// Format: Valve
+// entity 0
+{
+"mapversion" "220"
+"wad" ""
+"classname" "worldspawn"
+"_tb_mod" "Trenchbroom"
+// brush 0
+{
+( 96 -128 -32 ) ( 96 -126 -32 ) ( 96 -128 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -0.5 0 0 ] [ 0 0 -0.5 0 ] 270 1 1
+( 96 24 0 ) ( 224 24 -32 ) ( 96 24 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -88 ] [ 0 0 -1 0 ] 180 1 1
+( 96 -128 -32 ) ( 98 -128 -32 ) ( 96 -126 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 0 0 48 ] [ 0 -0.5 0 0 ] 270 1 1
+( 352 128 -8 ) ( 352 130 -8 ) ( 354 128 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 0 0 -127.62512 ] [ 0 -0.5 0 -63.99994 ] 90 0.37500003 0.75
+( 96 40 0 ) ( 96 40 -32 ) ( 224 40 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 88 ] [ 0 0 -1 0 ] 180 1 1
+( 576 128 32 ) ( 576 128 34 ) ( 576 130 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 0.5 0 0 ] [ 0 0 -0.5 0 ] 0 1 1
+}
+// brush 1
+{
+( 96 -128 -32 ) ( 96 -126 -32 ) ( 96 -128 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -0.5 0 0 ] [ 0 0 -0.5 0 ] 270 1 1
+( 96 40 0 ) ( 224 40 -32 ) ( 96 40 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -88 ] [ 0 0 -1 0 ] 180 1 1
+( 96 40 -8 ) ( 96 48 0 ) ( 224 48 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -88 ] [ 0 -0.7071067811865476 -0.7071067811865476 0 ] 180 1 1
+( 96 -128 -32 ) ( 98 -128 -32 ) ( 96 -126 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 0 0 48 ] [ 0 -0.5 0 0 ] 270 1 1
+( 352 128 0 ) ( 352 130 0 ) ( 354 128 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 0 0 0 ] [ 0 -0.5 0 63.999996 ] 180 0.375 0.75
+( 352 96 32 ) ( 354 96 32 ) ( 352 96 34 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 0 0 48 ] [ 0 0 -0.5 0 ] 180 1 1
+( 576 128 32 ) ( 576 128 34 ) ( 576 130 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 0.5 0 0 ] [ 0 0 -0.5 0 ] 0 1 1
+}
+// brush 2
+{
+( 96 -128 -32 ) ( 96 -126 -32 ) ( 96 -128 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -0.5 0 0 ] [ 0 0 -0.5 0 ] 270 1 1
+( 576 -24 0 ) ( 704 -24 -32 ) ( 576 -24 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -88 ] [ 0 0 -1 0 ] 180 1 1
+( 576 -24 -8 ) ( 576 -16 0 ) ( 704 -16 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -88 ] [ 0 -0.7071067811865476 -0.7071067811865476 0 ] 180 1 1
+( 96 -128 -32 ) ( 98 -128 -32 ) ( 96 -126 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 0 0 48 ] [ 0 -0.5 0 0 ] 270 1 1
+( 352 128 0 ) ( 352 130 0 ) ( 354 128 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 0 0 0 ] [ 0 -0.5 0 64 ] 180 0.375 0.75
+( 96 24 -8 ) ( 224 16 0 ) ( 96 16 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -91.62421 ] [ 0 -0.7071067811865476 0.7071067811865476 64 ] 180 0.6213606 0.75
+( 96 24 0 ) ( 96 24 -32 ) ( 224 24 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 88 ] [ 0 0 -1 0 ] 180 1 1
+( 576 128 32 ) ( 576 128 34 ) ( 576 130 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 0.5 0 0 ] [ 0 0 -0.5 0 ] 0 1 1
+}
+// brush 3
+{
+( 96 -128 -32 ) ( 96 -126 -32 ) ( 96 -128 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -0.5 0 0 ] [ 0 0 -0.5 0 ] 270 1 1
+( 576 -40 0 ) ( 704 -40 -32 ) ( 576 -40 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -88 ] [ 0 0 -1 0 ] 180 1 1
+( 96 -128 -32 ) ( 98 -128 -32 ) ( 96 -126 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 0 0 48 ] [ 0 -0.5 0 0 ] 270 1 1
+( 576 -24 -8 ) ( 704 -40 -8 ) ( 576 -40 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -4.371139006309477e-08 0.999999999999999 0 64.37488 ] [ 0.999999999999999 4.371139006309477e-08 0 -127.99988 ] 90 0.375 0.7500001
+( 576 -24 0 ) ( 576 -24 -32 ) ( 704 -24 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 88 ] [ 0 0 -1 0 ] 180 1 1
+( 576 128 32 ) ( 576 128 34 ) ( 576 130 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 0.5 0 0 ] [ 0 0 -0.5 0 ] 0 1 1
+}
+// brush 4
+{
+( 96 -128 -32 ) ( 96 -126 -32 ) ( 96 -128 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -0.5 0 0 ] [ 0 0 -0.5 0 ] 270 1 1
+( 96 -96 -32 ) ( 96 -96 -30 ) ( 98 -96 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 0 0 -48 ] [ 0 0 -0.5 0 ] 180 1 1
+( 96 -128 -32 ) ( 98 -128 -32 ) ( 96 -126 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 0 0 48 ] [ 0 -0.5 0 0 ] 270 1 1
+( 352 128 0 ) ( 352 130 0 ) ( 354 128 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 0 0 0 ] [ 0 -0.5 0 64 ] 180 0.37499997 0.75
+( 576 -48 0 ) ( 576 -40 -8 ) ( 704 -40 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -91.62421 ] [ 0 -0.7071067811865476 0.7071067811865476 63.999996 ] 180 0.6213606 0.75
+( 576 -40 0 ) ( 576 -40 -32 ) ( 704 -40 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 88 ] [ 0 0 -1 0 ] 180 1 1
+( 576 128 32 ) ( 576 128 34 ) ( 576 130 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 0.5 0 0 ] [ 0 0 -0.5 0 ] 0 1 1
+}
+// brush 5
+{
+( -40 96 0 ) ( -40 96 -32 ) ( -40 224 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -2.83276944882399e-16 -1 0 88 ] [ 0 0 -1 0 ] 0 1 1
+( 128 96 -32 ) ( 126 96 -32 ) ( 128 96 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 -1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 90 1 1
+( 128 96 -32 ) ( 128 98 -32 ) ( 126 96 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.416384724411995e-16 -0.5 0 48 ] [ 0.5 -1.416384724411995e-16 0 0 ] 180 1 1
+( -128 352 -8 ) ( -130 352 -8 ) ( -128 354 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.416384724411995e-16 0.5 0 0.37490845 ] [ 0.5 -1.416384724411995e-16 0 -63.999985 ] 180 0.37500003 0.75
+( -128 576 32 ) ( -128 576 34 ) ( -130 576 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 180 1 1
+( -24 96 0 ) ( -24 224 -32 ) ( -24 96 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 2.83276944882399e-16 1 0 -88 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 6
+{
+( -96 352 32 ) ( -96 354 32 ) ( -96 352 34 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.416384724411995e-16 -0.5 0 48 ] [ 0 0 -0.5 0 ] 0 1 1
+( 128 96 -32 ) ( 126 96 -32 ) ( 128 96 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 -1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 90 1 1
+( 128 96 -32 ) ( 128 98 -32 ) ( 126 96 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.416384724411995e-16 -0.5 0 48 ] [ 0.5 -1.416384724411995e-16 0 0 ] 180 1 1
+( -128 352 0 ) ( -130 352 0 ) ( -128 354 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.416384724411995e-16 0.5 0 0 ] [ 0.5 -1.416384724411995e-16 0 -63.999992 ] 270 0.375 0.75
+( -128 576 32 ) ( -128 576 34 ) ( -130 576 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 180 1 1
+( -40 96 -8 ) ( -48 96 0 ) ( -48 224 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 2.83276944882399e-16 1 0 -88 ] [ 0.7071067811865476 -2.003070486801522e-16 -0.7071067811865476 0 ] 289.4712 1 1
+( -40 96 0 ) ( -40 224 -32 ) ( -40 96 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 2.83276944882399e-16 1 0 -88 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 7
+{
+( -24 96 0 ) ( -24 96 -32 ) ( -24 224 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -2.83276944882399e-16 -1 0 88 ] [ 0 0 -1 0 ] 0 1 1
+( -24 96 -8 ) ( -16 224 0 ) ( -16 96 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 2.83276944882399e-16 1 0 36.375793 ] [ 0.7071067811865476 -2.003070486801522e-16 0.7071067811865476 -63.999992 ] 289.4712 0.6213606 0.75
+( 128 96 -32 ) ( 126 96 -32 ) ( 128 96 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 -1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 90 1 1
+( 128 96 -32 ) ( 128 98 -32 ) ( 126 96 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.416384724411995e-16 -0.5 0 48 ] [ 0.5 -1.416384724411995e-16 0 0 ] 180 1 1
+( -128 352 0 ) ( -130 352 0 ) ( -128 354 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.416384724411995e-16 0.5 0 0 ] [ 0.5 -1.416384724411995e-16 0 -64 ] 270 0.375 0.75
+( -128 576 32 ) ( -128 576 34 ) ( -130 576 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 180 1 1
+( 24 576 -8 ) ( 16 576 0 ) ( 16 704 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 2.83276944882399e-16 1 0 -88 ] [ 0.7071067811865476 -2.003070486801522e-16 -0.7071067811865476 0 ] 289.4712 1 1
+( 24 576 0 ) ( 24 704 -32 ) ( 24 576 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 2.83276944882399e-16 1 0 -88 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 8
+{
+( 24 576 0 ) ( 24 576 -32 ) ( 24 704 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -2.83276944882399e-16 -1 0 88 ] [ 0 0 -1 0 ] 0 1 1
+( 128 96 -32 ) ( 126 96 -32 ) ( 128 96 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 -1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 90 1 1
+( 128 96 -32 ) ( 128 98 -32 ) ( 126 96 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.416384724411995e-16 -0.5 0 48 ] [ 0.5 -1.416384724411995e-16 0 0 ] 180 1 1
+( 24 576 -8 ) ( 40 704 -8 ) ( 40 576 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.999999999999999 -4.371138977981782e-08 0 64.37488 ] [ -4.371138977981782e-08 0.999999999999999 0 0 ] 180 0.375 0.7500001
+( -128 576 32 ) ( -128 576 34 ) ( -130 576 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 180 1 1
+( 40 576 0 ) ( 40 704 -32 ) ( 40 576 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 2.83276944882399e-16 1 0 -88 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 9
+{
+( 40 576 0 ) ( 40 576 -32 ) ( 40 704 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -2.83276944882399e-16 -1 0 88 ] [ 0 0 -1 0 ] 0 1 1
+( 48 576 0 ) ( 40 576 -8 ) ( 40 704 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 2.83276944882399e-16 1 0 36.375793 ] [ 0.7071067811865476 -2.003070486801522e-16 0.7071067811865476 -64.00003 ] 289.4712 0.6213606 0.75
+( 128 96 -32 ) ( 126 96 -32 ) ( 128 96 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 -1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 90 1 1
+( 128 96 -32 ) ( 128 98 -32 ) ( 126 96 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.416384724411995e-16 -0.5 0 48 ] [ 0.5 -1.416384724411995e-16 0 0 ] 180 1 1
+( -128 352 0 ) ( -130 352 0 ) ( -128 354 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.416384724411995e-16 0.5 0 0 ] [ 0.5 -1.416384724411995e-16 0 -64 ] 270 0.37499997 0.75
+( -128 576 32 ) ( -128 576 34 ) ( -130 576 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 180 1 1
+( 96 96 -32 ) ( 96 96 -30 ) ( 96 98 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.416384724411995e-16 0.5 0 -48 ] [ 0 0 -0.5 0 ] 0 1 1
+}
+// brush 10
+{
+( -96 -96 -32 ) ( -96 -95 -32 ) ( -96 -96 -31 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 80 -96 -32 ) ( 80 -96 -31 ) ( 81 -96 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -64 ] [ 0 0 -1 0 ] 90 1 1
+( 80 -96 -32 ) ( 81 -96 -32 ) ( 80 -95 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 64 ] [ 0 -1 0 0 ] 90 1 1
+( -8 -96 -8 ) ( 8 32 -8 ) ( 8 -96 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -64 ] [ 0 -1 0 0 ] 270 1 1
+( 96 96 -16 ) ( 97 96 -16 ) ( 96 96 -15 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 64 ] [ 0 0 -1 0 ] 90 1 1
+( 96 96 -16 ) ( 96 96 -15 ) ( 96 97 -16 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 11
+{
+( -40 -576 0 ) ( -40 -576 -32 ) ( -40 -448 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -2.83276944882399e-16 -1 0 -72 ] [ 0 0 -1 0 ] 0 1 1
+( 128 -576 -32 ) ( 126 -576 -32 ) ( 128 -576 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 -1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 90 1 1
+( 128 -576 -32 ) ( 128 -574 -32 ) ( 126 -576 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.416384724411995e-16 -0.5 0 -32 ] [ 0.5 -1.416384724411995e-16 0 0 ] 180 1 1
+( -128 -320 -8 ) ( -130 -320 -8 ) ( -128 -318 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.416384724411995e-16 0.5 0 0.3748474 ] [ 0.5 -1.416384724411995e-16 0 -63.999985 ] 180 0.37500003 0.75
+( -128 -96 32 ) ( -128 -96 34 ) ( -130 -96 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 180 1 1
+( -24 -576 0 ) ( -24 -448 -32 ) ( -24 -576 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 2.83276944882399e-16 1 0 72 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 12
+{
+( -96 -320 32 ) ( -96 -318 32 ) ( -96 -320 34 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.416384724411995e-16 -0.5 0 -32 ] [ 0 0 -0.5 0 ] 0 1 1
+( 128 -576 -32 ) ( 126 -576 -32 ) ( 128 -576 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 -1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 90 1 1
+( 128 -576 -32 ) ( 128 -574 -32 ) ( 126 -576 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.416384724411995e-16 -0.5 0 -32 ] [ 0.5 -1.416384724411995e-16 0 0 ] 180 1 1
+( -128 -320 0 ) ( -130 -320 0 ) ( -128 -318 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.416384724411995e-16 0.5 0 0 ] [ 0.5 -1.416384724411995e-16 0 -64 ] 270 0.375 0.75
+( -128 -96 32 ) ( -128 -96 34 ) ( -130 -96 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 180 1 1
+( -40 -576 -8 ) ( -48 -576 0 ) ( -48 -448 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 2.83276944882399e-16 1 0 72 ] [ 0.7071067811865476 -2.003070486801522e-16 -0.7071067811865476 0 ] 289.4712 1 1
+( -40 -576 0 ) ( -40 -448 -32 ) ( -40 -576 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 2.83276944882399e-16 1 0 72 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 13
+{
+( -24 -576 0 ) ( -24 -576 -32 ) ( -24 -448 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -2.83276944882399e-16 -1 0 -72 ] [ 0 0 -1 0 ] 0 1 1
+( -24 -576 -8 ) ( -16 -448 0 ) ( -16 -576 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 2.83276944882399e-16 1 0 -34.126648 ] [ 0.7071067811865476 -2.003070486801522e-16 0.7071067811865476 -63.999992 ] 289.4712 0.6213606 0.75
+( 128 -576 -32 ) ( 126 -576 -32 ) ( 128 -576 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 -1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 90 1 1
+( 128 -576 -32 ) ( 128 -574 -32 ) ( 126 -576 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.416384724411995e-16 -0.5 0 -32 ] [ 0.5 -1.416384724411995e-16 0 0 ] 180 1 1
+( -128 -320 0 ) ( -130 -320 0 ) ( -128 -318 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.416384724411995e-16 0.5 0 0 ] [ 0.5 -1.416384724411995e-16 0 -63.999996 ] 270 0.375 0.75
+( -128 -96 32 ) ( -128 -96 34 ) ( -130 -96 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 180 1 1
+( 24 -96 -8 ) ( 16 -96 0 ) ( 16 32 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 2.83276944882399e-16 1 0 72 ] [ 0.7071067811865476 -2.003070486801522e-16 -0.7071067811865476 0 ] 289.4712 1 1
+( 24 -96 0 ) ( 24 32 -32 ) ( 24 -96 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 2.83276944882399e-16 1 0 72 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 14
+{
+( 24 -96 0 ) ( 24 -96 -32 ) ( 24 32 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -2.83276944882399e-16 -1 0 -72 ] [ 0 0 -1 0 ] 0 1 1
+( 128 -576 -32 ) ( 126 -576 -32 ) ( 128 -576 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 -1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 90 1 1
+( 128 -576 -32 ) ( 128 -574 -32 ) ( 126 -576 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.416384724411995e-16 -0.5 0 -32 ] [ 0.5 -1.416384724411995e-16 0 0 ] 180 1 1
+( 24 -96 -8 ) ( 40 32 -8 ) ( 40 -96 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.999999999999999 -4.371138977981782e-08 0 -63.6252 ] [ -4.371138977981782e-08 0.999999999999999 0 0 ] 180 0.375 0.7500001
+( -128 -96 32 ) ( -128 -96 34 ) ( -130 -96 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 180 1 1
+( 40 -96 0 ) ( 40 32 -32 ) ( 40 -96 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 2.83276944882399e-16 1 0 72 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 15
+{
+( 40 -96 0 ) ( 40 -96 -32 ) ( 40 32 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -2.83276944882399e-16 -1 0 -72 ] [ 0 0 -1 0 ] 0 1 1
+( 48 -96 0 ) ( 40 -96 -8 ) ( 40 32 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 2.83276944882399e-16 1 0 -34.126648 ] [ 0.7071067811865476 -2.003070486801522e-16 0.7071067811865476 -64.00004 ] 289.4712 0.6213606 0.75
+( 128 -576 -32 ) ( 126 -576 -32 ) ( 128 -576 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 -1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 90 1 1
+( 128 -576 -32 ) ( 128 -574 -32 ) ( 126 -576 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.416384724411995e-16 -0.5 0 -32 ] [ 0.5 -1.416384724411995e-16 0 0 ] 180 1 1
+( -128 -320 0 ) ( -130 -320 0 ) ( -128 -318 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.416384724411995e-16 0.5 0 0 ] [ 0.5 -1.416384724411995e-16 0 -64 ] 270 0.37499997 0.75
+( -128 -96 32 ) ( -128 -96 34 ) ( -130 -96 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 1.416384724411995e-16 0 0 ] [ 0 0 -0.5 0 ] 180 1 1
+( 96 -576 -32 ) ( 96 -576 -30 ) ( 96 -574 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.416384724411995e-16 0.5 0 32 ] [ 0 0 -0.5 0 ] 0 1 1
+}
+// brush 16
+{
+( 48 72 0 ) ( 40 72 -8 ) ( 40 96 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.4249763676324467e-08 -0.9999999999621128 1.4477086196507116e-08 0 ] [ -0.4999999990847355 -1.2629031154176573e-10 -0.5000000009531514 24 ] 161.22333 1 1
+( 48 72 0 ) ( 72 48 0 ) ( 72 40 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.2570787221093984 -0.6285393610547283 0.6285393610547283 -19.30023 ] [ -0.3333333333333292 -0.3333333333333292 -0.6666666666666708 40 ] 152.0398 1 1
+( 72 48 0 ) ( 96 48 0 ) ( 96 40 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 1.2576745200831851e-17 2.7755575615628914e-17 -64 ] [ -2.7755575615628914e-17 -0.5000000000000003 -0.49999999999999944 24 ] 288.77667 1 1
+( 96 40 -8 ) ( 96 96 -8 ) ( 40 96 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 64 ] [ 0 -1 0 0 ] 90 1 1
+( 48 96 0 ) ( 96 96 0 ) ( 96 48 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -64 ] [ 0 -1 0 0 ] 270 1 1
+( 96 96 -8 ) ( 96 96 0 ) ( 48 96 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 64 ] [ 0 0 -1 0 ] 90 1 1
+( 96 48 0 ) ( 96 96 0 ) ( 96 96 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 17
+{
+( 40 -96 -8 ) ( 40 -72 -8 ) ( 48 -96 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.7112027467127112e-16 -1 2.7755575615628914e-17 -64 ] [ -0.5000000000000003 1.1960408555168047e-16 -0.49999999999999944 24 ] 38.247894 1 1
+( 72 -48 0 ) ( 48 -72 0 ) ( 72 -40 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.6285393610547285 -1.2570787221093982 0.6285393610547283 -19.300232 ] [ -0.33333333333332915 0.33333333333332926 -0.6666666666666708 39.999996 ] 92.039795 1 1
+( 96 -96 -8 ) ( 40 -96 -8 ) ( 96 -96 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 -1.8369701987210297e-16 0 0 ] [ 0 0 -1 -8 ] 90 1 1
+( 96 -40 -8 ) ( 72 -40 -8 ) ( 96 -96 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.8369701987210297e-16 1 0 80 ] [ -1 1.8369701987210297e-16 0 0 ] 180 1 1
+( 96 -96 0 ) ( 48 -96 0 ) ( 96 -48 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.8369701987210297e-16 -1 0 -80 ] [ -1 1.8369701987210297e-16 0 0 ] 0 1 1
+( 96 -48 0 ) ( 72 -48 0 ) ( 96 -40 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.9999999999621128 1.4249763860021487e-08 1.4477086196507116e-08 0 ] [ -1.2629021969325598e-10 0.4999999990847355 -0.5000000009531514 24 ] 231.75208 1 1
+( 96 -96 0 ) ( 96 -48 0 ) ( 96 -96 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.8369701987210297e-16 1 0 80 ] [ 0 0 -1 -8 ] 270 1 1
+}
+// brush 18
+{
+( -16 64 0 ) ( -24 56 -8 ) ( -24 96 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.8369701987210297e-16 1 0 80 ] [ -0.5000000000000006 9.184850993605158e-17 -0.4999999999999995 -16 ] 109.47119 1 1
+( 16 64 0 ) ( 24 56 -8 ) ( -24 56 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.9725059753937905 0.24228429961854717 -0.10481416957170984 -15.066289 ] [ -0.2550542114350776 -0.6199341287944995 -1.1553369187238403 -96.405075 ] 57.92914 1 1
+( 24 56 -8 ) ( 24 96 -8 ) ( -24 96 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.8369701987210297e-16 1.1666666666666667 0 64 ] [ -1 2.143131898507868e-16 0 0 ] 90 1 1
+( -16 96 0 ) ( 16 96 0 ) ( 16 64 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.8369701987210297e-16 -1 0 -80 ] [ -1 1.8369701987210297e-16 0 0 ] 0 1 1
+( -24 96 -8 ) ( 24 96 -8 ) ( 16 96 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 64 ] [ 0 0 -1 0 ] 90 1 1
+( 16 96 0 ) ( 24 96 -8 ) ( 24 56 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.8938107923902798 0.8249579113843202 0.5204027699828153 85.261444 ] [ 0.3679803276031076 0.3333333333333291 -0.6320196723968924 -37.88769 ] 158.15338 1 1
+}
+// brush 19
+{
+( -16 -96 0 ) ( -24 -96 -8 ) ( -24 -56 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.8369701987210297e-16 1 0 80 ] [ -0.5000000000000006 9.184850993605158e-17 -0.4999999999999995 -16 ] 109.47119 1 1
+( 16 -96 0 ) ( 24 -96 -8 ) ( -24 -96 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -64 ] [ 0 0 -1 0 ] 90 1 1
+( 24 -96 -8 ) ( 24 -56 -8 ) ( -24 -56 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 80 ] [ 0 -1 0 0 ] 270 1 1
+( -16 -64 0 ) ( 16 -64 0 ) ( 16 -96 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -80 ] [ 0 -1 0 0 ] 270 1 1
+( -24 -56 -8 ) ( 24 -56 -8 ) ( 16 -64 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.009998550934648 -0.0003021946883341453 0.04969055998490629 -79.85937 ] [ -0.0891537458339471 0.6871259052954669 -0.7586428238742683 34.549595 ] 302.48062 1 1
+( 16 -64 0 ) ( 24 -56 -8 ) ( 24 -96 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 2.546038419526549e-16 0.9999999999999999 1.5265566588595902e-16 72 ] [ 0.5000000000000007 -9.184850993605161e-17 -0.4999999999999992 -8 ] 244.6354 1 1
+}
+// brush 20
+{
+( 56 -24 -8 ) ( 64 16 0 ) ( 64 -16 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 1 0 0 ] [ -0.5000000000000004 0 -0.4999999999999995 0 ] 90 1 1
+( 96 -16 0 ) ( 56 -24 -8 ) ( 64 -16 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.8249579113843203 0.8938107923902797 0.5204027699828153 85.261444 ] [ 0.33333333333332904 -0.36798032760310767 -0.6320196723968924 -37.88769 ] 89.27722 1 1
+( 96 24 -8 ) ( 56 -24 -8 ) ( 96 -24 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.8 0 0 -19.2 ] [ 0 -1 0 0 ] 270 1 1
+( 96 16 0 ) ( 64 -16 0 ) ( 64 16 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 96 24 -8 ) ( 64 16 0 ) ( 56 24 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.9999999999999999 7.090682208055199e-17 1.5265566588595902e-16 72 ] [ 0 0.5000000000000007 -0.4999999999999992 -7.999999 ] 135.16418 1 1
+( 96 24 -8 ) ( 96 -16 0 ) ( 96 16 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 21
+{
+( -576 -128 -32 ) ( -576 -126 -32 ) ( -576 -128 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -0.5 0 0 ] [ 0 0 -0.5 0 ] 270 1 1
+( -576 24 0 ) ( -448 24 -32 ) ( -576 24 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 72 ] [ 0 0 -1 0 ] 180 1 1
+( -576 -128 -32 ) ( -574 -128 -32 ) ( -576 -126 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 0 0 -32 ] [ 0 -0.5 0 0 ] 270 1 1
+( -320 128 -8 ) ( -320 130 -8 ) ( -318 128 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 0 0 0.3748169 ] [ 0 -0.5 0 -63.99994 ] 90 0.37500003 0.75
+( -576 40 0 ) ( -576 40 -32 ) ( -448 40 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 -72 ] [ 0 0 -1 0 ] 180 1 1
+( -96 128 32 ) ( -96 128 34 ) ( -96 130 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 0.5 0 0 ] [ 0 0 -0.5 0 ] 0 1 1
+}
+// brush 22
+{
+( -576 -128 -32 ) ( -576 -126 -32 ) ( -576 -128 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -0.5 0 0 ] [ 0 0 -0.5 0 ] 270 1 1
+( -576 40 0 ) ( -448 40 -32 ) ( -576 40 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 72 ] [ 0 0 -1 0 ] 180 1 1
+( -576 40 -8 ) ( -576 48 0 ) ( -448 48 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 72 ] [ 0 -0.7071067811865476 -0.7071067811865476 0 ] 180 1 1
+( -576 -128 -32 ) ( -574 -128 -32 ) ( -576 -126 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 0 0 -32 ] [ 0 -0.5 0 0 ] 270 1 1
+( -320 128 0 ) ( -320 130 0 ) ( -318 128 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 0 0 0 ] [ 0 -0.5 0 64 ] 180 0.375 0.75
+( -320 96 32 ) ( -318 96 32 ) ( -320 96 34 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 0 0 -32 ] [ 0 0 -0.5 0 ] 180 1 1
+( -96 128 32 ) ( -96 128 34 ) ( -96 130 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 0.5 0 0 ] [ 0 0 -0.5 0 ] 0 1 1
+}
+// brush 23
+{
+( -576 -128 -32 ) ( -576 -126 -32 ) ( -576 -128 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -0.5 0 0 ] [ 0 0 -0.5 0 ] 270 1 1
+( -96 -24 0 ) ( 32 -24 -32 ) ( -96 -24 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 72 ] [ 0 0 -1 0 ] 180 1 1
+( -96 -24 -8 ) ( -96 -16 0 ) ( 32 -16 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 72 ] [ 0 -0.7071067811865476 -0.7071067811865476 0 ] 180 1 1
+( -576 -128 -32 ) ( -574 -128 -32 ) ( -576 -126 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 0 0 -32 ] [ 0 -0.5 0 0 ] 270 1 1
+( -320 128 0 ) ( -320 130 0 ) ( -318 128 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 0 0 0 ] [ 0 -0.5 0 63.999996 ] 180 0.375 0.75
+( -576 24 -8 ) ( -448 16 0 ) ( -576 16 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -34.126648 ] [ 0 -0.7071067811865476 0.7071067811865476 64 ] 180 0.6213606 0.75
+( -576 24 0 ) ( -576 24 -32 ) ( -448 24 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 -72 ] [ 0 0 -1 0 ] 180 1 1
+( -96 128 32 ) ( -96 128 34 ) ( -96 130 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 0.5 0 0 ] [ 0 0 -0.5 0 ] 0 1 1
+}
+// brush 24
+{
+( -576 -128 -32 ) ( -576 -126 -32 ) ( -576 -128 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -0.5 0 0 ] [ 0 0 -0.5 0 ] 270 1 1
+( -96 -40 0 ) ( 32 -40 -32 ) ( -96 -40 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 72 ] [ 0 0 -1 0 ] 180 1 1
+( -576 -128 -32 ) ( -574 -128 -32 ) ( -576 -126 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 0 0 -32 ] [ 0 -0.5 0 0 ] 270 1 1
+( -96 -24 -8 ) ( 32 -40 -8 ) ( -96 -40 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -4.371139006309477e-08 0.999999999999999 0 64.3748 ] [ 0.999999999999999 4.371139006309477e-08 0 0 ] 90 0.375 0.7500001
+( -96 -24 0 ) ( -96 -24 -32 ) ( 32 -24 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 -72 ] [ 0 0 -1 0 ] 180 1 1
+( -96 128 32 ) ( -96 128 34 ) ( -96 130 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 0.5 0 0 ] [ 0 0 -0.5 0 ] 0 1 1
+}
+// brush 25
+{
+( -576 -128 -32 ) ( -576 -126 -32 ) ( -576 -128 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -0.5 0 0 ] [ 0 0 -0.5 0 ] 270 1 1
+( -576 -96 -32 ) ( -576 -96 -30 ) ( -574 -96 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 0 0 32 ] [ 0 0 -0.5 0 ] 180 1 1
+( -576 -128 -32 ) ( -574 -128 -32 ) ( -576 -126 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 0 0 -32 ] [ 0 -0.5 0 0 ] 270 1 1
+( -320 128 0 ) ( -320 130 0 ) ( -318 128 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 0 0 0 ] [ 0 -0.5 0 64 ] 180 0.37499997 0.75
+( -96 -48 0 ) ( -96 -40 -8 ) ( 32 -40 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -34.126648 ] [ 0 -0.7071067811865476 0.7071067811865476 63.999996 ] 180 0.6213606 0.75
+( -96 -40 0 ) ( -96 -40 -32 ) ( 32 -40 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 -72 ] [ 0 0 -1 0 ] 180 1 1
+( -96 128 32 ) ( -96 128 34 ) ( -96 130 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 0.5 0 0 ] [ 0 0 -0.5 0 ] 0 1 1
+}
+// brush 26
+{
+( -96 24 -8 ) ( -96 16 0 ) ( -96 -16 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -64 -16 0 ) ( -56 -24 -8 ) ( -96 -24 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -64 ] [ 0 -0.5000000000000007 -0.4999999999999994 -8 ] 0 1 1
+( -56 -24 -8 ) ( -56 24 -8 ) ( -96 24 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.4000000000000001 0 0 41.6 ] [ 0 -1 0 0 ] 90 1 1
+( -96 16 0 ) ( -64 16 0 ) ( -64 -16 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.5 0 0 -32 ] [ 0 -1.5 0 0 ] 270 1 1
+( -96 24 -8 ) ( -56 24 -8 ) ( -64 16 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 80 ] [ 0 0.5000000000000007 -0.4999999999999994 -16 ] 180 1 1
+( -64 16 0 ) ( -56 24 -8 ) ( -56 -24 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.444447084050085e-16 -0.9999999999999999 3.9252311467094465e-17 -80 ] [ 0.5000000000000007 -9.184850993605163e-17 -0.49999999999999944 24 ] 109.47119 1 1
+}
+// brush 27
+{
+( -96 96 -8 ) ( -96 96 0 ) ( -96 48 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -2.83276944882399e-16 -1 0 64 ] [ 0 0 -1 0 ] 90 1 1
+( -72 48 0 ) ( -72 40 -8 ) ( -96 40 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.9999999999621128 -1.4249763959601412e-08 1.4477086196507116e-08 0 ] [ 1.2629016990329356e-10 -0.4999999990847355 -0.5000000009531514 24 ] 90.69458 1 1
+( -40 96 -8 ) ( -96 96 -8 ) ( -96 40 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -2.83276944882399e-16 -1 0 64 ] [ 1 -2.83276944882399e-16 0 0 ] 180 1 1
+( -96 48 0 ) ( -96 96 0 ) ( -48 96 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 2.83276944882399e-16 1 0 -64 ] [ 1 -2.83276944882399e-16 0 0 ] 180 1 1
+( -48 96 0 ) ( -96 96 0 ) ( -96 96 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 2.83276944882399e-16 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( -72 48 0 ) ( -48 72 0 ) ( -40 72 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.6285393610547286 1.2570787221093982 0.6285393610547283 -19.300209 ] [ 0.3333333333333291 -0.3333333333333293 -0.6666666666666708 40 ] 212.0398 1 1
+( -48 72 0 ) ( -48 96 0 ) ( -40 96 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 2.7070019968156713e-16 1 2.7755575615628914e-17 -64 ] [ 0.5000000000000003 -1.693940480568285e-16 -0.49999999999999944 24 ] 218.24792 1 1
+}
+// brush 28
+{
+( -96 -48 0 ) ( -96 -96 0 ) ( -96 -96 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -5.66553889764798e-16 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -96 -96 -8 ) ( -96 -96 0 ) ( -48 -96 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 -5.66553889764798e-16 0 64 ] [ 0 0 -1 0 ] 0 1 1
+( -96 -40 -8 ) ( -96 -96 -8 ) ( -40 -96 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 -5.66553889764798e-16 0 64 ] [ 5.66553889764798e-16 1 0 0 ] 180 1 1
+( -48 -96 0 ) ( -96 -96 0 ) ( -96 -48 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 5.66553889764798e-16 0 -64 ] [ 5.66553889764798e-16 1 0 0 ] 0 1 1
+( -72 -48 0 ) ( -96 -48 0 ) ( -96 -40 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 5.539771445639661e-16 2.7755575615628914e-17 -64 ] [ 3.110325204980281e-16 0.5000000000000003 -0.49999999999999944 24 ] 57.719116 1 1
+( -48 -72 0 ) ( -72 -48 0 ) ( -72 -40 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.257078722109398 0.628539361054729 0.6285393610547283 -19.300209 ] [ 0.33333333333332943 0.333333333333329 -0.6666666666666708 39.999996 ] 272.0398 1 1
+( -48 -72 0 ) ( -40 -72 -8 ) ( -40 -96 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.4249764242878356e-08 0.9999999999621128 1.4477086196507116e-08 0 ] [ 0.4999999990847355 1.2629002826482138e-10 -0.5000000009531514 24 ] 290.16577 1 1
+}
+}

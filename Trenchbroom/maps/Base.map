@@ -1,0 +1,18 @@
+// Game: Keeper_Of_Hunger
+// Format: Valve
+// entity 0
+{
+"mapversion" "220"
+"wad" ""
+"classname" "worldspawn"
+"_tb_mod" "Trenchbroom"
+// brush 0
+{
+( -608 352 -16 ) ( -608 353 -16 ) ( -608 352 -15 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_03-128x128" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 544 -480 -16 ) ( 544 -480 -15 ) ( 545 -480 -16 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_03-128x128" [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 544 352 -16 ) ( 545 352 -16 ) ( 544 353 -16 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_03-128x128" [ -1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 672 480 16 ) ( 672 481 16 ) ( 673 480 16 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_03-128x128" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 672 480 16 ) ( 673 480 16 ) ( 672 480 17 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_03-128x128" [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 672 480 16 ) ( 672 480 17 ) ( 672 481 16 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_03-128x128" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+}

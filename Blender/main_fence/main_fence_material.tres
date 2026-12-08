@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cvopyadn0piko"]
+
+[ext_resource type="Shader" uid="uid://b2ed075k4i6hx" path="res://Blender/main_fence/main_fence_shader.tres" id="1_ravau"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_ravau")

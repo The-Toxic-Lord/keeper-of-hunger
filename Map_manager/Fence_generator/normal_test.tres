@@ -1,0 +1,34 @@
+[gd_resource type="VisualShader" format=3 uid="uid://6c05hqq31r7f"]
+
+[sub_resource type="VisualShaderNodeTransformVecMult" id="VisualShaderNodeTransformVecMult_62jn5"]
+operator = 2
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_b3b6x"]
+input_name = "normal"
+
+[sub_resource type="VisualShaderNodeDotProduct" id="VisualShaderNodeDotProduct_q6iqy"]
+
+[sub_resource type="VisualShaderNodeClamp" id="VisualShaderNodeClamp_62jn5"]
+
+[sub_resource type="VisualShaderNodeVec3Constant" id="VisualShaderNodeVec3Constant_0qrg7"]
+constant = Vector3(0, 1, 0)
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_r71n3"]
+input_name = "view_matrix"
+
+[resource]
+nodes/vertex/0/position = Vector2(400, 280)
+nodes/fragment/0/position = Vector2(2260, 780)
+nodes/fragment/4/node = SubResource("VisualShaderNodeInput_b3b6x")
+nodes/fragment/4/position = Vector2(1031.6426, 667.93445)
+nodes/fragment/6/node = SubResource("VisualShaderNodeDotProduct_q6iqy")
+nodes/fragment/6/position = Vector2(1531.6426, 767.93445)
+nodes/fragment/7/node = SubResource("VisualShaderNodeClamp_62jn5")
+nodes/fragment/7/position = Vector2(1840, 760)
+nodes/fragment/8/node = SubResource("VisualShaderNodeVec3Constant_0qrg7")
+nodes/fragment/8/position = Vector2(200, 840)
+nodes/fragment/9/node = SubResource("VisualShaderNodeInput_r71n3")
+nodes/fragment/9/position = Vector2(220, 740)
+nodes/fragment/10/node = SubResource("VisualShaderNodeTransformVecMult_62jn5")
+nodes/fragment/10/position = Vector2(660, 740)
+nodes/fragment/connections = PackedInt32Array(4, 0, 6, 0, 6, 0, 7, 0, 7, 0, 0, 0, 8, 0, 10, 1, 9, 0, 10, 0, 10, 0, 6, 1)

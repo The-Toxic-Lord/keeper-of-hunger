@@ -81,6 +81,11 @@ crouch={
 ]
 }
 
+[layer_names]
+
+3d_physics/layer_1="Player"
+3d_physics/layer_2="Fence_check"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"

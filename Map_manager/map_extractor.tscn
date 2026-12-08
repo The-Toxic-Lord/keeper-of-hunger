@@ -1,0 +1,45 @@
+[gd_scene format=4 uid="uid://bsnpgkem0qayr"]
+
+[ext_resource type="Script" uid="uid://cwu5cf7a0awcd" path="res://addons/func_godot/src/map/func_godot_map.gd" id="1_4a6wb"]
+[ext_resource type="Resource" uid="uid://8vnfq45a4c87" path="res://Trenchbroom/Keeper_Of_hunger_mapsettings.tres" id="2_4a6wb"]
+[ext_resource type="Texture2D" uid="uid://crvkoi586jxdc" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_03-128x128.png" id="3_k3ak1"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hebe0"]
+albedo_texture = ExtResource("3_k3ak1")
+metallic_specular = 0.0
+texture_filter = 2
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_g2lft"]
+_surfaces = [{
+"aabb": AABB(-15, -0.5, -19, 30, 1, 40),
+"attribute_data": PackedByteArray("AABwwAAAAL4AAHBAAAAAvgAAcEAAAAA+AABwwAAAAD4AAKhAAAAAPgAAmMAAAAA+AACYwAAAAL4AAKhAAAAAvgAAqMAAAHBAAACowAAAcMAAAJhAAABwwAAAmEAAAHBAAACoQAAAcEAAAJjAAABwQAAAmMAAAHDAAACoQAAAcMAAAKjAAAAAvgAAmEAAAAC+AACYQAAAAD4AAKjAAAAAPgAAcEAAAAA+AABwwAAAAD4AAHDAAAAAvgAAcEAAAAC+"),
+"format": 34359742487,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8AEAARABIAEAASABMAFAAVABYAFAAWABcA"),
+"material": SubResource("StandardMaterial3D_hebe0"),
+"name": "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_03-128x128",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AABwQQAAAD8AAJjBAABwwQAAAD8AAJjBAABwwQAAAL8AAJjBAABwQQAAAL8AAJjBAABwwQAAAL8AAKhBAABwwQAAAL8AAJjBAABwwQAAAD8AAJjBAABwwQAAAD8AAKhBAABwwQAAAL8AAKhBAABwQQAAAL8AAKhBAABwQQAAAL8AAJjBAABwwQAAAL8AAJjBAABwwQAAAD8AAKhBAABwwQAAAD8AAJjBAABwQQAAAD8AAJjBAABwQQAAAD8AAKhBAABwQQAAAD8AAKhBAABwQQAAAD8AAJjBAABwQQAAAL8AAJjBAABwQQAAAL8AAKhBAABwQQAAAL8AAKhBAABwwQAAAL8AAKhBAABwwQAAAD8AAKhBAABwQQAAAD8AAKhB/////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+/")
+}]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_3ljb4"]
+points = PackedVector3Array(15, 0.5, 21, 15, -0.5, 21, -15, 0.5, 21, -15, -0.5, 21, 15, 0.5, -19, 15, -0.5, -19, -15, 0.5, -19, -15, -0.5, -19)
+
+[node name="Map_extractor" type="Node3D" unique_id=1981552235]
+
+[node name="FuncGodotMap" type="Node3D" parent="." unique_id=1744094536]
+script = ExtResource("1_4a6wb")
+local_map_file = "uid://c0la2pj0uua5p"
+map_settings = ExtResource("2_4a6wb")
+metadata/_custom_type_script = "uid://cwu5cf7a0awcd"
+
+[node name="entity_0_worldspawn" type="StaticBody3D" parent="FuncGodotMap" unique_id=1847251742]
+collision_mask = 0
+
+[node name="entity_0_mesh_instance" type="MeshInstance3D" parent="FuncGodotMap/entity_0_worldspawn" unique_id=1996704047]
+mesh = SubResource("ArrayMesh_g2lft")
+
+[node name="entity_0_brush_0_collision_shape" type="CollisionShape3D" parent="FuncGodotMap/entity_0_worldspawn" unique_id=1709420750]
+shape = SubResource("ConvexPolygonShape3D_3ljb4")

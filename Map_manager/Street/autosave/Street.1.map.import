@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://dpvh6bp5yg1xu"
+path="res://.godot/imported/Street.1.map-e0a82e7a00a756ac770434049f960515.tres"
+
+[deps]
+
+source_file="res://Map_manager/Street/autosave/Street.1.map"
+dest_files=["res://.godot/imported/Street.1.map-e0a82e7a00a756ac770434049f960515.tres"]
+
+[params]
+

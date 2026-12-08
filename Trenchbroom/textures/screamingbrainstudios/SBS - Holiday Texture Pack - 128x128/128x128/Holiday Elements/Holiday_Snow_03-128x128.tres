@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bv7m81uf4yflu"]
+
+[ext_resource type="Texture2D" uid="uid://crvkoi586jxdc" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_03-128x128.png" id="1_3f5al"]
+
+[resource]
+albedo_texture = ExtResource("1_3f5al")
+metallic_specular = 0.0
+texture_filter = 2

@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://txht86wmjo5g"]
+
+[ext_resource type="Shader" uid="uid://dn5oul1i75yb7" path="res://Map_manager/Fence_generator/snow_test.tres" id="1_nbdmw"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_nbdmw")

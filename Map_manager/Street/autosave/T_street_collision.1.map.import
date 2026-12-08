@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://b0d3sqleefsi8"
+path="res://.godot/imported/T_street_collision.1.map-d5ae198611a54b1956db828ff4383248.tres"
+
+[deps]
+
+source_file="res://Map_manager/Street/autosave/T_street_collision.1.map"
+dest_files=["res://.godot/imported/T_street_collision.1.map-d5ae198611a54b1956db828ff4383248.tres"]
+
+[params]
+

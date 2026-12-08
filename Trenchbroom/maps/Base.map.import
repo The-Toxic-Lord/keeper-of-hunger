@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://c0la2pj0uua5p"
+path="res://.godot/imported/Base.map-b08f7ae0cef837974b432f0515381a82.tres"
+
+[deps]
+
+source_file="res://Trenchbroom/maps/Base.map"
+dest_files=["res://.godot/imported/Base.map-b08f7ae0cef837974b432f0515381a82.tres"]
+
+[params]
+

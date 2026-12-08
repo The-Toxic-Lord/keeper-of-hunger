@@ -1,0 +1,38 @@
+// Game: Keeper_Of_Hunger
+// Format: Valve
+// entity 0
+{
+"mapversion" "220"
+"wad" ""
+"classname" "worldspawn"
+"_tb_mod" "Trenchbroom"
+// brush 0
+{
+( -240 -128 -32 ) ( -240 -126 -32 ) ( -240 -128 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -0.5 0 0 ] [ 0 0 -0.5 0 ] 270 1 1
+( -240 24 0 ) ( -112 24 -32 ) ( -240 24 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -8 ] [ 0 0 -1 0 ] 180 1 1
+( -240 -128 -32 ) ( -238 -128 -32 ) ( -240 -126 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 0 0 8 ] [ 0 -0.5 0 0 ] 270 1 1
+( 16 128 -8 ) ( 16 130 -8 ) ( 18 128 -8 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 0 0 65.12457 ] [ 0 -0.5 0 64 ] 90 0.6213606 0.75
+( -240 40 0 ) ( -240 40 -32 ) ( -112 40 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 8 ] [ 0 0 -1 0 ] 180 1 1
+( 240 128 32 ) ( 240 128 34 ) ( 240 130 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 0.5 0 0 ] [ 0 0 -0.5 0 ] 0 1 1
+}
+// brush 1
+{
+( -240 -128 -32 ) ( -240 -126 -32 ) ( -240 -128 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -0.5 0 0 ] [ 0 0 -0.5 0 ] 270 1 1
+( -240 -96 -32 ) ( -240 -96 -30 ) ( -238 -96 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 0 0 -8 ] [ 0 0 -0.5 0 ] 180 1 1
+( -240 -128 -32 ) ( -238 -128 -32 ) ( -240 -126 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 0 0 8 ] [ 0 -0.5 0 0 ] 270 1 1
+( 16 128 0 ) ( 16 130 0 ) ( 18 128 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 0 0 193.12457 ] [ 0 -0.5 0 64 ] 180 0.6213606 0.75
+( -240 24 -8 ) ( -112 16 0 ) ( -240 16 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 193.12457 ] [ 0 -0.7071067811865476 0.7071067811865476 64 ] 180 0.6213606 0.75
+( -240 24 0 ) ( -240 24 -32 ) ( -112 24 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 8 ] [ 0 0 -1 0 ] 180 1 1
+( 240 128 32 ) ( 240 128 34 ) ( 240 130 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 0.5 0 0 ] [ 0 0 -0.5 0 ] 0 1 1
+}
+// brush 2
+{
+( -240 -128 -32 ) ( -240 -126 -32 ) ( -240 -128 -30 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -0.5 0 0 ] [ 0 0 -0.5 0 ] 270 1 1
+( -240 40 0 ) ( -112 40 -32 ) ( -240 40 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -8 ] [ 0 0 -1 0 ] 180 1 1
+( -240 40 -8 ) ( -240 48 0 ) ( -112 48 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -8 ] [ 0 -0.7071067811865476 -0.7071067811865476 0 ] 180 1 1
+( -240 -128 -32 ) ( -238 -128 -32 ) ( -240 -126 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 0 0 8 ] [ 0 -0.5 0 0 ] 270 1 1
+( 16 128 0 ) ( 16 130 0 ) ( 18 128 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0.5 0 0 193.12457 ] [ 0 -0.5 0 64 ] 180 0.6213606 0.75
+( 16 96 32 ) ( 18 96 32 ) ( 16 96 34 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -0.5 0 0 8 ] [ 0 0 -0.5 0 ] 180 1 1
+( 240 128 32 ) ( 240 128 34 ) ( 240 130 32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 0.5 0 0 ] [ 0 0 -0.5 0 ] 0 1 1
+}
+}

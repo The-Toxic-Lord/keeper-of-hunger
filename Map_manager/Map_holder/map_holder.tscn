@@ -1,0 +1,350 @@
+[gd_scene format=3 uid="uid://58iqrk54j8ok"]
+
+[ext_resource type="Script" uid="uid://b3y6lwbltr4wk" path="res://Map_manager/Map_holder/map_holder.gd" id="1_h8do0"]
+
+[node name="map_holder" type="Node3D" unique_id=579535958 node_paths=PackedStringArray("plot_holders", "main_street_holders")]
+script = ExtResource("1_h8do0")
+plot_holders = [NodePath("Plots_holder_01"), NodePath("Plots_holder_02"), NodePath("Plots_holder_03"), NodePath("Plots_holder_04")]
+main_street_holders = [NodePath("Street_01"), NodePath("Street_02"), NodePath("Street_03"), NodePath("Street_04"), NodePath("Street_05")]
+
+[node name="Street_01" type="Node3D" parent="." unique_id=1608619451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -172)
+
+[node name="@Node3D@146276" type="Node3D" parent="Street_01" unique_id=902271599]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.5, -0.5, 0)
+
+[node name="@Node3D@146277" type="Node3D" parent="Street_01" unique_id=583428923]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.5, -0.5, 0)
+
+[node name="@Node3D@146278" type="Node3D" parent="Street_01" unique_id=1581913016]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.5, -0.5, 0)
+
+[node name="@Node3D@146279" type="Node3D" parent="Street_01" unique_id=2146978356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.5, -0.5, 0)
+
+[node name="@Node3D@146280" type="Node3D" parent="Street_01" unique_id=835626297]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 82.5, -0.5, 0)
+
+[node name="@Node3D@146281" type="Node3D" parent="Street_01" unique_id=1656347068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 97.5, -0.5, 0)
+
+[node name="@Node3D@146282" type="Node3D" parent="Street_01" unique_id=335669410]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 112.5, -0.5, 0)
+
+[node name="@Node3D@146283" type="Node3D" parent="Street_01" unique_id=2091555421]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -0.5, 0)
+
+[node name="@Node3D@146284" type="Node3D" parent="Street_01" unique_id=2051320144]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.5, -0.5, 0)
+
+[node name="@Node3D@146285" type="Node3D" parent="Street_01" unique_id=558901257]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 157.5, -0.5, 0)
+
+[node name="Street_02" type="Node3D" parent="." unique_id=66304941]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -86)
+
+[node name="@Node3D@146287" type="Node3D" parent="Street_02" unique_id=1872817764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, -0.5, 0)
+
+[node name="@Node3D@146288" type="Node3D" parent="Street_02" unique_id=980069453]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.5, -0.5, 0)
+
+[node name="@Node3D@146289" type="Node3D" parent="Street_02" unique_id=432437899]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.5, -0.5, 0)
+
+[node name="@Node3D@146290" type="Node3D" parent="Street_02" unique_id=833368369]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.5, -0.5, 0)
+
+[node name="@Node3D@146291" type="Node3D" parent="Street_02" unique_id=53067198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.5, -0.5, 0)
+
+[node name="@Node3D@146292" type="Node3D" parent="Street_02" unique_id=174910052]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 82.5, -0.5, 0)
+
+[node name="@Node3D@146293" type="Node3D" parent="Street_02" unique_id=1484169972]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 97.5, -0.5, 0)
+
+[node name="@Node3D@146294" type="Node3D" parent="Street_02" unique_id=389362000]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 112.5, -0.5, 0)
+
+[node name="@Node3D@146295" type="Node3D" parent="Street_02" unique_id=292112694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -0.5, 0)
+
+[node name="@Node3D@146296" type="Node3D" parent="Street_02" unique_id=1982553263]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.5, -0.5, 0)
+
+[node name="@Node3D@146297" type="Node3D" parent="Street_02" unique_id=1508632755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 157.5, -0.5, 0)
+
+[node name="@Node3D@146298" type="Node3D" parent="Street_02" unique_id=1473169405]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 172.5, -0.5, 0)
+
+[node name="Street_03" type="Node3D" parent="." unique_id=1186398461]
+
+[node name="@Node3D@146299" type="Node3D" parent="Street_03" unique_id=954727527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, -0.5, 0)
+
+[node name="@Node3D@146300" type="Node3D" parent="Street_03" unique_id=1044529308]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.5, -0.5, 0)
+
+[node name="@Node3D@146301" type="Node3D" parent="Street_03" unique_id=1496404055]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.5, -0.5, 0)
+
+[node name="@Node3D@146302" type="Node3D" parent="Street_03" unique_id=468416407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.5, -0.5, 0)
+
+[node name="@Node3D@146303" type="Node3D" parent="Street_03" unique_id=1664567639]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.5, -0.5, 0)
+
+[node name="@Node3D@146304" type="Node3D" parent="Street_03" unique_id=2093363982]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 82.5, -0.5, 0)
+
+[node name="@Node3D@146305" type="Node3D" parent="Street_03" unique_id=1429647451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 97.5, -0.5, 0)
+
+[node name="@Node3D@146306" type="Node3D" parent="Street_03" unique_id=1061092588]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 112.5, -0.5, 0)
+
+[node name="@Node3D@146307" type="Node3D" parent="Street_03" unique_id=1751258514]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -0.5, 0)
+
+[node name="@Node3D@146308" type="Node3D" parent="Street_03" unique_id=2049344608]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.5, -0.5, 0)
+
+[node name="@Node3D@146309" type="Node3D" parent="Street_03" unique_id=1196762374]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 157.5, -0.5, 0)
+
+[node name="@Node3D@146310" type="Node3D" parent="Street_03" unique_id=460284786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 172.5, -0.5, 0)
+
+[node name="Street_04" type="Node3D" parent="." unique_id=1151378258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 86)
+
+[node name="@Node3D@146311" type="Node3D" parent="Street_04" unique_id=776308468]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, -0.5, 0)
+
+[node name="@Node3D@146312" type="Node3D" parent="Street_04" unique_id=134282101]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.5, -0.5, 0)
+
+[node name="@Node3D@146313" type="Node3D" parent="Street_04" unique_id=1705372459]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.5, -0.5, 0)
+
+[node name="@Node3D@146314" type="Node3D" parent="Street_04" unique_id=1193385603]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.5, -0.5, 0)
+
+[node name="@Node3D@146315" type="Node3D" parent="Street_04" unique_id=1843228025]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.5, -0.5, 0)
+
+[node name="@Node3D@146316" type="Node3D" parent="Street_04" unique_id=454252137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 82.5, -0.5, 0)
+
+[node name="@Node3D@146317" type="Node3D" parent="Street_04" unique_id=212579853]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 97.5, -0.5, 0)
+
+[node name="@Node3D@146318" type="Node3D" parent="Street_04" unique_id=2074858953]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 112.5, -0.5, 0)
+
+[node name="@Node3D@146319" type="Node3D" parent="Street_04" unique_id=445378455]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -0.5, 0)
+
+[node name="@Node3D@146320" type="Node3D" parent="Street_04" unique_id=1552193110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.5, -0.5, 0)
+
+[node name="@Node3D@146321" type="Node3D" parent="Street_04" unique_id=348571110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 157.5, -0.5, 0)
+
+[node name="@Node3D@146322" type="Node3D" parent="Street_04" unique_id=1418390758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 172.5, -0.5, 0)
+
+[node name="Street_05" type="Node3D" parent="." unique_id=643190930]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 172)
+
+[node name="@Node3D@146324" type="Node3D" parent="Street_05" unique_id=354604451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.5, -0.5, 0)
+
+[node name="@Node3D@146325" type="Node3D" parent="Street_05" unique_id=1103172174]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.5, -0.5, 0)
+
+[node name="@Node3D@146326" type="Node3D" parent="Street_05" unique_id=708180444]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.5, -0.5, 0)
+
+[node name="@Node3D@146327" type="Node3D" parent="Street_05" unique_id=351253727]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.5, -0.5, 0)
+
+[node name="@Node3D@146328" type="Node3D" parent="Street_05" unique_id=2018455593]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 82.5, -0.5, 0)
+
+[node name="@Node3D@146329" type="Node3D" parent="Street_05" unique_id=1560411903]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 97.5, -0.5, 0)
+
+[node name="@Node3D@146330" type="Node3D" parent="Street_05" unique_id=2063846463]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 112.5, -0.5, 0)
+
+[node name="@Node3D@146331" type="Node3D" parent="Street_05" unique_id=1643584084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -0.5, 0)
+
+[node name="@Node3D@146332" type="Node3D" parent="Street_05" unique_id=871749699]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.5, -0.5, 0)
+
+[node name="@Node3D@146333" type="Node3D" parent="Street_05" unique_id=1738481337]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 157.5, -0.5, 0)
+
+[node name="Plots_holder_01" type="Node3D" parent="." unique_id=241042746]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0.5, -94)
+
+[node name="@Node3D@23709" type="Node3D" parent="Plots_holder_01" unique_id=402504189]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, -0.5, -55)
+
+[node name="@Node3D@23710" type="Node3D" parent="Plots_holder_01" unique_id=1338841670]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -0.5, -55)
+
+[node name="@Node3D@23711" type="Node3D" parent="Plots_holder_01" unique_id=471164067]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50, -0.5, -55)
+
+[node name="@Node3D@23712" type="Node3D" parent="Plots_holder_01" unique_id=148955278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, -0.5, -55)
+
+[node name="@Node3D@23713" type="Node3D" parent="Plots_holder_01" unique_id=1088972662]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 110, -0.5, -55)
+
+[node name="@Node3D@23714" type="Node3D" parent="Plots_holder_01" unique_id=416965947]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140, -0.5, -55)
+
+[node name="@Node3D@23715" type="Node3D" parent="Plots_holder_01" unique_id=984722470]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, -0.5, -15)
+
+[node name="@Node3D@23716" type="Node3D" parent="Plots_holder_01" unique_id=1380389065]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -0.5, -15)
+
+[node name="@Node3D@23717" type="Node3D" parent="Plots_holder_01" unique_id=329772122]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50, -0.5, -15)
+
+[node name="@Node3D@23718" type="Node3D" parent="Plots_holder_01" unique_id=711818556]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, -0.5, -15)
+
+[node name="@Node3D@23719" type="Node3D" parent="Plots_holder_01" unique_id=651837956]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 110, -0.5, -15)
+
+[node name="@Node3D@23720" type="Node3D" parent="Plots_holder_01" unique_id=168384362]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140, -0.5, -15)
+
+[node name="Plots_holder_02" type="Node3D" parent="." unique_id=1481061910]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0.5, -8)
+
+[node name="@Node3D@28965" type="Node3D" parent="Plots_holder_02" unique_id=310540061]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, -0.5, -55)
+
+[node name="@Node3D@28966" type="Node3D" parent="Plots_holder_02" unique_id=362975418]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -0.5, -55)
+
+[node name="@Node3D@28967" type="Node3D" parent="Plots_holder_02" unique_id=1889331913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50, -0.5, -55)
+
+[node name="@Node3D@28968" type="Node3D" parent="Plots_holder_02" unique_id=2143414246]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, -0.5, -55)
+
+[node name="@Node3D@28969" type="Node3D" parent="Plots_holder_02" unique_id=889627715]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 110, -0.5, -55)
+
+[node name="@Node3D@28970" type="Node3D" parent="Plots_holder_02" unique_id=609703593]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140, -0.5, -55)
+
+[node name="@Node3D@28971" type="Node3D" parent="Plots_holder_02" unique_id=701084135]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, -0.5, -15)
+
+[node name="@Node3D@28972" type="Node3D" parent="Plots_holder_02" unique_id=285147241]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -0.5, -15)
+
+[node name="@Node3D@28973" type="Node3D" parent="Plots_holder_02" unique_id=1434949341]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50, -0.5, -15)
+
+[node name="@Node3D@28974" type="Node3D" parent="Plots_holder_02" unique_id=200084929]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, -0.5, -15)
+
+[node name="@Node3D@28975" type="Node3D" parent="Plots_holder_02" unique_id=1689530623]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 110, -0.5, -15)
+
+[node name="@Node3D@28976" type="Node3D" parent="Plots_holder_02" unique_id=113281013]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140, -0.5, -15)
+
+[node name="Plots_holder_03" type="Node3D" parent="." unique_id=940657045]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0.5, 78)
+
+[node name="@Node3D@28977" type="Node3D" parent="Plots_holder_03" unique_id=1669423326]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, -0.5, -55)
+
+[node name="@Node3D@28978" type="Node3D" parent="Plots_holder_03" unique_id=1443537239]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -0.5, -55)
+
+[node name="@Node3D@28979" type="Node3D" parent="Plots_holder_03" unique_id=401128096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50, -0.5, -55)
+
+[node name="@Node3D@28980" type="Node3D" parent="Plots_holder_03" unique_id=1029569689]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, -0.5, -55)
+
+[node name="@Node3D@28981" type="Node3D" parent="Plots_holder_03" unique_id=2039621000]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 110, -0.5, -55)
+
+[node name="@Node3D@28982" type="Node3D" parent="Plots_holder_03" unique_id=504304061]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140, -0.5, -55)
+
+[node name="@Node3D@28983" type="Node3D" parent="Plots_holder_03" unique_id=1434277518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, -0.5, -15)
+
+[node name="@Node3D@28984" type="Node3D" parent="Plots_holder_03" unique_id=497751299]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -0.5, -15)
+
+[node name="@Node3D@28985" type="Node3D" parent="Plots_holder_03" unique_id=1890177140]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50, -0.5, -15)
+
+[node name="@Node3D@28986" type="Node3D" parent="Plots_holder_03" unique_id=459795099]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, -0.5, -15)
+
+[node name="@Node3D@28987" type="Node3D" parent="Plots_holder_03" unique_id=1393868563]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 110, -0.5, -15)
+
+[node name="@Node3D@28988" type="Node3D" parent="Plots_holder_03" unique_id=1955928455]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140, -0.5, -15)
+
+[node name="Plots_holder_04" type="Node3D" parent="." unique_id=1218819145]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0.5, 164)
+
+[node name="@Node3D@28989" type="Node3D" parent="Plots_holder_04" unique_id=1384921078]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, -0.5, -55)
+
+[node name="@Node3D@28990" type="Node3D" parent="Plots_holder_04" unique_id=153524216]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -0.5, -55)
+
+[node name="@Node3D@28991" type="Node3D" parent="Plots_holder_04" unique_id=278089627]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50, -0.5, -55)
+
+[node name="@Node3D@28992" type="Node3D" parent="Plots_holder_04" unique_id=102468973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, -0.5, -55)
+
+[node name="@Node3D@28993" type="Node3D" parent="Plots_holder_04" unique_id=119345654]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 110, -0.5, -55)
+
+[node name="@Node3D@28994" type="Node3D" parent="Plots_holder_04" unique_id=88110766]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140, -0.5, -55)
+
+[node name="@Node3D@28995" type="Node3D" parent="Plots_holder_04" unique_id=657652040]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, -0.5, -15)
+
+[node name="@Node3D@28996" type="Node3D" parent="Plots_holder_04" unique_id=570432509]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -0.5, -15)
+
+[node name="@Node3D@28997" type="Node3D" parent="Plots_holder_04" unique_id=547194750]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50, -0.5, -15)
+
+[node name="@Node3D@28998" type="Node3D" parent="Plots_holder_04" unique_id=460419367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, -0.5, -15)
+
+[node name="@Node3D@28999" type="Node3D" parent="Plots_holder_04" unique_id=647650347]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 110, -0.5, -15)
+
+[node name="@Node3D@29000" type="Node3D" parent="Plots_holder_04" unique_id=318475384]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140, -0.5, -15)
