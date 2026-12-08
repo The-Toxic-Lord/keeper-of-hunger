@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ysmmuf6abd46"]
+
+[ext_resource type="Texture2D" uid="uid://jprw18epdidq" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Photorealistic Texture Pack 3 - 128x128/128x128/Concrete/PTP-Concrete_05-128x128.png" id="1_jl16i"]
+
+[resource]
+albedo_texture = ExtResource("1_jl16i")
+metallic_specular = 0.0
+texture_filter = 2

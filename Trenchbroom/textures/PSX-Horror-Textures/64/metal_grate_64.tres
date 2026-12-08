@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bkv81yc05ui5t"]
+
+[ext_resource type="Texture2D" uid="uid://c4sbub1pwref4" path="res://Trenchbroom/textures/PSX-Horror-Textures/64/metal_grate_64.png" id="1_ct1tt"]
+
+[resource]
+albedo_texture = ExtResource("1_ct1tt")
+metallic_specular = 0.0
+texture_filter = 2

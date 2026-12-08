@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cqfv53bvghapx"]
+
+[ext_resource type="Texture2D" uid="uid://d0w7sl63hut72" path="res://Trenchbroom/textures/PSX-Horror-Textures/128/wood_dark_128.png" id="1_ikbxy"]
+
+[resource]
+albedo_texture = ExtResource("1_ikbxy")
+metallic_specular = 0.0
+texture_filter = 2

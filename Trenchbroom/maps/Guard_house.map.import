@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://c12txmnpqupkj"
+path="res://.godot/imported/Guard_house.map-d98e97bff7413e07cf538251b2c52132.tres"
+
+[deps]
+
+source_file="res://Trenchbroom/maps/Guard_house.map"
+dest_files=["res://.godot/imported/Guard_house.map-d98e97bff7413e07cf538251b2c52132.tres"]
+
+[params]
+
