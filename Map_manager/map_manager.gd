@@ -11,12 +11,15 @@ class_name Map_manager
 func _ready() -> void:
 	if Engine.is_editor_hint():
 		return
-	await %Weather_manager.get_objects_links()
-	%Weather_manager.set_set("disabled")
 	
 	load_main_streets()
 	load_side_streets()
 	await load_fences()
+	
+	#connect_cables
+	await connect_with_cable($Node3D2.position, $Node3D3.position)
+	await %Weather_manager.get_objects_links()
+	%Weather_manager.set_set("strong")
 
 @export var fences_data : Array[Fence_data] = []
 @export var fence_gen : PackedScene
@@ -140,6 +143,20 @@ func draw_main_fence():
 	%main_fence_poles_multimesh.multimesh.instance_count = transforms.size()
 	for i in transforms.size():
 		%main_fence_poles_multimesh.multimesh.set_instance_transform(i, transforms[i])
+
+func connect_with_cable(pos_1 : Vector3, pos_2 : Vector3):	
+	var pack : PackedScene = load("uid://m11na0upqcbd")
+	var cable : Cable = pack.instantiate()
+	%Cables.add_child(cable)
+	var leng : float = (pos_1 - pos_2).length() / 2
+	cable.scale = Vector3(1,1,leng)
+	var dir : Vector3 = pos_1 - pos_2
+	var pos : Vector3 = pos_2 + dir / 2
+	cable.global_position = pos
+	cable.look_at(pos_1)
+	cable.x_alligned = false
+
+
 
 
 

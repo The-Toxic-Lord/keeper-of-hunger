@@ -985,32 +985,32 @@ script = ExtResource("6_cmg7n")
 x_alligned = false
 
 [node name="Cable23" parent="Pole_holder/Cables" unique_id=538284908 instance=ExtResource("5_lfklc")]
-transform = Transform3D(-0.49513406, 0, -2.9922183, 0, 1, 0, 0.06958647, 0, -21.290764, -3.000002, 7.317, 21.5)
+transform = Transform3D(0.49513403, 0, 2.9922218, 0, 1, 0, -0.06958655, 0, 21.290764, -3.000002, 7.317, 21.5)
 script = ExtResource("6_cmg7n")
 x_alligned = false
 
 [node name="Cable24" parent="Pole_holder/Cables" unique_id=2055415061 instance=ExtResource("5_lfklc")]
-transform = Transform3D(-0.49513406, 0, -2.9226317, 0, 1, 0, 0.06958647, 0, -20.79563, -2.9999943, 7.317, -65)
+transform = Transform3D(0.49513403, 0, 2.9226353, 0, 1, 0, -0.06958655, 0, 20.79563, -2.9999943, 7.317, -65)
 script = ExtResource("6_cmg7n")
 x_alligned = false
 
 [node name="Cable25" parent="Pole_holder/Cables" unique_id=1054749723 instance=ExtResource("5_lfklc")]
-transform = Transform3D(-0.49513403, 0, -2.9922204, 0, 1, 0, 0.06958652, 0, -21.290764, -3, 7.317, 107.5)
+transform = Transform3D(0.495134, 0, 2.9922218, 0, 1, 0, -0.069586545, 0, 21.290764, -3, 7.317, 107.5)
 script = ExtResource("6_cmg7n")
 x_alligned = false
 
 [node name="Cable26" parent="Pole_holder/Cables" unique_id=825924740 instance=ExtResource("5_lfklc")]
-transform = Transform3D(-0.495134, 0, 2.992224, 0, 1, 0, -0.06958659, 0, -21.290762, -3, 7.317, -107.5)
+transform = Transform3D(0.495134, 0, -2.992221, 0, 1, 0, 0.06958654, 0, 21.290762, -3, 7.317, -107.5)
 script = ExtResource("6_cmg7n")
 x_alligned = false
 
 [node name="Cable27" parent="Pole_holder/Cables" unique_id=1951750620 instance=ExtResource("5_lfklc")]
-transform = Transform3D(-0.495134, 0, 2.992224, 0, 1, 0, -0.06958659, 0, -21.290762, -3, 7.317, 64.5)
+transform = Transform3D(0.495134, 0, -2.992221, 0, 1, 0, 0.06958654, 0, 21.290762, -3, 7.317, 64.5)
 script = ExtResource("6_cmg7n")
 x_alligned = false
 
 [node name="Cable28" parent="Pole_holder/Cables" unique_id=188447644 instance=ExtResource("5_lfklc")]
-transform = Transform3D(-0.49513403, 0, 3.06181, 0, 1, 0, -0.06958659, 0, -21.785896, -3, 7.317, -22)
+transform = Transform3D(0.49513403, 0, -3.061808, 0, 1, 0, 0.069586545, 0, 21.785896, -3, 7.317, -22)
 script = ExtResource("6_cmg7n")
 x_alligned = false
 
@@ -2270,3 +2270,9 @@ mesh = SubResource("ArrayMesh_rwu8d")
 
 [node name="entity_0_brush_0_collision_shape" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=1776328511]
 shape = SubResource("ConvexPolygonShape3D_jkv8c")
+
+[node name="Node3D2" type="Node3D" parent="." unique_id=1198271342]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 15, -20)
+
+[node name="Node3D3" type="Node3D" parent="." unique_id=1080733648]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33, 15, 20)
