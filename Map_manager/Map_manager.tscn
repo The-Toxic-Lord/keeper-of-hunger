@@ -9,15 +9,14 @@
 [ext_resource type="Script" uid="uid://uw1645yc2v2c" path="res://Blender/Cable/Cable.gd" id="6_cmg7n"]
 [ext_resource type="Script" uid="uid://b3y6lwbltr4wk" path="res://Map_manager/Map_holder/map_holder.gd" id="6_s1fu3"]
 [ext_resource type="Script" uid="uid://dro2f01p58h1c" path="res://Map_manager/weather_manager.gd" id="7_cmg7n"]
-[ext_resource type="PackedScene" uid="uid://dg14eqoc6iie6" path="res://Blender/Pole/Pole.glb" id="8_na4nf"]
 [ext_resource type="PackedScene" uid="uid://vkvddcnkpny6" path="res://Map_manager/Fence_generator/Fence_generator.tscn" id="9_ygofg"]
+[ext_resource type="PackedScene" uid="uid://blt510oq26meb" path="res://Blender/Pole/pole.tscn" id="11_blpyi"]
 [ext_resource type="ArrayMesh" uid="uid://dchxr15xans64" path="res://Map_manager/Street/main_street_mesh.tres" id="12_wg2xa"]
 [ext_resource type="ArrayMesh" uid="uid://bkggtc8o4bik5" path="res://Blender/main_fence/Fence.obj" id="13_2nwa7"]
 [ext_resource type="ArrayMesh" uid="uid://bl5gxc2kwj54m" path="res://Map_manager/Street/side_street_mesh.tres" id="13_pr2ak"]
 [ext_resource type="ArrayMesh" uid="uid://ffbv2hvie54a" path="res://Blender/main_fence/pole.obj" id="14_2nwa7"]
 [ext_resource type="Material" uid="uid://chf0ywp7djeag" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128.tres" id="14_s1fu3"]
 [ext_resource type="Material" uid="uid://cvopyadn0piko" path="res://Blender/main_fence/main_fence_material.tres" id="15_73m0m"]
-[ext_resource type="Texture2D" uid="uid://crvkoi586jxdc" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_03-128x128.png" id="18_blpyi"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2ea6k"]
 
@@ -459,29 +458,6 @@ points = PackedVector3Array(-0.75, -0.25, 25, -0.75, -1, 25, -1.25, -0.25, 25, -
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_eb83o"]
 points = PackedVector3Array(-1.25, -0.24999994, 25, -1.25, -1, 25, -1.5, 0, 25, -3, 0, 25, -3, -1, 25, -1.25, -0.24999994, -25, -1.25, -1, -25, -1.5, 0, -25, -3, 0, -25, -3, -1, -25)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hebe0"]
-albedo_texture = ExtResource("18_blpyi")
-metallic_specular = 0.0
-texture_filter = 2
-
-[sub_resource type="ArrayMesh" id="ArrayMesh_rwu8d"]
-_surfaces = [{
-"aabb": AABB(-15, -0.5, -19, 30, 1, 40),
-"attribute_data": PackedByteArray("AABwwAAAAL4AAHBAAAAAvgAAcEAAAAA+AABwwAAAAD4AAKhAAAAAPgAAmMAAAAA+AACYwAAAAL4AAKhAAAAAvgAAqMAAAHBAAACowAAAcMAAAJhAAABwwAAAmEAAAHBAAACoQAAAcEAAAJjAAABwQAAAmMAAAHDAAACoQAAAcMAAAKjAAAAAvgAAmEAAAAC+AACYQAAAAD4AAKjAAAAAPgAAcEAAAAA+AABwwAAAAD4AAHDAAAAAvgAAcEAAAAC+"),
-"format": 34359742487,
-"index_count": 36,
-"index_data": PackedByteArray("AAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8AEAARABIAEAASABMAFAAVABYAFAAWABcA"),
-"material": SubResource("StandardMaterial3D_hebe0"),
-"name": "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_03-128x128",
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 24,
-"vertex_data": PackedByteArray("AABwQQAAAD8AAJjBAABwwQAAAD8AAJjBAABwwQAAAL8AAJjBAABwQQAAAL8AAJjBAABwwQAAAL8AAKhBAABwwQAAAL8AAJjBAABwwQAAAD8AAJjBAABwwQAAAD8AAKhBAABwwQAAAL8AAKhBAABwQQAAAL8AAKhBAABwQQAAAL8AAJjBAABwwQAAAL8AAJjBAABwwQAAAD8AAKhBAABwwQAAAD8AAJjBAABwQQAAAD8AAJjBAABwQQAAAD8AAKhBAABwQQAAAD8AAKhBAABwQQAAAD8AAJjBAABwQQAAAL8AAJjBAABwQQAAAL8AAKhBAABwQQAAAL8AAKhBAABwwQAAAL8AAKhBAABwwQAAAD8AAKhBAABwQQAAAD8AAKhB/////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+/")
-}]
-
-[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_jkv8c"]
-points = PackedVector3Array(15, 0.5, 21, 15, -0.5, 21, -15, 0.5, 21, -15, -0.5, 21, 15, 0.5, -19, 15, -0.5, -19, -15, 0.5, -19, -15, -0.5, -19)
-
 [node name="Map_manager" type="Node3D" unique_id=1434210154 node_paths=PackedStringArray("player", "targ")]
 script = ExtResource("1_udo0b")
 player = NodePath("Node3D")
@@ -887,6 +863,9 @@ size = Vector3(3.5, 1, 2)
 [node name="Pole_holder" type="Node3D" parent="." unique_id=957632248]
 unique_name_in_owner = true
 
+[node name="Poles_body" type="StaticBody3D" parent="Pole_holder" unique_id=1369517979]
+unique_name_in_owner = true
+
 [node name="Cables" type="Node3D" parent="Pole_holder" unique_id=359891493]
 unique_name_in_owner = true
 
@@ -900,10 +879,6 @@ script = ExtResource("6_cmg7n")
 
 [node name="Cable3" parent="Pole_holder/Cables" unique_id=505052072 instance=ExtResource("5_lfklc")]
 transform = Transform3D(0.047922876, 0, 17.917131, 0, 1, 0, -0.49769807, 0, 1.7252237, 168, 7.317, -1.577)
-script = ExtResource("6_cmg7n")
-
-[node name="Cable4" parent="Pole_holder/Cables" unique_id=724852178 instance=ExtResource("5_lfklc")]
-transform = Transform3D(-0.039229523, 0, 17.944511, 0, 1, 0, -0.49845862, 0, -1.4122629, 12, 7.317, -1.577)
 script = ExtResource("6_cmg7n")
 
 [node name="Cable5" parent="Pole_holder/Cables" unique_id=1433918715 instance=ExtResource("5_lfklc")]
@@ -984,11 +959,6 @@ transform = Transform3D(0.49513403, 0, -2.9922223, 0, 1, 0, 0.06958657, 0, 21.29
 script = ExtResource("6_cmg7n")
 x_alligned = false
 
-[node name="Cable23" parent="Pole_holder/Cables" unique_id=538284908 instance=ExtResource("5_lfklc")]
-transform = Transform3D(0.49513403, 0, 2.9922218, 0, 1, 0, -0.06958655, 0, 21.290764, -3.000002, 7.317, 21.5)
-script = ExtResource("6_cmg7n")
-x_alligned = false
-
 [node name="Cable24" parent="Pole_holder/Cables" unique_id=2055415061 instance=ExtResource("5_lfklc")]
 transform = Transform3D(0.49513403, 0, 2.9226353, 0, 1, 0, -0.06958655, 0, 20.79563, -2.9999943, 7.317, -65)
 script = ExtResource("6_cmg7n")
@@ -1009,30 +979,23 @@ transform = Transform3D(0.495134, 0, -2.992221, 0, 1, 0, 0.06958654, 0, 21.29076
 script = ExtResource("6_cmg7n")
 x_alligned = false
 
-[node name="Cable28" parent="Pole_holder/Cables" unique_id=188447644 instance=ExtResource("5_lfklc")]
-transform = Transform3D(0.49513403, 0, -3.061808, 0, 1, 0, 0.069586545, 0, 21.785896, -3, 7.317, -22)
-script = ExtResource("6_cmg7n")
-x_alligned = false
-
 [node name="Just_poles" type="Node3D" parent="Pole_holder" unique_id=1244970311]
+unique_name_in_owner = true
 
-[node name="Pole" parent="Pole_holder/Just_poles" unique_id=21488742 instance=ExtResource("8_na4nf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 186, 0, 0)
+[node name="Pole7" parent="Pole_holder/Just_poles" unique_id=964671471 instance=ExtResource("11_blpyi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, 0)
 
-[node name="Pole2" parent="Pole_holder/Just_poles" unique_id=410565519 instance=ExtResource("8_na4nf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6, 0, 0)
+[node name="Pole8" parent="Pole_holder/Just_poles" unique_id=1718496454 instance=ExtResource("11_blpyi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, -86)
 
-[node name="Pole3" parent="Pole_holder/Just_poles" unique_id=1356031921 instance=ExtResource("8_na4nf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 186, 0, -86)
+[node name="Pole9" parent="Pole_holder/Just_poles" unique_id=1098071756 instance=ExtResource("11_blpyi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, 86)
 
-[node name="Pole4" parent="Pole_holder/Just_poles" unique_id=675822042 instance=ExtResource("8_na4nf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6, 0, -86)
+[node name="Pole10" parent="Pole_holder/Just_poles" unique_id=1768637942 instance=ExtResource("11_blpyi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -86)
 
-[node name="Pole5" parent="Pole_holder/Just_poles" unique_id=182330071 instance=ExtResource("8_na4nf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 186, 0, 86)
-
-[node name="Pole6" parent="Pole_holder/Just_poles" unique_id=1853698895 instance=ExtResource("8_na4nf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6, 0, 86)
+[node name="Pole11" parent="Pole_holder/Just_poles" unique_id=725667960 instance=ExtResource("11_blpyi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 86)
 
 [node name="Pole_light_01" parent="Pole_holder" unique_id=304096687 instance=ExtResource("4_lfklc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.993, 0, -3)
@@ -2261,18 +2224,5 @@ shape = SubResource("ConvexPolygonShape3D_i4aw4")
 [node name="entity_0_brush_4_collision_shape" type="CollisionShape3D" parent="Street_holder/entity_0_worldspawn14" unique_id=576631114]
 shape = SubResource("ConvexPolygonShape3D_eb83o")
 
-[node name="entity_0_worldspawn" type="StaticBody3D" parent="." unique_id=721905401]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, -0.5, -24)
-collision_mask = 0
-
-[node name="entity_0_mesh_instance" type="MeshInstance3D" parent="entity_0_worldspawn" unique_id=990671282]
-mesh = SubResource("ArrayMesh_rwu8d")
-
-[node name="entity_0_brush_0_collision_shape" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=1776328511]
-shape = SubResource("ConvexPolygonShape3D_jkv8c")
-
-[node name="Node3D2" type="Node3D" parent="." unique_id=1198271342]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 15, -20)
-
-[node name="Node3D3" type="Node3D" parent="." unique_id=1080733648]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33, 15, 20)
+[node name="Plot_holder" type="Node3D" parent="." unique_id=1797577654]
+unique_name_in_owner = true

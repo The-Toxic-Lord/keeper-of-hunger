@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://blt510oq26meb"]
+
+[ext_resource type="PackedScene" uid="uid://dg14eqoc6iie6" path="res://Blender/Pole/Pole.glb" id="1_1l3wn"]
+[ext_resource type="Script" uid="uid://62hukgerp0ob" path="res://Blender/Pole/pole_light.gd" id="1_6kliq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6kliq"]
+size = Vector3(0.3, 6, 0.2)
+
+[node name="Pole" type="Node3D" unique_id=964671471 node_paths=PackedStringArray("cable_connector", "collision")]
+script = ExtResource("1_6kliq")
+cable_connector = NodePath("Cable_pos")
+collision = NodePath("CollisionShape3D")
+
+[node name="Pole" parent="." unique_id=21488742 instance=ExtResource("1_1l3wn")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="Cable_pos" type="Node3D" parent="." unique_id=395721099]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.3260446, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1217395603]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
+shape = SubResource("BoxShape3D_6kliq")

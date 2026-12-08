@@ -102,10 +102,15 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_h0dfh")
 
-[node name="Pole_light" type="Node3D" unique_id=304096687 node_paths=PackedStringArray("light", "spot_light")]
+[sub_resource type="BoxShape3D" id="BoxShape3D_vwy4y"]
+size = Vector3(0.3, 6, 0.2)
+
+[node name="Pole_light" type="Node3D" unique_id=304096687 node_paths=PackedStringArray("light", "spot_light", "cable_connector", "collision")]
 script = ExtResource("1_l8dwl")
 light = NodePath("Pole_light")
 spot_light = NodePath("SpotLight3D")
+cable_connector = NodePath("Cable_pos")
+collision = NodePath("CollisionShape3D")
 
 [node name="Cube" type="MeshInstance3D" parent="." unique_id=1909693450]
 mesh = SubResource("ArrayMesh_cmbyf")
@@ -124,3 +129,10 @@ transform = Transform3D(1, 0, 0, 0, -0.3421867, 0.93963194, 0, -0.93963194, -0.3
 shadow_enabled = true
 spot_range = 15.0
 spot_angle = 63.927574
+
+[node name="Cable_pos" type="Node3D" parent="." unique_id=2098283021]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.3260446, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1190582035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
+shape = SubResource("BoxShape3D_vwy4y")

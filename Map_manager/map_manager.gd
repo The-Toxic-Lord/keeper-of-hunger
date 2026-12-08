@@ -12,12 +12,14 @@ func _ready() -> void:
 	if Engine.is_editor_hint():
 		return
 	
+	move_poles_collisions()
+	
 	load_main_streets()
 	load_side_streets()
 	await load_fences()
 	
 	#connect_cables
-	await connect_with_cable($Node3D2.position, $Node3D3.position)
+	#await connect_with_cable($Node3D2.position, $Node3D3.position)
 	await %Weather_manager.get_objects_links()
 	%Weather_manager.set_set("strong")
 
@@ -156,7 +158,15 @@ func connect_with_cable(pos_1 : Vector3, pos_2 : Vector3):
 	cable.look_at(pos_1)
 	cable.x_alligned = false
 
-
+func move_poles_collisions():
+	for pole in %Pole_holder.get_children():
+		if pole is Pole:
+			var col : CollisionShape3D = pole.get_collision()
+			col.reparent(%Poles_body)
+	for pole in %Just_poles.get_children():
+		if pole is Pole:
+			var col : CollisionShape3D = pole.get_collision()
+			col.reparent(%Poles_body)
 
 
 
