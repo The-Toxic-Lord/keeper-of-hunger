@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://cj63x6ko5xkgm"
+path="res://.godot/imported/Main_gate.map-7f5ddf671f769e8ed62abfea2904bc2d.tres"
+
+[deps]
+
+source_file="res://Trenchbroom/maps/Main_gate.map"
+dest_files=["res://.godot/imported/Main_gate.map-7f5ddf671f769e8ed62abfea2904bc2d.tres"]
+
+[params]
+

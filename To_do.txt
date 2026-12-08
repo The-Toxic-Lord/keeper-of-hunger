@@ -5,14 +5,24 @@ Enemy model
 	animations
 Coprpses models
 Car models
-Houses
+
+Houses:
+	+- Guard house
+	- Hunter's house
+	- Ded house
+	- Watcher house
+	- Transformer
+
+
+
 Fences
 	plots fence
-	main fence
+	+ main fence
+
 Sfx
 
 Player UI
-	Stamina
+	Stamina - как в peak, её съедает холод и голод
 	Pockets
 
 Time/weather change
@@ -20,12 +30,14 @@ Time/weather change
 Pickup models
 	Flashlight
 	Batteries
-
-Map generator
-
-Models:
+	Rifle
+	Bullets
+	Heat packs
+	Food
 	Camera
-	
+
+Map generator:
+	generation algorithm
 
 
 
