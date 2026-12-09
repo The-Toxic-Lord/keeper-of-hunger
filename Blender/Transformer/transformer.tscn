@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://bk4cmnfkxgbj0" path="res://Blender/Transformer/transformer.gd" id="1_4urqs"]
 [ext_resource type="ArrayMesh" uid="uid://da3o021b2utkm" path="res://Blender/Transformer/Transformer_frame.tres" id="1_fe2p0"]
 [ext_resource type="ArrayMesh" uid="uid://dhq5bj0b357wp" path="res://Blender/Transformer/Transformer_door.tres" id="2_jvmn0"]
-[ext_resource type="Script" uid="uid://bhldqf2fua223" path="res://Door_test.gd" id="2_lkkeo"]
+[ext_resource type="Script" uid="uid://bhldqf2fua223" path="res://Map_manager/Door/Door_test.gd" id="2_lkkeo"]
 [ext_resource type="Texture2D" uid="uid://c6y0uij8yjvd3" path="res://Trenchbroom/textures/fcidade/PSX Warning Signs/A_classic/signs/Sign009.png" id="4_lkkeo"]
 [ext_resource type="PackedScene" uid="uid://blmu6rch4e3g7" path="res://Blender/Transformer/switch.tscn" id="5_4urqs"]
 

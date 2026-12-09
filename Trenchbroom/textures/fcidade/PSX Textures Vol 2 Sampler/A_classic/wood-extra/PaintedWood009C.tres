@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cgy03igwi1o78"]
+
+[ext_resource type="Texture2D" uid="uid://djlewunlumbj" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/A_classic/wood-extra/PaintedWood009C.png" id="1_06rid"]
+
+[resource]
+albedo_texture = ExtResource("1_06rid")
+metallic_specular = 0.0
+texture_filter = 2

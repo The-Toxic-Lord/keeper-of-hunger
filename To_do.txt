@@ -19,7 +19,12 @@ Fences
 	plots fence
 	+ main fence
 
-Sfx
+Sfx:
+	- door stuck
+	- lock open
+	- door open
+	- trans door open
+	- switch flicked
 
 Player UI
 	Stamina - как в peak, её съедает холод и голод

@@ -1,0 +1,49 @@
+[gd_scene format=4 uid="uid://c373x55epku82"]
+
+[ext_resource type="Script" uid="uid://sl5hr8a23wck" path="res://Map_manager/Door/door_node.gd" id="1_dxvmn"]
+[ext_resource type="Script" uid="uid://bhldqf2fua223" path="res://Map_manager/Door/Door_test.gd" id="2_th0ra"]
+[ext_resource type="Texture2D" uid="uid://dssf2sm3gihkp" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007.png" id="3_7tjd1"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hebe0"]
+albedo_texture = ExtResource("3_7tjd1")
+metallic_specular = 0.0
+texture_filter = 2
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_gjwje"]
+_surfaces = [{
+"aabb": AABB(-0.25, 0, -0.75, 0.5, 2.5, 1.5),
+"attribute_data": PackedByteArray("AAAAAP7/774AAAAA/v/PvgAAIL///8++AAAgv///774BACC/AACAPwEAIL8AACA/AACAswAAID8AAICzAACAPwQA0D4AAIC/BADwPgAAgL8EAPA+AAAgvwQA0D4AACC//P/PPgAAgD/8/88+AAAgP/z/7z4AACA//P/vPgAAgD8AAIAzAACAvwAAgDMAACC///8fvwAAIL///x+/AACAvwAAIL8BAPA+AAAgvwEA0D4AAAAAAgDQPgAAAAACAPA+AAAAvwAAYD4AAPC+AABgPgAA8L4AAKA+AAAAvwAAoD4AADQ/AACgPgAALD8AAKA+AAAsPwAAYD4AADQ/AABgPgAANL8AAPC+AAA0vwAAAL8AACy/AAAAvwAALL8AAPC+AAA0PwAA8L4AACw/AADwvgAALD8AAAC/AAA0PwAAAL8AADS/AABgPgAALL8AAGA+AAAsvwAAoD4AADS/AACgPgAAAD8AAKA+AADwPgAAoD4AAPA+AABgPgAAAD8AAGA+AAAAvwAAYD4AAPC+AABgPgAA8L4AAKA+AAAAvwAAoD4AADQ/AACgPgAALD8AAKA+AAAsPwAAYD4AADQ/AABgPgAANL8AAPC+AAA0vwAAAL8AACy/AAAAvwAALL8AAPC+AAA0PwAA8L4AACw/AADwvgAALD8AAAC/AAA0PwAAAL8AADS/AABgPgAALL8AAGA+AAAsvwAAoD4AADS/AACgPgAAAD8AAKA+AADwPgAAoD4AAPA+AABgPgAAAD8AAGA+"),
+"format": 34359742487,
+"index_count": 108,
+"index_data": PackedByteArray("AAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8AEAARABIAEAASABMAFAAVABYAFAAWABcAGAAZABoAGAAaABsAHAAdAB4AHAAeAB8AIAAhACIAIAAiACMAJAAlACYAJAAmACcAKAApACoAKAAqACsALAAtAC4ALAAuAC8AMAAxADIAMAAyADMANAA1ADYANAA2ADcAOAA5ADoAOAA6ADsAPAA9AD4APAA+AD8AQABBAEIAQABCAEMARABFAEYARABGAEcA"),
+"material": SubResource("StandardMaterial3D_hebe0"),
+"name": "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 72,
+"vertex_data": PackedByteArray("AAAAPgAAIEAAAEC/AAAAvgAAIEAAAEC/AAAAvgAAAAAAAEC/AAAAPgAAAAAAAEC/AAAAvgAAAAAAAEA/AAAAvgAAAAAAAEC/AAAAvgAAIEAAAEC/AAAAvgAAIEAAAEA/AAAAvgAAAAAAAEA/AAAAPgAAAAAAAEA/AAAAPgAAAAAAAEC/AAAAvgAAAAAAAEC/AAAAvgAAIEAAAEA/AAAAvgAAIEAAAEC/AAAAPgAAIEAAAEC/AAAAPgAAIEAAAEA/AAAAPgAAIEAAAEA/AAAAPgAAIEAAAEC/AAAAPgAAAAAAAEC/AAAAPgAAAAAAAEA/AAAAPgAAAAAAAEA/AAAAvgAAAAAAAEA/AAAAvgAAIEAAAEA/AAAAPgAAIEAAAEA/AACAPgAAuD8AABC/AAAAPgAAuD8AABC/AAAAPgAAiD8AABC/AACAPgAAiD8AABC/AAAAPgAAiD8AAOC+AAAAPgAAiD8AABC/AAAAPgAAuD8AABC/AAAAPgAAuD8AAOC+AAAAPgAAiD8AAOC+AACAPgAAiD8AAOC+AACAPgAAiD8AABC/AAAAPgAAiD8AABC/AAAAPgAAuD8AAOC+AAAAPgAAuD8AABC/AACAPgAAuD8AABC/AACAPgAAuD8AAOC+AACAPgAAuD8AAOC+AACAPgAAuD8AABC/AACAPgAAiD8AABC/AACAPgAAiD8AAOC+AACAPgAAiD8AAOC+AAAAPgAAiD8AAOC+AAAAPgAAuD8AAOC+AACAPgAAuD8AAOC+AAAAvgAAuD8AABC/AACAvgAAuD8AABC/AACAvgAAiD8AABC/AAAAvgAAiD8AABC/AACAvgAAiD8AAOC+AACAvgAAiD8AABC/AACAvgAAuD8AABC/AACAvgAAuD8AAOC+AACAvgAAiD8AAOC+AAAAvgAAiD8AAOC+AAAAvgAAiD8AABC/AACAvgAAiD8AABC/AACAvgAAuD8AAOC+AACAvgAAuD8AABC/AAAAvgAAuD8AABC/AAAAvgAAuD8AAOC+AAAAvgAAuD8AAOC+AAAAvgAAuD8AABC/AAAAvgAAiD8AABC/AAAAvgAAiD8AAOC+AAAAvgAAiD8AAOC+AACAvgAAiD8AAOC+AACAvgAAuD8AAOC+AAAAvgAAuD8AAOC+//////9//////////3//////////f/////////9///8AAP9//3///wAA/3//f///AAD/f/9///8AAP9//3////9/AAD///+//38AAP///7//fwAA////v/9/AAD///+//3///////7//f///////v/9///////+//3///////7////9//3///////3//f///////f/9///////9//3////9//3//f////3//f/9/////f/9//3////9//3//f////////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+/")
+}]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_kylbx"]
+points = PackedVector3Array(0.125, 2.5, 0.75, 0.125, 0, 0.75, -0.125, 2.5, 0.75, -0.125, 0, 0.75, 0.125, 2.5, -0.75, 0.125, 0, -0.75, -0.125, 2.5, -0.75, -0.125, 0, -0.75)
+
+[node name="Door_node" type="Node3D" unique_id=272476652]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+script = ExtResource("1_dxvmn")
+locked = null
+lock_id = null
+
+[node name="Door" type="StaticBody3D" parent="." unique_id=598698216]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.7254791)
+rotation_edit_mode = 1
+collision_mask = 0
+script = ExtResource("2_th0ra")
+q_open = Quaternion(0, 0.7933533, 0, 0.6087614)
+
+[node name="entity_0_mesh_instance" type="MeshInstance3D" parent="Door" unique_id=2105799687]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.75)
+mesh = SubResource("ArrayMesh_gjwje")
+
+[node name="entity_0_brush_0_collision_shape" type="CollisionShape3D" parent="Door" unique_id=1659661630]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.75)
+shape = SubResource("ConvexPolygonShape3D_kylbx")

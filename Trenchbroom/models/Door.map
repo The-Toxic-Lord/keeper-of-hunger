@@ -1,0 +1,36 @@
+// Game: Keeper_Of_Hunger
+// Format: Valve
+// entity 0
+{
+"mapversion" "220"
+"wad" ""
+"classname" "worldspawn"
+"_tb_mod" "Trenchbroom"
+// brush 0
+{
+( -24 -8 0 ) ( -24 -7 0 ) ( -24 -8 1 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007" [ 0 4.371139006309477e-08 0.999999999999999 -80 ] [ 0 -0.999999999999999 4.371139006309477e-08 -55.999996 ] 90 1 1
+( -24 -4 0 ) ( -24 -4 1 ) ( -23 -4 0 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007" [ -4.371139006309477e-08 0 0.999999999999999 -80.00001 ] [ 0.999999999999999 0 4.371139006309477e-08 104 ] 0 1 1
+( -24 -8 0 ) ( -23 -8 0 ) ( -24 -7 0 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007" [ 4.371139006309477e-08 0.999999999999999 0 56.000015 ] [ -0.999999999999999 4.371139006309477e-08 0 -104 ] 90 1 1
+( 24 8 80 ) ( 24 9 80 ) ( 25 8 80 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007" [ -4.371139006309477e-08 0.999999999999999 0 55.999985 ] [ 0.999999999999999 4.371139006309477e-08 0 104 ] 0 1 1
+( 24 4 16 ) ( 25 4 16 ) ( 24 4 17 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007" [ 4.371139006309477e-08 0 0.999999999999999 -79.99999 ] [ -0.999999999999999 0 4.371139006309477e-08 -104 ] 0 1 1
+( 24 8 16 ) ( 24 8 17 ) ( 24 9 16 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007" [ 0 -4.371139006309477e-08 0.999999999999999 -80 ] [ 0 0.999999999999999 4.371139006309477e-08 56.000004 ] 90 1 1
+}
+// brush 1
+{
+( -18 4 38 ) ( -18 5 38 ) ( -18 4 39 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007" [ 0 -1 0 -56 ] [ 0 0 -1 74 ] 0 1 1
+( -20 4 38 ) ( -20 4 39 ) ( -19 4 38 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007" [ 1 0 0 104 ] [ 0 0 -1 74 ] 90 1 1
+( -20 4 34 ) ( -19 4 34 ) ( -20 5 34 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007" [ -1 0 0 -104 ] [ 0 -1 0 -56 ] 0 1 1
+( -12 8 46 ) ( -12 9 46 ) ( -11 8 46 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007" [ 1 0 0 104 ] [ 0 -1 0 -56 ] 90 1 1
+( -12 8 46 ) ( -11 8 46 ) ( -12 8 47 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007" [ -1 0 0 -104 ] [ 0 0 -1 74 ] 90 1 1
+( -14 8 46 ) ( -14 8 47 ) ( -14 9 46 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007" [ 0 1 0 56 ] [ 0 0 -1 74 ] 0 1 1
+}
+// brush 2
+{
+( -18 -8 38 ) ( -18 -7 38 ) ( -18 -8 39 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007" [ 0 -1 0 -68 ] [ 0 0 -1 74 ] 180 1 1
+( -20 -8 38 ) ( -20 -8 39 ) ( -19 -8 38 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007" [ 1 0 0 104 ] [ 0 0 -1 74 ] 270 1 1
+( -20 -8 34 ) ( -19 -8 34 ) ( -20 -7 34 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007" [ -1 0 0 -104 ] [ 0 -1 0 -68 ] 180 1 1
+( -12 -4 46 ) ( -12 -3 46 ) ( -11 -4 46 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007" [ 1 0 0 104 ] [ 0 -1 0 -68 ] 270 1 1
+( -12 -4 46 ) ( -11 -4 46 ) ( -12 -4 47 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007" [ -1 0 0 -104 ] [ 0 0 -1 74 ] 270 1 1
+( -14 -4 46 ) ( -14 -4 47 ) ( -14 -3 46 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007" [ 0 1 0 68 ] [ 0 0 -1 74 ] 180 1 1
+}
+}

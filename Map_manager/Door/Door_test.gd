@@ -8,13 +8,21 @@ class_name Door_test
 @export var switch_time : float = 0.5
 
 @export var opened := false
+@export var locked := false
+@export var lock_id : int = 0
+@export var powered := true
 
 var tween : Tween
 
 func _ready() -> void:
 	quaternion = q_closed if !opened else q_open
 
-func switch():
+func switch(id : int = 0):
+	if !powered:
+		return
+	if locked:
+		check_lock_id(id)
+		return
 	var delta := switch_time
 	if tween and tween.is_running():
 		delta = tween.get_total_elapsed_time()
@@ -23,3 +31,16 @@ func switch():
 	var targ_q : Quaternion = q_closed if opened else q_open
 	tween.tween_property(self, "quaternion", targ_q, delta)
 	opened = !opened
+
+func check_lock_id(id : int = 0):
+	if lock_id == id:
+		locked = false
+		switch(id)
+
+
+
+
+
+
+
+#
