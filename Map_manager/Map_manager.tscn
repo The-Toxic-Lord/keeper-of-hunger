@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://43eytpqorapd" path="res://Blender/Cable/Cable.glb" id="5_lfklc"]
 [ext_resource type="Resource" uid="uid://dqmujjk2x7gdm" path="res://Map_manager/Fence_generator/Fence_datas/hunter.tres" id="5_sqa8t"]
 [ext_resource type="Script" uid="uid://uw1645yc2v2c" path="res://Blender/Cable/Cable.gd" id="6_cmg7n"]
+[ext_resource type="Resource" uid="uid://brxlg02omj4hr" path="res://Map_manager/Fence_generator/Fence_datas/Transformer_plot.tres" id="6_l4q85"]
 [ext_resource type="Script" uid="uid://b3y6lwbltr4wk" path="res://Map_manager/Map_holder/map_holder.gd" id="6_s1fu3"]
 [ext_resource type="Script" uid="uid://dro2f01p58h1c" path="res://Map_manager/weather_manager.gd" id="7_cmg7n"]
 [ext_resource type="PackedScene" uid="uid://vkvddcnkpny6" path="res://Map_manager/Fence_generator/Fence_generator.tscn" id="9_ygofg"]
@@ -36,6 +37,7 @@
 [ext_resource type="Material" uid="uid://0kqo71y0dyk0" path="res://Trenchbroom/textures/tamal_PSX_Horror_Textures/Wood/wood_planks_rotten_64.tres" id="32_jsi5r"]
 [ext_resource type="Material" uid="uid://w4prbcelxx6" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Tiny Texture Pack 2 - 128x128/128x128/Wood/Wood_11-128x128.tres" id="33_xp3cn"]
 [ext_resource type="Material" uid="uid://cbtsi4tttvc77" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Base Materials Pack 128x128/Base Materials 128x128/Wood/Mat_Wood_Brown_02-128x128.tres" id="34_xp3cn"]
+[ext_resource type="PackedScene" uid="uid://bp8mn1kcumpv8" path="res://Blender/Transformer/transformer.tscn" id="37_70vse"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2ea6k"]
 
@@ -1284,6 +1286,24 @@ points = PackedVector3Array(-6, 0.75, 0.5, -6, 1.5500002, 0.5, -8, 0.75, 0.5, -8
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_uj2sj"]
 points = PackedVector3Array(-5.9999995, 1.125, 1.4999999, -6.25, 1.125, 1.4999999, -6, 0.75, 1.5, -6.25, 0.75, 1.5, -6, 1.3750001, 1.3749998, -6.25, 1.3750001, 1.3749998, -6, 1.7500001, 1, -6.25, 1.7500001, 1, -6, 0.75, 0.5, -6, 1.375, 0.62500006, -5.9999995, 1.125, 0.5, -6.25, 0.75, 0.5, -6.25, 1.375, 0.62500006, -6.25, 1.125, 0.5)
 
+[sub_resource type="ArrayMesh" id="ArrayMesh_l4q85"]
+_surfaces = [{
+"aabb": AABB(-15, -0.5, -19, 30, 1, 40),
+"attribute_data": PackedByteArray("AABwwAAAAL4AAHBAAAAAvgAAcEAAAAA+AABwwAAAAD4AAKhAAAAAPgAAmMAAAAA+AACYwAAAAL4AAKhAAAAAvgAAqMAAAHBAAACowAAAcMAAAJhAAABwwAAAmEAAAHBAAACoQAAAcEAAAJjAAABwQAAAmMAAAHDAAACoQAAAcMAAAKjAAAAAvgAAmEAAAAC+AACYQAAAAD4AAKjAAAAAPgAAcEAAAAA+AABwwAAAAD4AAHDAAAAAvgAAcEAAAAC+"),
+"format": 34359742487,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8AEAARABIAEAASABMAFAAVABYAFAAWABcA"),
+"material": ExtResource("14_s1fu3"),
+"name": "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AABwQQAAAD8AAJjBAABwwQAAAD8AAJjBAABwwQAAAL8AAJjBAABwQQAAAL8AAJjBAABwwQAAAL8AAKhBAABwwQAAAL8AAJjBAABwwQAAAD8AAJjBAABwwQAAAD8AAKhBAABwwQAAAL8AAKhBAABwQQAAAL8AAKhBAABwQQAAAL8AAJjBAABwwQAAAL8AAJjBAABwwQAAAD8AAKhBAABwwQAAAD8AAJjBAABwQQAAAD8AAJjBAABwQQAAAD8AAKhBAABwQQAAAD8AAKhBAABwQQAAAD8AAJjBAABwQQAAAL8AAJjBAABwQQAAAL8AAKhBAABwQQAAAL8AAKhBAABwwQAAAL8AAKhBAABwwQAAAD8AAKhBAABwQQAAAD8AAKhB/////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+/")
+}]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_vbp46"]
+points = PackedVector3Array(15, 0.5, 21, 15, -0.5, 21, -15, 0.5, 21, -15, -0.5, 21, 15, 0.5, -19, 15, -0.5, -19, -15, 0.5, -19, -15, -0.5, -19)
+
 [node name="Map_manager" type="Node3D" unique_id=1434210154 node_paths=PackedStringArray("player", "targ")]
 script = ExtResource("1_udo0b")
 player = NodePath("Node3D")
@@ -1291,7 +1311,8 @@ fences_data = Array[ExtResource("2_ygofg")]([ExtResource("3_0t8j1")])
 fence_gen = ExtResource("9_ygofg")
 fence_data_preset = Dictionary[Vector2i, ExtResource("2_ygofg")]({
 Vector2i(0, 0): ExtResource("5_sqa8t"),
-Vector2i(0, 3): null
+Vector2i(0, 3): null,
+Vector2i(2, 3): ExtResource("6_l4q85")
 })
 targ = NodePath("map_holder/Plots_holder_04")
 
@@ -1662,7 +1683,6 @@ transform = Transform3D(1, 0, 0, 0, -0.69276756, 0.72116095, 0, -0.72116095, -0.
 environment = SubResource("Environment_ehygg")
 
 [node name="Node3D" parent="." unique_id=1427418035 instance=ExtResource("1_2ckh6")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.951892, 0, -157.89658)
 walk_speed = 4.0
 sprint_speed = 20.0
 crouch_speed = 2.0
@@ -1824,73 +1844,73 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -86)
 [node name="Pole11" parent="Pole_holder/Just_poles" unique_id=725667960 instance=ExtResource("11_blpyi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 86)
 
-[node name="Pole_light_01" parent="Pole_holder" unique_id=304096687 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_01" parent="Pole_holder" unique_id=304096687 groups=["Transformator_switch_1"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.993, 0, -3)
 
-[node name="Pole_light_02" parent="Pole_holder" unique_id=189772328 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_02" parent="Pole_holder" unique_id=189772328 groups=["Transformator_switch_1"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 90, 0, -3)
 
-[node name="Pole_light_03" parent="Pole_holder" unique_id=3124649 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_03" parent="Pole_holder" unique_id=3124649 groups=["Transformator_switch_1"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 150, 0, -3)
 
-[node name="Pole_light_04" parent="Pole_holder" unique_id=1336966118 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_04" parent="Pole_holder" unique_id=1336966118 groups=["Transformator_switch_1"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, -44)
 
-[node name="Pole_light_05" parent="Pole_holder" unique_id=810792928 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_05" parent="Pole_holder" unique_id=810792928 groups=["Transformator_switch_1"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, -129)
 
-[node name="Pole_light_06" parent="Pole_holder" unique_id=1692050416 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_06" parent="Pole_holder" unique_id=1692050416 groups=["Transformator_switch_1"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 43)
 
-[node name="Pole_light_07" parent="Pole_holder" unique_id=243846016 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_07" parent="Pole_holder" unique_id=243846016 groups=["Transformator_switch_1"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 129)
 
-[node name="Pole_light_08" parent="Pole_holder" unique_id=1341639669 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_08" parent="Pole_holder" unique_id=1341639669 groups=["Transformator_switch_1"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 180, 0, -44)
 
-[node name="Pole_light_09" parent="Pole_holder" unique_id=718139072 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_09" parent="Pole_holder" unique_id=718139072 groups=["Transformator_switch_1"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 180, 0, -129)
 
-[node name="Pole_light_10" parent="Pole_holder" unique_id=1657963637 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_10" parent="Pole_holder" unique_id=1657963637 groups=["Transformator_switch_1"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 180, 0, 43)
 
-[node name="Pole_light_11" parent="Pole_holder" unique_id=157807521 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_11" parent="Pole_holder" unique_id=157807521 groups=["Transformator_switch_1"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 180, 0, 129)
 
-[node name="Pole_light_12" parent="Pole_holder" unique_id=460609720 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_12" parent="Pole_holder" unique_id=460609720 groups=["Transformator_switch_2"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.993, 0, -89)
 
-[node name="Pole_light_13" parent="Pole_holder" unique_id=752184674 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_13" parent="Pole_holder" unique_id=752184674 groups=["Transformator_switch_2"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 90, 0, -89)
 
-[node name="Pole_light_14" parent="Pole_holder" unique_id=1247601489 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_14" parent="Pole_holder" unique_id=1247601489 groups=["Transformator_switch_2"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 150, 0, -89)
 
-[node name="Pole_light_15" parent="Pole_holder" unique_id=324863670 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_15" parent="Pole_holder" unique_id=324863670 groups=["Transformator_switch_3"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.993, 0, 83)
 
-[node name="Pole_light_16" parent="Pole_holder" unique_id=168551624 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_16" parent="Pole_holder" unique_id=168551624 groups=["Transformator_switch_3"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 90, 0, 83)
 
-[node name="Pole_light_17" parent="Pole_holder" unique_id=763973905 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_17" parent="Pole_holder" unique_id=763973905 groups=["Transformator_switch_3"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 150, 0, 83)
 
-[node name="Pole_light_18" parent="Pole_holder" unique_id=466693659 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_18" parent="Pole_holder" unique_id=466693659 groups=["Transformator_switch_3"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 29.993, 0, 175)
 
-[node name="Pole_light_19" parent="Pole_holder" unique_id=1131548223 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_19" parent="Pole_holder" unique_id=1131548223 groups=["Transformator_switch_3"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 90, 0, 175)
 
-[node name="Pole_light_20" parent="Pole_holder" unique_id=167104465 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_20" parent="Pole_holder" unique_id=167104465 groups=["Transformator_switch_3"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 150, 0, 175)
 
-[node name="Pole_light_21" parent="Pole_holder" unique_id=1384668739 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_21" parent="Pole_holder" unique_id=1384668739 groups=["Transformator_switch_2"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.993, 0, -175)
 
-[node name="Pole_light_22" parent="Pole_holder" unique_id=754937967 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_22" parent="Pole_holder" unique_id=754937967 groups=["Transformator_switch_2"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 90, 0, -175)
 
-[node name="Pole_light_23" parent="Pole_holder" unique_id=1374146328 instance=ExtResource("4_lfklc")]
+[node name="Pole_light_23" parent="Pole_holder" unique_id=1374146328 groups=["Transformator_switch_2"] instance=ExtResource("4_lfklc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 150, 0, -175)
 
 [node name="Fence_holder" type="Node3D" parent="." unique_id=1772933864]
@@ -3325,3 +3345,40 @@ shape = SubResource("ConvexPolygonShape3D_uj2sj")
 
 [node name="Navigation_meshes" type="Node3D" parent="." unique_id=1487886307]
 unique_name_in_owner = true
+
+[node name="FuncGodotMap3" type="Node3D" parent="." unique_id=2093853182]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75, -0.5, -24)
+script = ExtResource("18_rwu8d")
+local_map_file = "uid://c0la2pj0uua5p"
+map_settings = ExtResource("19_6fd6w")
+metadata/_custom_type_script = "uid://cwu5cf7a0awcd"
+
+[node name="entity_0_worldspawn" type="StaticBody3D" parent="FuncGodotMap3" unique_id=2050516690]
+collision_mask = 0
+
+[node name="entity_0_mesh_instance" type="MeshInstance3D" parent="FuncGodotMap3/entity_0_worldspawn" unique_id=1446709546]
+mesh = SubResource("ArrayMesh_l4q85")
+
+[node name="entity_0_brush_0_collision_shape" type="CollisionShape3D" parent="FuncGodotMap3/entity_0_worldspawn" unique_id=937559024]
+shape = SubResource("ConvexPolygonShape3D_vbp46")
+
+[node name="Transformer" parent="." unique_id=1068646819 instance=ExtResource("37_70vse")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 79.66183, 0, -6.270174)
+
+[node name="Node3D" type="Node3D" parent="Transformer" unique_id=1835123494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.30934906, 3.2879276, 0)
+
+[node name="Node3D2" type="Node3D" parent="Transformer" unique_id=354593107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.30934906, 3.2879276, -0.44351542)
+
+[node name="Node3D3" type="Node3D" parent="Transformer" unique_id=1934721266]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.30934906, 3.2879276, 0.44769385)
+
+[node name="Node3D4" type="Node3D" parent="Transformer" unique_id=846211991]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27091217, 3.2879276, 0)
+
+[node name="Node3D5" type="Node3D" parent="Transformer" unique_id=1705609290]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27091217, 3.2879276, -0.44351542)
+
+[node name="Node3D6" type="Node3D" parent="Transformer" unique_id=1484584920]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27091217, 3.2879276, 0.44769385)

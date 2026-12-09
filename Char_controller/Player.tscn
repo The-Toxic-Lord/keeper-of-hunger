@@ -18,3 +18,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
 
 [node name="SpotLight3D" type="SpotLight3D" parent="Camera3D" unique_id=258565340]
 spot_range = 20.0
+
+[node name="Interact_check" type="RayCast3D" parent="Camera3D" unique_id=471551819]
+unique_name_in_owner = true
+target_position = Vector3(0, 0, -2)

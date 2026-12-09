@@ -1,0 +1,25 @@
+extends StaticBody3D
+
+class_name Door_test
+
+
+@export var q_closed : Quaternion
+@export var q_open : Quaternion
+@export var switch_time : float = 0.5
+
+@export var opened := false
+
+var tween : Tween
+
+func _ready() -> void:
+	quaternion = q_closed if !opened else q_open
+
+func switch():
+	var delta := switch_time
+	if tween and tween.is_running():
+		delta = tween.get_total_elapsed_time()
+		tween.kill()
+	tween = create_tween()
+	var targ_q : Quaternion = q_closed if opened else q_open
+	tween.tween_property(self, "quaternion", targ_q, delta)
+	opened = !opened

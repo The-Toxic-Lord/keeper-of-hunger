@@ -1,0 +1,42 @@
+extends StaticBody3D
+
+class_name Switch
+
+@onready var animation_player: AnimationPlayer = $AnimationPlayer
+signal turn_on
+signal turn_off
+
+@export var state := false
+@export var sfx : AudioStream
+@export var power := false
+
+@export var group_name : String = ""
+
+func send():
+	if state and power:
+		turn_on.emit()
+		if group_name != "":
+			get_tree().call_group(group_name, "turn_on")
+	else:
+		if group_name != "":
+			get_tree().call_group(group_name, "turn_off")
+		turn_off.emit()
+
+func switch():
+	if !state:
+		animation_player.play("turn_on")
+		state = true
+	else:
+		animation_player.play("turn_off")
+		state = false
+	send()
+
+func switch_on():
+	if state:
+		return
+	switch()
+
+func switch_off():
+	if !state:
+		return
+	switch()

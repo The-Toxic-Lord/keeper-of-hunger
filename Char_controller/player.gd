@@ -112,9 +112,12 @@ func height_changed():
 	var cap_shape : CapsuleShape3D = collision_shape_3d.shape
 	is_crouching = cap_shape.height == crouch_height
 
-
-
-
+@onready var interact_check: RayCast3D = %Interact_check
+func _input(event: InputEvent) -> void:
+	if event.is_action_pressed("Interact"):
+		var target = interact_check.get_collider()
+		if target is Door_test or target is Switch:
+			target.switch()
 
 
 

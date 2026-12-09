@@ -65,6 +65,7 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_hwlgy")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_udo0b"]
+resource_local_to_scene = true
 albedo_texture = ExtResource("1_nfd3g")
 emission_enabled = true
 emission = Color(1, 1, 1, 1)

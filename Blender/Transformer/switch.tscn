@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://blmu6rch4e3g7"]
+
+[ext_resource type="Texture2D" uid="uid://djem4q2j5xbvs" path="res://Aseprite/Switch.png" id="1_7e82d"]
+[ext_resource type="Script" uid="uid://dp5p3myerkqfy" path="res://switch.gd" id="1_u5ele"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h0aqh"]
+resource_local_to_scene = true
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("1_7e82d")
+uv1_scale = Vector3(0.5, 1, 1)
+texture_filter = 0
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_m8u4e"]
+size = Vector2(0.2, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vwy4y"]
+size = Vector3(0.049224854, 0.39803696, 0.18972778)
+
+[sub_resource type="Animation" id="Animation_2dro2"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MeshInstance3D:material_override:uv1_offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_1ni18"]
+resource_name = "turn_off"
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MeshInstance3D:material_override:uv1_offset")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.099999994),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.5, 0, 0), Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_u5ele"]
+resource_name = "switch"
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MeshInstance3D:material_override:uv1_offset")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0.5, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2dro2"]
+_data = {
+&"RESET": SubResource("Animation_2dro2"),
+&"turn_off": SubResource("Animation_1ni18"),
+&"turn_on": SubResource("Animation_u5ele")
+}
+
+[node name="Switch" type="StaticBody3D" unique_id=1368220731]
+script = ExtResource("1_u5ele")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=79360094]
+transform = Transform3D(-4.3711385e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 1, -4.371139e-08, 0, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_h0aqh")
+mesh = SubResource("PlaneMesh_m8u4e")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1128305883]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.03189843, 0.011865616, 0.0005340576)
+shape = SubResource("BoxShape3D_vwy4y")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2025005346]
+libraries/ = SubResource("AnimationLibrary_2dro2")

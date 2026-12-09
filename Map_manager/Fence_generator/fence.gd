@@ -221,7 +221,15 @@ func make_multi_poles(pole_mesh : Mesh):
 	for i in pos.size():
 		multimesh.set_instance_transform(i, Transform3D(Basis.IDENTITY, pos[i]))
 
-
+@export_tool_button("cut_children") var cut_bt = cut_children
+func cut_children():
+	var children : Array[Node] = %Gates_holder.get_children()
+	if children.size() == 1:
+		return
+	for i in children.size():
+		if i == 0:
+			continue
+		children[i].queue_free()
 
 
 

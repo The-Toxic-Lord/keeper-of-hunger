@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Fence_data" format=3 uid="uid://brxlg02omj4hr"]
+
+[ext_resource type="ArrayMesh" uid="uid://deeihdv3ns5h8" path="res://Blender/privacy_fence/Fence_1.obj" id="1_yqw23"]
+[ext_resource type="Script" uid="uid://deb4ic046yony" path="res://Map_manager/Fence_generator/Fence_data.gd" id="2_0qiqi"]
+
+[resource]
+script = ExtResource("2_0qiqi")
+mesh = ExtResource("1_yqw23")
+mesh_collision = Vector3(2, 2, 0.03)
+plot_size = Vector2(30, 34)
+plot_offset = Vector2(0, -3)
+gates_pos = Array[Vector3]([Vector3(-8, 0, 14)])
+gates_size = Array[Vector3]([Vector3(1, 1, 1)])
+gates_q = Array[Quaternion]([Quaternion(0, 0, 0, 1)])

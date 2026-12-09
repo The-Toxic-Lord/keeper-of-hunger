@@ -24,6 +24,10 @@ func _ready() -> void:
 	#await connect_with_cable($Node3D2.position, $Node3D3.position)
 	await %Weather_manager.get_objects_links()
 	%Weather_manager.set_set("strong")
+	
+	var transformer: StaticBody3D = $Transformer
+	for switch : Switch in transformer.switch_array:
+		switch.send()
 
 @export var fences_data : Array[Fence_data] = []
 @export var fence_gen : PackedScene
