@@ -220,7 +220,7 @@ func make_multi_poles(pole_mesh : Mesh):
 	multimesh.instance_count = pos.size()
 	for i in pos.size():
 		multimesh.set_instance_transform(i, Transform3D(Basis.IDENTITY, pos[i]))
-	
+
 
 
 

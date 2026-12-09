@@ -7,6 +7,8 @@ class_name Map_manager
 @onready var map_holder: Map_holder = %map_holder
 @onready var fence_holder: Node3D = %Fence_holder
 @onready var street_holder: Node3D = %Street_holder
+@onready var navigation_meshes: Node3D = %Navigation_meshes
+
 
 func _ready() -> void:
 	if Engine.is_editor_hint():
@@ -55,8 +57,11 @@ func load_main_streets():
 			var street_node : Node3D = preload("res://Map_manager/Street/main_street_collision.tscn").duplicate(true).instantiate()
 			street_holder.add_child(street_node)
 			street_node.global_position = child.global_position
-			for col : CollisionShape3D in street_node.get_children():
-				col.reparent(street_holder)
+			for col in street_node.get_children():
+				if col is CollisionShape3D:
+					col.reparent(street_holder)
+				elif col is NavigationRegion3D:
+					col.reparent(navigation_meshes)
 			street_node.position.y += 0.5
 			pos.append(street_node.transform)
 			street_node.queue_free()
@@ -74,8 +79,11 @@ func load_side_streets():
 			var street_node : Node3D = preload("res://Map_manager/Street/side_streen_collision.tscn").duplicate(true).instantiate()
 			street_holder.add_child(street_node)
 			street_node.global_position = child.global_position
-			for col : CollisionShape3D in street_node.get_children():
-				col.reparent(street_holder)
+			for col in street_node.get_children():
+				if col is CollisionShape3D:
+					col.reparent(street_holder)
+				elif col is NavigationRegion3D:
+					col.reparent(navigation_meshes)
 			street_node.position.y += 0.5
 			pos.append(street_node.transform)
 			street_node.queue_free()
@@ -168,6 +176,10 @@ func move_poles_collisions():
 		if pole is Pole:
 			var col : CollisionShape3D = pole.get_collision()
 			col.reparent(%Poles_body)
+
+
+
+
 
 
 

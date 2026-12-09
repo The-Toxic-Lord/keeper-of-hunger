@@ -9,7 +9,7 @@ Car models
 Houses:
 	+- Guard house
 	- Hunter's house
-	- Ded house
+	+- Ded house
 	- Watcher house
 	- Transformer
 
