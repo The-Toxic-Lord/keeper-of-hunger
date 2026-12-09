@@ -1,0 +1,8 @@
+Source materials: ambientCG (https://ambientcg.com), released under the Creative Commons CC0 1.0 Universal License.
+Credit is not required; it is given here anyway. The textures in this pack are converted versions of the following
+materials (file name = material id; page: https://ambientcg.com/a/<id>):
+
+
+metal-extra: PaintedMetal004, DiamondPlate008C, MetalPlates008, MetalPlates013, MetalWalkway013, CorrugatedSteel007A, PaintedMetal016, MetalWalkway011, PaintedMetal002, MetalWalkway006, PaintedMetal013, MetalPlates002, Rust004, PaintedMetal011, PaintedMetal009, Rust003, MetalWalkway003
+wood-extra: Planks021, WoodSiding008, WoodSiding005, Planks012, Planks001, WoodSiding009, Planks023B, Planks011, WoodSiding006, PaintedWood009C, Planks039, Planks004, Planks007, PaintedWood003, WoodSiding003, Planks015, Planks017, Planks018
+walls: PaintedPlaster017, Wallpaper001A, Plaster006, Facade017, Facade006, Wallpaper002A, PaintedBricks004, Facade018A, PaintedPlaster012, PaintedPlaster008, Wallpaper001B, PaintedPlaster009, PaintedPlaster005, PaintedPlaster003, PaintedPlaster018, PaintedBricks001

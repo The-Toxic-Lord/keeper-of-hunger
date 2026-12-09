@@ -1,0 +1,10 @@
+Source materials: ambientCG (https://ambientcg.com), released under the Creative Commons CC0 1.0 Universal License.
+Credit is not required; it is given here anyway. The textures in this pack are converted versions of the following
+materials (file name = material id; page: https://ambientcg.com/a/<id>):
+
+
+bark: Bark001, Bark012, Bark007, Bark002, Bark008, Bark009, Bark010
+wicker: Wicker004, Wicker013, Wicker001, Wicker003, Wicker009A, Wicker009B
+bamboo-tatami: Bamboo001C, Bamboo001B, Bamboo002C, Bamboo002A, Tatami004, Tatami006
+cork-clay-chips: Cork001, Cork003, WoodChips001, WoodChips003, Clay002
+cardboard: Cardboard001, Cardboard003

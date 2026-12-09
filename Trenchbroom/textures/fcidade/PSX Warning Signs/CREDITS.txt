@@ -1,0 +1,5 @@
+Source materials: ambientCG (https://ambientcg.com), released under the Creative Commons CC0 1.0 Universal License.
+Credit is not required; it is given here anyway. The textures in this pack are converted versions of the following
+materials (file name = material id; page: https://ambientcg.com/a/<id>):
+
+signs: Sign001, Sign002, Sign003, Sign004, Sign005, Sign006, Sign007, Sign008, Sign009, Sign010, Sign011, Sign012, Sign013, Sign014, Sign015, Sign016, Sign017, Sign018, Sign019, Sign020, Sign021, Sign022, Sign023, Sign024, Sign025, Sign026

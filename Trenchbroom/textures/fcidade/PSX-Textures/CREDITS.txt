@@ -1,0 +1,13 @@
+Source materials: ambientCG (https://ambientcg.com), released under the Creative Commons CC0 1.0 Universal License.
+Credit is not required; it is given here anyway. The textures in this pack are converted versions of the following
+materials (file name = material id; page: https://ambientcg.com/a/<id>):
+
+brick: Bricks060, Bricks066, Bricks059, Bricks051, Bricks085, Bricks003, Bricks058, Bricks097, Bricks074, Bricks075A
+concrete-stone: Concrete034, Concrete031, Concrete030, Concrete042A, Concrete032, Rock035, Rock020, Rock030, Rock029, Rocks011, PavingStones070
+plaster-paper: Plaster001, Plaster003, Plaster004, PaintedPlaster016, PaintedPlaster015, PaintedPlaster006, PaintedPlaster010
+tiles: Tiles040, Tiles074, Tiles078, Tiles036, Tiles052, Tiles075, Tiles045, Tiles093, Tiles032
+wood: Wood051, Wood049, WoodFloor051, Wood066, Wood026, Wood058, Wood027, WoodFloor040, Wood048, Wood060, Wood067
+metal: Metal032, Metal009, Metal046B, Metal007, Metal011, Metal027, Metal029, Metal038, Metal012
+ground-street: Road007, Ground037, Grass001, Grass004, Ground054, Ground048, Moss002, Grass003, Gravel023, Ground068, Ground003
+roofs-ceilings: OfficeCeiling001, OfficeCeiling002, RoofingTiles013A, RoofingTiles006, RoofingTiles003, RoofingTiles001, RoofingTiles014A, RoofingTiles002, RoofingTiles012A, RoofingTiles008, RoofingTiles007, RoofingTiles009
+carpet-fabric: Carpet016, Carpet012, Fabric019, Fabric036, Fabric061, Fabric066, Fabric028, Fabric023, Fabric026, Fabric030
