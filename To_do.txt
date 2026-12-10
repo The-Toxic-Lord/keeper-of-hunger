@@ -14,7 +14,6 @@ Houses:
 	+- Transformer
 
 camera FOV sprint
-change weapon clipping on pickup/drop
 
 Fences
 	plots fence

@@ -9,7 +9,7 @@ resource_name = "hunting_rifle"
 vertex_color_use_as_albedo = true
 albedo_texture = ExtResource("3_t316i")
 use_z_clip_scale = true
-z_clip_scale = 0.95
+z_clip_scale = 0.9
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_g1iia"]
 _surfaces = [{
@@ -112,12 +112,13 @@ shadow_mesh = SubResource("ArrayMesh_so4fg")
 [sub_resource type="BoxShape3D" id="BoxShape3D_vwy4y"]
 size = Vector3(2.0913086, 0.399292, 0.25805664)
 
-[node name="Rifle" type="Area3D" unique_id=1903158362]
+[node name="Rifle" type="Area3D" unique_id=1903158362 node_paths=PackedStringArray("mesh_inst")]
 transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0, 0, 0)
 collision_layer = 4
 collision_mask = 4
 script = ExtResource("1_oc3pv")
 trans = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0, 0, 0)
+mesh_inst = NodePath("hunting_rifle")
 item_data = ExtResource("2_oc3pv")
 
 [node name="hunting_rifle" type="MeshInstance3D" parent="." unique_id=1639578832]

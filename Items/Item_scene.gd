@@ -3,6 +3,7 @@
 class_name Item_scene
 
 @export var trans : Transform3D
+@export var mesh_inst : MeshInstance3D
 
 func _ready() -> void:
 	if get_parent().name.find("Hand") >= 0:
@@ -12,6 +13,7 @@ func _ready() -> void:
 		item_data = item_data.duplicate(true)
 		item_data.item_node = self
 	quaternion = get_parent().quaternion * item_data.ground_scene.basis.get_rotation_quaternion()
+	drop()
 
 func set_data(_item_data : Item_data):
 	item_data = _item_data
@@ -40,9 +42,15 @@ func bake_g():
 	if item_data:
 		item_data.ground_scene = transform
 
+func drop():
+	var mesh : ArrayMesh = mesh_inst.mesh
+	var mat : StandardMaterial3D = mesh.surface_get_material(0)
+	mat.use_z_clip_scale = false
 
-
-
+func pick_up():
+	var mesh : ArrayMesh = mesh_inst.mesh
+	var mat : StandardMaterial3D = mesh.surface_get_material(0)
+	mat.use_z_clip_scale = true
 
 
 

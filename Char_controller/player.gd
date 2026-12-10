@@ -146,6 +146,7 @@ func pick_up(item : Item_scene):
 func pick_up_item(hand : Node3D, item : Item_scene, swap := false):
 	can_move_items = false
 	item.reparent(hand)
+	item.pick_up()
 	if pick_up_tween and pick_up_tween.is_running() and !swap:
 		await pick_up_tween.finished
 	pick_up_tween = create_tween()
@@ -225,6 +226,7 @@ func hand_back(hand : Node3D, item : Item_data = null):
 		var item_scene : Item_scene = load(item.item_scene_path).instantiate()
 		hand.add_child(item_scene)
 		item_scene.set_data(item)
+		item_scene.pick_up()
 		match hand:
 			hand_right:
 				item_scene.transform = item.hand_scene_r

@@ -14,6 +14,8 @@ vertex_color_use_as_albedo = true
 albedo_texture = ExtResource("3_fqd1o")
 emission_enabled = true
 emission_texture = ExtResource("4_241fd")
+use_z_clip_scale = true
+z_clip_scale = 0.9
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_mij5s"]
 _surfaces = [{
@@ -49,12 +51,13 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_mij5s")
 
-[node name="Flashlight" type="Area3D" unique_id=1903158362]
+[node name="Flashlight" type="Area3D" unique_id=1903158362 node_paths=PackedStringArray("mesh_inst")]
 transform = Transform3D(1.0000001, 0, 0, 0, -4.3711392e-08, -1, 0, 1.0000001, -4.371139e-08, 0, 0, 0)
 collision_layer = 4
 collision_mask = 4
 script = ExtResource("1_fqd1o")
 trans = Transform3D(1.0000001, 0, 0, 0, -4.3711392e-08, -1, 0, 1.0000001, -4.371139e-08, 0, 0, 0)
+mesh_inst = NodePath("Lantern")
 item_data = ExtResource("2_5l15b")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1131187052]

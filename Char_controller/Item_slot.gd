@@ -76,8 +76,13 @@ func remove_item():
 		texture_rect.texture = null
 	else:
 		texture_rect.texture = item_data.back().icon
+		if item_data.back().item_node != null:
+			item_data.back().item_node.show()
 
 func add_item(item : Item_data):
+	if !item_data.is_empty():
+		if item_data.back().item_node != null:
+			item_data.back().item_node.hide()
 	fill += size_to_fill[item.size]
 	item_data.append(item)
 	texture_rect.texture = item.icon

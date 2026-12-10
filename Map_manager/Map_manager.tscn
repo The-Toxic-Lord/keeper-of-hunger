@@ -2401,3 +2401,7 @@ trans = Transform3D(0.25881907, 0.96592593, -8.940697e-08, 2.9802326e-08, 0, -1,
 [node name="Flashlight" parent="." unique_id=698185518 instance=ExtResource("41_pcuwa")]
 transform = Transform3D(1.0000001, 0, 0, 0, 0, -1, 0, 1.0000001, 0, 1.2406657, 0, 0)
 trans = Transform3D(1.0000001, 0, 0, 0, 0, -1, 0, 1.0000001, 0, 1.2406657, 0, 0)
+
+[node name="Flashlight2" parent="." unique_id=1986551685 instance=ExtResource("41_pcuwa")]
+transform = Transform3D(1.0000001, 0, 0, 0, 0, -1, 0, 1.0000001, 0, 2.065412, -2.3841858e-07, -0.0032982826)
+trans = Transform3D(1.0000001, 0, 0, 0, 0, -1, 0, 1.0000001, 0, 2.065412, -2.3841858e-07, -0.0032982826)
