@@ -79,13 +79,14 @@ func set_target(target_pos : Vector3):
 	target_distance = (target_pos - global_position).length()
 
 func detect_player():
+	#return false
 	if (global_position - ObjectLink.player.global_position).length() < detect_distance:
 		player_detected = true
 		return
 	player_detected = false
 
 func set_new_patrol_target():
-	if (target.global_position - global_position).length() > 1.0 and target != ObjectLink.player:
+	if target and (target.global_position - global_position).length() > 1.0 and target != ObjectLink.player:
 		return
 	target = patrol_targets.pick_random()
 	while true:

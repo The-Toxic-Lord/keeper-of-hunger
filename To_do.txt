@@ -24,6 +24,7 @@ Sfx:
 	- door open
 	- trans door open
 	- switch flicked
+	- enemy attack
 
 Player UI
 	Stamina - как в peak, её съедает холод и голод

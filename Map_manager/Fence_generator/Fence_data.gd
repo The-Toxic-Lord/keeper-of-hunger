@@ -15,3 +15,4 @@ class_name Fence_data
 @export var gates_q : Array[Quaternion] = []
 
 @export var pole_mesh : Mesh
+@export_file_path() var gate_scene : String
