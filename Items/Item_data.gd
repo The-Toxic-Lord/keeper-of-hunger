@@ -12,4 +12,5 @@ class_name Item_data
 enum Size { MICRO, SMALL, MEDIUM, BIG }
 @export var size := Size.SMALL
 
-var item_node : Area3D
+var item_node : Item_scene
+var item_slot : Item_slot

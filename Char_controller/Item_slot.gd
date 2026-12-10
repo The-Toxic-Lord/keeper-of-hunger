@@ -66,6 +66,7 @@ func _drop_data(_at_position: Vector2, data: Variant) -> void:
 	else:
 		ObjectLink.player.item_moved(data, self, item)
 	item_data.append(item)
+	item.item_slot = self
 	texture_rect.texture = item.icon
 
 func remove_item():
@@ -85,6 +86,7 @@ func add_item(item : Item_data):
 			item_data.back().item_node.hide()
 	fill += size_to_fill[item.size]
 	item_data.append(item)
+	item.item_slot = self
 	texture_rect.texture = item.icon
 
 

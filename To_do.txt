@@ -11,13 +11,12 @@ Houses:
 	- Hunter's house
 	+- Ded house
 	- Watcher house
-	+- Transformer
+	+- Transformer (connectors)
 
 camera FOV sprint
 
 Fences
 	plots fence
-	+ main fence
 
 Sfx:
 	- door stuck

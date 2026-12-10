@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://drkvx5s237x6h"]
 
-[ext_resource type="Script" uid="uid://dxp5vtsuxw5o6" path="res://Items/Item_scene.gd" id="1_fqd1o"]
+[ext_resource type="Script" uid="uid://b88n5a8nvlphl" path="res://Items/Item_scene/flashlight.gd" id="1_fqd1o"]
 [ext_resource type="Resource" uid="uid://c0fakbxeeh7to" path="res://Items/Item_data/Flashlight.tres" id="2_5l15b"]
 [ext_resource type="Texture2D" uid="uid://ebt4h0oapbwk" path="res://Blender/Survival/Textures/Lantern.png" id="3_fqd1o"]
 [ext_resource type="Texture2D" uid="uid://c2tljxttakjrf" path="res://Blender/Survival/Textures/Lantern_Emissor.jpg" id="4_241fd"]
@@ -14,7 +14,6 @@ vertex_color_use_as_albedo = true
 albedo_texture = ExtResource("3_fqd1o")
 emission_enabled = true
 emission_texture = ExtResource("4_241fd")
-use_z_clip_scale = true
 z_clip_scale = 0.9
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_mij5s"]
@@ -52,11 +51,11 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_mij5s")
 
 [node name="Flashlight" type="Area3D" unique_id=1903158362 node_paths=PackedStringArray("mesh_inst")]
-transform = Transform3D(1.0000001, 0, 0, 0, -4.3711392e-08, -1, 0, 1.0000001, -4.371139e-08, 0, 0, 0)
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0, 0, 0)
 collision_layer = 4
 collision_mask = 4
 script = ExtResource("1_fqd1o")
-trans = Transform3D(1.0000001, 0, 0, 0, -4.3711392e-08, -1, 0, 1.0000001, -4.371139e-08, 0, 0, 0)
+trans = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0, 0, 0)
 mesh_inst = NodePath("Lantern")
 item_data = ExtResource("2_5l15b")
 
@@ -67,3 +66,9 @@ shape = SubResource("BoxShape3D_vwy4y")
 [node name="Lantern" type="MeshInstance3D" parent="." unique_id=478953226]
 transform = Transform3D(-5.2333074, 2.0379252e-06, -1.4873954e-13, 0, 3.1192943e-07, 5.2333074, 2.0379252e-06, 5.2333074, -6.2385885e-07, 0, 0, 0)
 mesh = SubResource("ArrayMesh_ie4by")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=1201374470]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.18613304, 0, 8.1361335e-09)
+visible = false
+spot_range = 10.0
+spot_angle = 30.0

@@ -130,6 +130,14 @@ func _input(event: InputEvent) -> void:
 			pick_up(target)
 	if event.is_action_pressed("inventory"):
 		player_ui.inv_switch()
+	if event.is_action_pressed("hand_right"):
+		if ObjectLink.hand_right.item_data.is_empty():
+			return
+		ObjectLink.hand_right.item_data.back().item_node.activate()
+	if event.is_action_pressed("hand_left"):
+		if ObjectLink.hand_left.item_data.is_empty():
+			return
+		ObjectLink.hand_left.item_data.back().item_node.activate()
 
 
 var pick_up_tween : Tween

@@ -52,6 +52,13 @@ func pick_up():
 	var mat : StandardMaterial3D = mesh.surface_get_material(0)
 	mat.use_z_clip_scale = true
 
+func activate():
+	return
+
+func remove_item():
+	item_data.item_slot.remove_item()
+	queue_free()
+
 
 
 
