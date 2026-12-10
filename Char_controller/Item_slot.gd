@@ -15,9 +15,13 @@ var size_to_fill : Dictionary[Item_data.Size, int] = {
 @onready var texture_rect: TextureRect = $TextureRect
 
 func _ready() -> void:
+	weight_bar.max_value = size_to_fill[slot_size]
+	weight_bar.value = 0.0
+	weight_bar.custom_maximum_size.y = 135.0 / 8 * weight_bar.max_value
 	if item_data.is_empty():
 		return
 	texture_rect.texture = item_data.back().icon
+	update_weight_bar()
 
 func _get_drag_data(_at_position: Vector2) -> Variant:
 	if !ObjectLink.player.can_move_items:
@@ -66,12 +70,14 @@ func _drop_data(_at_position: Vector2, data: Variant) -> void:
 	else:
 		ObjectLink.player.item_moved(data, self, item)
 	item_data.append(item)
+	update_weight_bar()
 	item.item_slot = self
 	texture_rect.texture = item.icon
 
 func remove_item():
 	var item : Item_data = item_data.back()
 	fill -= size_to_fill[item.size]
+	update_weight_bar()
 	item_data.remove_at(item_data.size() - 1)
 	if item_data.is_empty():
 		texture_rect.texture = null
@@ -88,6 +94,11 @@ func add_item(item : Item_data):
 	item_data.append(item)
 	item.item_slot = self
 	texture_rect.texture = item.icon
+	update_weight_bar()
+
+@onready var weight_bar: ProgressBar = $ProgressBar
+func update_weight_bar():
+	weight_bar.value = fill
 
 
 
