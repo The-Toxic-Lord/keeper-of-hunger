@@ -1,0 +1,51 @@
+@tool extends Area3D
+
+class_name Item_scene
+
+@export var trans : Transform3D
+
+func _ready() -> void:
+	if get_parent().name.find("Hand") >= 0:
+		return
+	if !Engine.is_editor_hint():
+		set_physics_process(false)
+		item_data = item_data.duplicate(true)
+		item_data.item_node = self
+	quaternion = get_parent().quaternion * item_data.ground_scene.basis.get_rotation_quaternion()
+
+func set_data(_item_data : Item_data):
+	item_data = _item_data
+	item_data.item_node = self
+
+@warning_ignore("unused_parameter")
+func _physics_process(delta: float) -> void:
+	if Engine.is_editor_hint():
+		trans = transform
+
+@export_tool_button("bake_hand_r") var bt_r = bake_r
+@export_tool_button("bake_hand_l") var bt_l = bake_l
+@export_tool_button("bake_ground") var bt_g = bake_g
+
+@export var item_data : Item_data
+
+func bake_r():
+	if item_data:
+		item_data.hand_scene_r = transform
+
+func bake_l():
+	if item_data:
+		item_data.hand_scene_l = transform
+
+func bake_g():
+	if item_data:
+		item_data.ground_scene = transform
+
+
+
+
+
+
+
+
+
+#

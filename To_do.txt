@@ -11,9 +11,10 @@ Houses:
 	- Hunter's house
 	+- Ded house
 	- Watcher house
-	- Transformer
+	+- Transformer
 
-
+camera FOV sprint
+change weapon clipping on pickup/drop
 
 Fences
 	plots fence
@@ -40,6 +41,8 @@ Pickup models
 	Heat packs
 	Food
 	Camera
+
+
 
 Map generator:
 	generation algorithm

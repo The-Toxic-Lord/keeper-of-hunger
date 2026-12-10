@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dxvlnxm5c2p4t"]
+
+[ext_resource type="Script" uid="uid://dky1hq6tq6vru" path="res://Char_controller/Item_slot.gd" id="1_44e16"]
+
+[node name="Panel" type="Panel" unique_id=1315967322]
+custom_minimum_size = Vector2(140, 140)
+script = ExtResource("1_44e16")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=188018233]
+custom_maximum_size = Vector2(128, 128)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+metadata/_edit_use_anchors_ = true

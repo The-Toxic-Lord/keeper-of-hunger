@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://bxykg1ridp3js"]
+
+[ext_resource type="PackedScene" uid="uid://dxvlnxm5c2p4t" path="res://Char_controller/Item_slot.tscn" id="1_ah3u5"]
+[ext_resource type="Script" uid="uid://b6sce8e83w4vv" path="res://Char_controller/player_ui.gd" id="1_lwbku"]
+[ext_resource type="Script" uid="uid://diub43xd52kdr" path="res://Char_controller/world_drop.gd" id="2_3f2gr"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qcao0"]
+bg_color = Color(0, 0, 0, 0.42745098)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[node name="Player_UI" type="CanvasLayer" unique_id=1858073215]
+script = ExtResource("1_lwbku")
+
+[node name="World_drop" type="Control" parent="." unique_id=324834913]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_3f2gr")
+
+[node name="Inventory_panel" type="MarginContainer" parent="." unique_id=745188832]
+visible = false
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 200.0
+offset_top = -400.0
+offset_right = 700.0
+offset_bottom = 400.0
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="Inventory_panel" unique_id=792739305]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_qcao0")
+
+[node name="MarginContainer" type="MarginContainer" parent="Inventory_panel" unique_id=1031711391]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Inventory_panel/MarginContainer" unique_id=286896960]
+layout_mode = 2
+theme_override_constants/separation = 40
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Inventory_panel/MarginContainer/VBoxContainer" unique_id=276618726]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 50
+
+[node name="Left_hand" parent="Inventory_panel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1315967322 instance=ExtResource("1_ah3u5")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Right_hand" parent="Inventory_panel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=858012380 instance=ExtResource("1_ah3u5")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Inventory_panel/MarginContainer/VBoxContainer" unique_id=1912766556]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Pocket" parent="Inventory_panel/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1570134705 instance=ExtResource("1_ah3u5")]
+layout_mode = 2

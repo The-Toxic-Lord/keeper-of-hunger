@@ -14,6 +14,8 @@ func _ready() -> void:
 	if Engine.is_editor_hint():
 		return
 	
+	ObjectLink.map_manager = self
+	
 	move_poles_collisions()
 	
 	load_main_streets()

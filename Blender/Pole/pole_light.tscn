@@ -123,10 +123,12 @@ mesh = SubResource("ArrayMesh_lmpxg")
 
 [node name="Pole_light" type="OmniLight3D" parent="." unique_id=1724401260]
 transform = Transform3D(-0.9988691, 6.5160983e-09, 0.04754612, 0.046187002, 0.23738919, 0.970316, -0.011286929, 0.9714146, -0.2371207, 0.004640579, 5.867319, 0.75083375)
+layers = 3
 shadow_enabled = true
 
 [node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=1577005304]
 transform = Transform3D(1, 0, 0, 0, -0.3421867, 0.93963194, 0, -0.93963194, -0.3421867, 0.004640579, 5.867319, 0.75083375)
+layers = 3
 shadow_enabled = true
 spot_range = 15.0
 spot_angle = 63.927574

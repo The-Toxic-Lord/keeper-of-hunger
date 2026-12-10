@@ -72,6 +72,8 @@ _data = {
 }
 
 [node name="Switch" type="StaticBody3D" unique_id=1368220731]
+collision_layer = 4
+collision_mask = 4
 script = ExtResource("1_u5ele")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=79360094]

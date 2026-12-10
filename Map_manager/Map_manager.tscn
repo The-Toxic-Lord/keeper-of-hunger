@@ -37,6 +37,8 @@
 [ext_resource type="PackedScene" uid="uid://cmo1j4p6t4vjf" path="res://Map_manager/Plots/hunter's_plot.tscn" id="36_a4lk6"]
 [ext_resource type="PackedScene" uid="uid://bp8mn1kcumpv8" path="res://Blender/Transformer/transformer.tscn" id="37_70vse"]
 [ext_resource type="PackedScene" uid="uid://dpuyt1rt750hs" path="res://Map_manager/Plots/ded's_plot.tscn" id="37_l4q85"]
+[ext_resource type="PackedScene" uid="uid://rn4sogvcb2lu" path="res://Items/Item_scene/rifle.tscn" id="38_l4q85"]
+[ext_resource type="PackedScene" uid="uid://drkvx5s237x6h" path="res://Items/Item_scene/flashlight.tscn" id="41_pcuwa"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2ea6k"]
 
@@ -1153,12 +1155,14 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140, -0.5, -15)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=586952497]
 transform = Transform3D(1, 0, 0, 0, -0.69276756, 0.72116095, 0, -0.72116095, -0.69276756, 0, -11.685249, 0)
+layers = 3
+shadow_enabled = true
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1134999923]
 environment = SubResource("Environment_ehygg")
 
 [node name="Node3D" parent="." unique_id=1427418035 instance=ExtResource("1_2ckh6")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 164, 0, 90)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3)
 walk_speed = 4.0
 sprint_speed = 20.0
 crouch_speed = 2.0
@@ -2389,3 +2393,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, -0.5, -150)
 
 [node name="Ded\'s plot" parent="." unique_id=1503011395 instance=ExtResource("37_l4q85")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 165, -0.5, 108)
+
+[node name="Rifle" parent="." unique_id=1903158362 instance=ExtResource("38_l4q85")]
+transform = Transform3D(0.25881907, 0.96592593, -8.940697e-08, 2.9802326e-08, 0, -1, -0.96592593, 0.25881904, 0, 0, 0, 0)
+trans = Transform3D(0.25881907, 0.96592593, -8.940697e-08, 2.9802326e-08, 0, -1, -0.96592593, 0.25881904, 0, 0, 0, 0)
+
+[node name="Flashlight" parent="." unique_id=698185518 instance=ExtResource("41_pcuwa")]
+transform = Transform3D(1.0000001, 0, 0, 0, 0, -1, 0, 1.0000001, 0, 1.2406657, 0, 0)
+trans = Transform3D(1.0000001, 0, 0, 0, 0, -1, 0, 1.0000001, 0, 1.2406657, 0, 0)

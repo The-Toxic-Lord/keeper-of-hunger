@@ -34,8 +34,15 @@ var is_crouching := false
 @export var camera_stand := 1.6
 @export var camera_crouch := 0.8
 
+@onready var hand_right: Node3D = %Hand_right
+@onready var hand_left: Node3D = %Hand_left
+@onready var player_ui: Player_UI = $Player_UI
+@onready var drop_node: Node3D = $Drop_node
+
+
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+	ObjectLink.player = self
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -53,7 +60,6 @@ func look(pixels: Vector2) -> void:
 	rotate_y(-pixels.x * mouse_sensitivity)
 	var limit := deg_to_rad(max_pitch)
 	camera.rotation.x = clampf(camera.rotation.x - pixels.y * mouse_sensitivity, -limit, limit)
-
 
 func _physics_process(delta: float) -> void:
 	if not is_on_floor():
@@ -74,8 +80,10 @@ func _physics_process(delta: float) -> void:
 		speed = crouch_speed
 	elif Input.is_action_pressed("sprint") and !height_changing:
 		speed = sprint_speed
+		#camera.fov = 90
 	else:
 		speed = walk_speed
+		#camera.fov = 75
 	
 	if height_changing:
 		var cap_shape : CapsuleShape3D = collision_shape_3d.shape
@@ -118,6 +126,114 @@ func _input(event: InputEvent) -> void:
 		var target = interact_check.get_collider()
 		if target is Door_test or target is Switch:
 			target.switch()
+		elif target is Item_scene:
+			pick_up(target)
+	if event.is_action_pressed("inventory"):
+		player_ui.inv_switch()
+
+
+var pick_up_tween : Tween
+var can_move_items := true
+
+func pick_up(item : Item_scene):
+	if ObjectLink.hand_right.can_add_item(item.item_data):
+		pick_up_item(hand_right, item)
+		ObjectLink.hand_right.add_item(item.item_data)
+	elif ObjectLink.hand_left.can_add_item(item.item_data):
+		pick_up_item(hand_left, item)
+		ObjectLink.hand_left.add_item(item.item_data)
+
+func pick_up_item(hand : Node3D, item : Item_scene, swap := false):
+	can_move_items = false
+	item.reparent(hand)
+	if pick_up_tween and pick_up_tween.is_running() and !swap:
+		await pick_up_tween.finished
+	pick_up_tween = create_tween()
+	var trans : Transform3D
+	match hand:
+		hand_left:
+			trans = item.item_data.hand_scene_l
+		hand_right:
+			trans = item.item_data.hand_scene_r
+	pick_up_tween.tween_property(item, "transform", trans, 0.25)
+	await pick_up_tween.finished
+	can_move_items = true
+
+func item_moved(item_slot_from : Item_slot, item_slot_to : Item_slot, item : Item_data):
+	can_move_items = false
+	# if item in hand
+	if item_slot_from in [ObjectLink.hand_left, ObjectLink.hand_right]:
+		# if item moved to other hand
+		if item_slot_to in [ObjectLink.hand_left, ObjectLink.hand_right]:
+			var hand_to : Node3D = get_hand_from_slot(item_slot_to)
+			await pick_up_item(hand_to, item.item_node)
+		# if item moved to bag
+		else:
+			var hand : Node3D = get_hand_from_slot(item_slot_from)
+			await remove_item(hand, item)
+			await hand_back(hand)
+	else:
+		# from bag to hand
+		if item_slot_to in [ObjectLink.hand_left, ObjectLink.hand_right]:
+			var hand_to : Node3D = get_hand_from_slot(item_slot_to)
+			await remove_item(hand_to)
+			await hand_back(hand_to, item)
+	can_move_items = true
+
+func item_swaped(item_slot_from : Item_slot, item_slot_to : Item_slot, item_1 : Item_data, item_2 : Item_data):
+	can_move_items = false
+	if item_slot_from in [ObjectLink.hand_left, ObjectLink.hand_right] and\
+	item_slot_to in [ObjectLink.hand_left, ObjectLink.hand_right]:
+		var hand_to : Node3D = get_hand_from_slot(item_slot_to)
+		var hand_from : Node3D = hand_left if hand_to == hand_right else hand_right
+		pick_up_item(hand_to, item_1.item_node, true)
+		await pick_up_item(hand_from, item_2.item_node, true)
+		can_move_items = true
+		return
+	
+	if item_slot_from in [ObjectLink.hand_left, ObjectLink.hand_right]:
+		var hand : Node3D = get_hand_from_slot(item_slot_from)
+		await remove_item(hand, item_1)
+		await hand_back(hand, item_2)
+	
+	if item_slot_to in [ObjectLink.hand_left, ObjectLink.hand_right]:
+		var hand : Node3D = get_hand_from_slot(item_slot_to)
+		await remove_item(hand, item_2)
+		await hand_back(hand, item_1)
+	
+	can_move_items = true
+
+func get_hand_from_slot(item_slot : Item_slot) -> Node3D:
+	match item_slot:
+		ObjectLink.hand_left:
+			return hand_left
+		ObjectLink.hand_right:
+			return hand_right
+	return null
+
+func remove_item(hand : Node3D, item : Item_data = null):
+	var tween := create_tween()
+	tween.set_parallel()
+	tween.tween_property(hand, "position", hand.position + Vector3(0, -0.25, 0), 0.5)
+	tween.tween_property(hand, "rotation_degrees", hand.rotation_degrees + Vector3(-40, 0, 0), 0.5)
+	await tween.finished
+	if item:
+		item.item_node.queue_free()
+
+func hand_back(hand : Node3D, item : Item_data = null):
+	if item:
+		var item_scene : Item_scene = load(item.item_scene_path).instantiate()
+		hand.add_child(item_scene)
+		item_scene.set_data(item)
+		match hand:
+			hand_right:
+				item_scene.transform = item.hand_scene_r
+			hand_left:
+				item_scene.transform = item.hand_scene_l
+	var tween := create_tween()
+	tween.set_parallel()
+	tween.tween_property(hand, "position", hand.position + Vector3(0, 0.25, 0), 0.5)
+	tween.tween_property(hand, "rotation_degrees", hand.rotation_degrees + Vector3(40, 0, 0), 0.5)
 
 
 

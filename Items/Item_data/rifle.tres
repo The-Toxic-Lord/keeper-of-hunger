@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Item_data" format=3 uid="uid://d0eh02s6bqvjg"]
+
+[ext_resource type="Texture2D" uid="uid://bepbgjm43m7t4" path="res://Items/item_icons/Rifle.png" id="1_tpabi"]
+[ext_resource type="Script" uid="uid://3ka35ykxowgl" path="res://Items/Item_data.gd" id="1_ua0q7"]
+
+[resource]
+script = ExtResource("1_ua0q7")
+name = "Hunter's rifle"
+item_scene_path = "res://Items/Item_scene/rifle.tscn"
+ground_scene = Transform3D(0.258819, 0.9659258, -4.222196e-08, 0, -4.371139e-08, -1, -0.9659258, 0.258819, -1.1313338e-08, 0, 0, 0)
+hand_scene_r = Transform3D(-4.3711392e-08, 0, 1, 0, 1.0000001, 0, -1.0000001, 0, -4.371139e-08, 0.05, 0, 0.2)
+hand_scene_l = Transform3D(-4.3711392e-08, 0, 1, 0, 1.0000001, 0, -1.0000001, 0, -4.371139e-08, -0.05, 0, 0.2)
+icon = ExtResource("1_tpabi")
+size = 3
+metadata/_custom_type_script = "uid://3ka35ykxowgl"
