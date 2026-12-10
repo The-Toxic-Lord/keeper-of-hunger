@@ -38,6 +38,7 @@
 [ext_resource type="PackedScene" uid="uid://bp8mn1kcumpv8" path="res://Blender/Transformer/transformer.tscn" id="37_70vse"]
 [ext_resource type="PackedScene" uid="uid://dpuyt1rt750hs" path="res://Map_manager/Plots/ded's_plot.tscn" id="37_l4q85"]
 [ext_resource type="PackedScene" uid="uid://rn4sogvcb2lu" path="res://Items/Item_scene/rifle.tscn" id="38_l4q85"]
+[ext_resource type="PackedScene" uid="uid://krn1glidhvnw" path="res://Enemies/Dog.tscn" id="39_vbp46"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2ea6k"]
 
@@ -762,6 +763,11 @@ points = PackedVector3Array(2.25, 0.5, 21, 2, 0.74999994, 19.999998, 2.0000002, 
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_t8jps"]
 points = PackedVector3Array(2.25, 0.5, 20, 2, 0.75, 20, 2, 0.5, 20, 2.25, 0.5, 14.249999, 2, 0.75, 14.249999, 2, 0.5, 14.25)
 
+[sub_resource type="NavigationMesh" id="NavigationMesh_vbp46"]
+vertices = PackedVector3Array(0, 0.5, -90, 0, 0.5, -154, -6, 0.5, -154, -6, 0.5, -89.25, 180, 0.5, -91, 186, 0.5, -91, 186, 0.5, -154, 180, 0.5, -154, 180, 0.5, -89, 178, 0.5, -89, 178, 0.5, -83, 180, 0.5, -83, 186, 0.5, -81, 180, 0.5, -81, 0, 0.5, -89, 0.25, 0.5, -83, 2.25, 0.5, -83, 2.25, 0.5, -89, -6, 0.5, -81.75, 0.25, 0.5, -81.5, 15, 0.5, -83, 15, 0.5, -89, 165, 0.5, -89, 165, 0.5, -83, -6, 0.5, -3.25, 0, 0.5, -3.25, 180, 0.5, -5, 186, 0.5, -5, 180, 0.5, -3, 178, 0.5, -3, 178, 0.5, 3, 180, 0.5, 3, 186, 0.5, 5, 180, 0.5, 5, -8, 0.5, -3, -8, 0.5, 3, -6, 0.5, 3.25, 0, 0.5, 3.25, 2, 0.5, 3, 2, 0.5, -3, -21, 0.5, -3, -21, 0.5, 3, 15, 0.5, 3, 15, 0.5, -3, 165, 0.5, -3, 165, 0.5, 3, 0, 0.5, 82, -6, 0.5, 82.75, 180, 0.5, 81, 186, 0.5, 81, 180, 0.5, 83, 178, 0.5, 83, 178, 0.5, 89, 180, 0.5, 89, 186, 0.5, 91, 180, 0.5, 91, 0, 0.5, 83, 0.25, 0.5, 89, 2.25, 0.5, 89, 2.25, 0.5, 83, -6, 0.5, 90.25, 0.25, 0.5, 90.5, 15, 0.5, 89, 15, 0.5, 83, 165, 0.5, 83, 165, 0.5, 89, -6, 0.5, 154, 0, 0.5, 154, 180, 0.5, 154, 186, 0.5, 154)
+polygons = [PackedInt32Array(1, 0, 2), PackedInt32Array(2, 0, 3), PackedInt32Array(7, 6, 4), PackedInt32Array(4, 6, 5), PackedInt32Array(11, 10, 8), PackedInt32Array(8, 10, 9), PackedInt32Array(8, 5, 11), PackedInt32Array(11, 5, 12), PackedInt32Array(12, 13, 11), PackedInt32Array(8, 4, 5), PackedInt32Array(3, 0, 14), PackedInt32Array(16, 15, 17), PackedInt32Array(17, 15, 14), PackedInt32Array(19, 18, 15), PackedInt32Array(15, 18, 14), PackedInt32Array(14, 18, 3), PackedInt32Array(17, 21, 16), PackedInt32Array(16, 21, 20), PackedInt32Array(23, 22, 10), PackedInt32Array(10, 22, 9), PackedInt32Array(25, 24, 19), PackedInt32Array(19, 24, 18), PackedInt32Array(13, 12, 26), PackedInt32Array(26, 12, 27), PackedInt32Array(31, 30, 28), PackedInt32Array(28, 30, 29), PackedInt32Array(28, 27, 31), PackedInt32Array(31, 27, 32), PackedInt32Array(32, 33, 31), PackedInt32Array(28, 26, 27), PackedInt32Array(34, 24, 35), PackedInt32Array(35, 24, 36), PackedInt32Array(36, 24, 25), PackedInt32Array(36, 25, 37), PackedInt32Array(38, 37, 39), PackedInt32Array(39, 37, 25), PackedInt32Array(41, 40, 35), PackedInt32Array(35, 40, 34), PackedInt32Array(39, 43, 38), PackedInt32Array(38, 43, 42), PackedInt32Array(45, 44, 30), PackedInt32Array(30, 44, 29), PackedInt32Array(37, 46, 36), PackedInt32Array(36, 46, 47), PackedInt32Array(33, 32, 48), PackedInt32Array(48, 32, 49), PackedInt32Array(53, 52, 50), PackedInt32Array(50, 52, 51), PackedInt32Array(50, 49, 53), PackedInt32Array(53, 49, 54), PackedInt32Array(54, 55, 53), PackedInt32Array(50, 48, 49), PackedInt32Array(47, 46, 56), PackedInt32Array(58, 57, 59), PackedInt32Array(59, 57, 56), PackedInt32Array(61, 60, 57), PackedInt32Array(57, 60, 56), PackedInt32Array(56, 60, 47), PackedInt32Array(59, 63, 58), PackedInt32Array(58, 63, 62), PackedInt32Array(65, 64, 52), PackedInt32Array(52, 64, 51), PackedInt32Array(67, 66, 61), PackedInt32Array(61, 66, 60), PackedInt32Array(69, 68, 54), PackedInt32Array(54, 68, 55)]
+agent_radius = 0.0
+
 [sub_resource type="ArrayMesh" id="ArrayMesh_a4lk6"]
 _surfaces = [{
 "aabb": AABB(-15, -0.5, -19, 30, 1, 40),
@@ -782,7 +788,7 @@ points = PackedVector3Array(15, 0.5, 21, 15, -0.5, 21, -15, 0.5, 21, -15, -0.5, 
 
 [node name="Map_manager" type="Node3D" unique_id=1434210154 node_paths=PackedStringArray("player", "targ")]
 script = ExtResource("1_udo0b")
-player = NodePath("Node3D")
+player = NodePath("Player")
 fences_data = Array[ExtResource("2_ygofg")]([ExtResource("3_0t8j1")])
 fence_gen = ExtResource("9_ygofg")
 fence_data_preset = Dictionary[Vector2i, ExtResource("2_ygofg")]({
@@ -1160,13 +1166,13 @@ shadow_enabled = true
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1134999923]
 environment = SubResource("Environment_ehygg")
 
-[node name="Node3D" parent="." unique_id=1427418035 instance=ExtResource("1_2ckh6")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3)
+[node name="Player" parent="." unique_id=1427418035 instance=ExtResource("1_2ckh6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -2)
 walk_speed = 4.0
 sprint_speed = 20.0
 crouch_speed = 2.0
 
-[node name="Snow" type="GPUParticles3D" parent="Node3D" unique_id=869849748]
+[node name="Snow" type="GPUParticles3D" parent="Player" unique_id=869849748]
 unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 15, 0)
 visible = false
@@ -1177,14 +1183,10 @@ trail_lifetime = 4.31
 process_material = SubResource("ParticleProcessMaterial_01oan")
 draw_pass_1 = SubResource("QuadMesh_eaa6k")
 
-[node name="GPUParticlesCollisionHeightField3D" type="GPUParticlesCollisionHeightField3D" parent="Node3D" unique_id=305679331]
+[node name="GPUParticlesCollisionHeightField3D" type="GPUParticlesCollisionHeightField3D" parent="Player" unique_id=305679331]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.44136143, 0)
 visible = false
 size = Vector3(50, 20, 50)
-
-[node name="Car" type="CSGBox3D" parent="." unique_id=930932195]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.076147, 0.5824723, 0)
-size = Vector3(3.5, 1, 2)
 
 [node name="Pole_holder" type="Node3D" parent="." unique_id=957632248]
 unique_name_in_owner = true
@@ -2345,10 +2347,11 @@ shape = SubResource("ConvexPolygonShape3D_62tng")
 [node name="entity_0_brush_70_collision_shape" type="CollisionShape3D" parent="FuncGodotMap/entity_0_worldspawn" unique_id=1742317515]
 shape = SubResource("ConvexPolygonShape3D_t8jps")
 
-[node name="Node3D2" type="Node3D" parent="." unique_id=1786119644]
-
 [node name="Navigation_meshes" type="Node3D" parent="." unique_id=1487886307]
 unique_name_in_owner = true
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="Navigation_meshes" unique_id=481609956]
+navigation_mesh = SubResource("NavigationMesh_vbp46")
 
 [node name="FuncGodotMap3" type="Node3D" parent="." unique_id=2093853182]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75, -0.5, -24)
@@ -2396,3 +2399,14 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 165, -0.5, 108)
 [node name="Rifle" parent="." unique_id=1903158362 instance=ExtResource("38_l4q85")]
 transform = Transform3D(0.25881907, 0.96592593, -8.940697e-08, 2.9802326e-08, 0, -1, -0.96592593, 0.25881904, 0, 0, 0, 0)
 trans = Transform3D(0.25881907, 0.96592593, -8.940697e-08, 2.9802326e-08, 0, -1, -0.96592593, 0.25881904, 0, 0, 0, 0)
+
+[node name="CharacterBody3D" parent="." unique_id=1825636428 node_paths=PackedStringArray("patrol_targets") instance=ExtResource("39_vbp46")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 31.139488, 4.7683716e-07, -0.55328083)
+attack_distance = 2.5
+patrol_targets = [NodePath("../Node3D"), NodePath("../Node3D2")]
+
+[node name="Node3D" type="Node3D" parent="." unique_id=446710825]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46, 0, 0)
+
+[node name="Node3D2" type="Node3D" parent="." unique_id=254317835]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107, 0, 0)

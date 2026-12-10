@@ -1,0 +1,70 @@
+[gd_resource type="BehaviorTree" format=3 uid="uid://6mlimvc1vmjn"]
+
+[sub_resource type="BlackboardPlan" id="BlackboardPlan_r7055"]
+var/nav_target_reached/name = &"nav_target_reached"
+var/nav_target_reached/type = 1
+var/nav_target_reached/value = false
+var/nav_target_reached/hint = 0
+var/nav_target_reached/hint_string = ""
+var/detect_player/name = &"detect_player"
+var/detect_player/type = 1
+var/detect_player/value = false
+var/detect_player/hint = 0
+var/detect_player/hint_string = ""
+
+[sub_resource type="BBNode" id="BBNode_56yxr"]
+saved_value = NodePath(".")
+resource_name = "."
+
+[sub_resource type="BTCallMethod" id="BTCallMethod_pmpaw"]
+node = SubResource("BBNode_56yxr")
+method = &"detect_player"
+
+[sub_resource type="BBVariant" id="BBVariant_56yxr"]
+type = 1
+saved_value = true
+resource_name = "true"
+
+[sub_resource type="BTCheckVar" id="BTCheckVar_pmpaw"]
+variable = &"detect_player"
+value = SubResource("BBVariant_56yxr")
+
+[sub_resource type="BBNode" id="BBNode_pmpaw"]
+saved_value = NodePath("Enemy_SM/Patrol_bt")
+resource_name = "Enemy_SM/Patrol_bt"
+
+[sub_resource type="BTCallMethod" id="BTCallMethod_r7055"]
+node = SubResource("BBNode_pmpaw")
+method = &"enter_chase"
+
+[sub_resource type="BTSequence" id="BTSequence_r7055"]
+custom_name = "Check_for_player"
+children = [SubResource("BTCallMethod_pmpaw"), SubResource("BTCheckVar_pmpaw"), SubResource("BTCallMethod_r7055")]
+
+[sub_resource type="BBVariant" id="BBVariant_r7055"]
+type = 1
+saved_value = true
+resource_name = "true"
+
+[sub_resource type="BTCheckVar" id="BTCheckVar_56yxr"]
+variable = &"nav_target_reached"
+value = SubResource("BBVariant_r7055")
+
+[sub_resource type="BBNode" id="BBNode_r7055"]
+saved_value = NodePath("Enemy_SM/Patrol_bt")
+resource_name = "Enemy_SM/Patrol_bt"
+
+[sub_resource type="BTCallMethod" id="BTCallMethod_56yxr"]
+node = SubResource("BBNode_r7055")
+method = &"patrol_end"
+
+[sub_resource type="BTSequence" id="BTSequence_pmpaw"]
+custom_name = "Check_patrol_target_reach"
+children = [SubResource("BTCheckVar_56yxr"), SubResource("BTCallMethod_56yxr")]
+
+[sub_resource type="BTSelector" id="BTSelector_7y7ax"]
+children = [SubResource("BTSequence_r7055"), SubResource("BTSequence_pmpaw")]
+
+[resource]
+blackboard_plan = SubResource("BlackboardPlan_r7055")
+root_task = SubResource("BTSelector_7y7ax")

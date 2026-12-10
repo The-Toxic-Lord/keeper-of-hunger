@@ -1,0 +1,84 @@
+[gd_resource type="BehaviorTree" format=3 uid="uid://cmwgxixujifdq"]
+
+[sub_resource type="BlackboardPlan" id="BlackboardPlan_64q3d"]
+var/energy/name = &"energy"
+var/energy/type = 3
+var/energy/value = 0.0
+var/energy/hint = 0
+var/energy/hint_string = ""
+var/attack_cooldown/name = &"attack_cooldown"
+var/attack_cooldown/type = 3
+var/attack_cooldown/value = 0.0
+var/attack_cooldown/hint = 0
+var/attack_cooldown/hint_string = ""
+var/attack_distance/name = &"attack_distance"
+var/attack_distance/type = 3
+var/attack_distance/value = 0.0
+var/attack_distance/hint = 0
+var/attack_distance/hint_string = ""
+var/max_attack_dist/name = &"max_attack_dist"
+var/max_attack_dist/type = 3
+var/max_attack_dist/value = 0.0
+var/max_attack_dist/hint = 0
+var/max_attack_dist/hint_string = ""
+
+[sub_resource type="BBVariant" id="BBVariant_vrhms"]
+type = 3
+saved_value = 0.0
+resource_name = "<null>"
+
+[sub_resource type="BTCheckVar" id="BTCheckVar_5rrme"]
+variable = &"energy"
+check_type = 2
+value = SubResource("BBVariant_vrhms")
+
+[sub_resource type="BBNode" id="BBNode_vrhms"]
+saved_value = NodePath("Enemy_SM/Chase_bt")
+resource_name = "Enemy_SM/Chase_bt"
+
+[sub_resource type="BTCallMethod" id="BTCallMethod_vrhms"]
+node = SubResource("BBNode_vrhms")
+method = &"rest"
+
+[sub_resource type="BTSequence" id="BTSequence_vrhms"]
+custom_name = "Check_energy"
+children = [SubResource("BTCheckVar_5rrme"), SubResource("BTCallMethod_vrhms")]
+
+[sub_resource type="BBVariant" id="BBVariant_5rrme"]
+type = 3
+saved_value = 0.0
+resource_name = "<null>"
+
+[sub_resource type="BTCheckVar" id="BTCheckVar_wm24q"]
+variable = &"attack_cooldown"
+check_type = 2
+value = SubResource("BBVariant_5rrme")
+
+[sub_resource type="BBVariant" id="BBVariant_wm24q"]
+value_source = 1
+variable = &"max_attack_dist"
+resource_name = "$max_attack_dist"
+
+[sub_resource type="BTCheckVar" id="BTCheckVar_vrhms"]
+variable = &"attack_distance"
+check_type = 2
+value = SubResource("BBVariant_wm24q")
+
+[sub_resource type="BBNode" id="BBNode_5rrme"]
+saved_value = NodePath(".")
+resource_name = "."
+
+[sub_resource type="BTCallMethod" id="BTCallMethod_5rrme"]
+node = SubResource("BBNode_5rrme")
+method = &"do_attack"
+
+[sub_resource type="BTSequence" id="BTSequence_5rrme"]
+custom_name = "Check_attack_distance_and_cooldown"
+children = [SubResource("BTCheckVar_wm24q"), SubResource("BTCheckVar_vrhms"), SubResource("BTCallMethod_5rrme")]
+
+[sub_resource type="BTSelector" id="BTSelector_5rrme"]
+children = [SubResource("BTSequence_vrhms"), SubResource("BTSequence_5rrme")]
+
+[resource]
+blackboard_plan = SubResource("BlackboardPlan_64q3d")
+root_task = SubResource("BTSelector_5rrme")

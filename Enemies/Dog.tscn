@@ -1,0 +1,143 @@
+[gd_scene format=3 uid="uid://krn1glidhvnw"]
+
+[ext_resource type="PackedScene" uid="uid://bxf0sgphepqkg" path="res://Blender/Dog/Dog.glb" id="1_w30k1"]
+[ext_resource type="Script" uid="uid://cplel3a6m5ygu" path="res://Enemies/enemy.gd" id="1_y4tpp"]
+[ext_resource type="Script" uid="uid://ddiu7lnw3c3ml" path="res://Enemies/idle.gd" id="3_5pw88"]
+[ext_resource type="BehaviorTree" uid="uid://0lvnn1nissjv" path="res://Enemies/Idle_bt.tres" id="3_d6ef7"]
+[ext_resource type="Script" uid="uid://eyr3f7cbx0ie" path="res://Enemies/patrol_bt.gd" id="4_0b7qh"]
+[ext_resource type="BehaviorTree" uid="uid://6mlimvc1vmjn" path="res://Enemies/patrol_bt.tres" id="4_2w7mt"]
+[ext_resource type="BehaviorTree" uid="uid://cmwgxixujifdq" path="res://Enemies/Chase_bt.tres" id="7_31o5x"]
+[ext_resource type="Script" uid="uid://bi67wxv55p71x" path="res://Enemies/chase_bt.gd" id="7_64q3d"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vwy4y"]
+radius = 0.6230469
+height = 2.6186523
+
+[sub_resource type="BlackboardPlan" id="BlackboardPlan_2w7mt"]
+var/nav_target_reached/name = &"nav_target_reached"
+var/nav_target_reached/type = 1
+var/nav_target_reached/value = false
+var/nav_target_reached/hint = 0
+var/nav_target_reached/hint_string = ""
+var/target_distance/name = &"target_distance"
+var/target_distance/type = 3
+var/target_distance/value = 0.0
+var/target_distance/hint = 0
+var/target_distance/hint_string = ""
+var/player_detected/name = &"player_detected"
+var/player_detected/type = 1
+var/player_detected/value = false
+var/player_detected/hint = 0
+var/player_detected/hint_string = ""
+var/rest_time/name = &"rest_time"
+var/rest_time/type = 3
+var/rest_time/value = 0.0
+var/rest_time/hint = 0
+var/rest_time/hint_string = ""
+binding/nav_target_reached = NodePath("..:nav_target_reached")
+binding/target_distance = NodePath("..:target_distance")
+binding/player_detected = NodePath("..:player_detected")
+binding/rest_time = NodePath("..:rest_time_left")
+
+[sub_resource type="BlackboardPlan" id="BlackboardPlan_y4tpp"]
+mapping/rest_time = &"rest_time"
+mapping/player_detected = &"player_detected"
+binding/energy = NodePath("../..:energy_left")
+binding/max_energy = NodePath("../..:energy")
+
+[sub_resource type="BlackboardPlan" id="BlackboardPlan_d6ef7"]
+mapping/nav_target_reached = &"nav_target_reached"
+mapping/detect_player = &"player_detected"
+
+[sub_resource type="BlackboardPlan" id="BlackboardPlan_0b7qh"]
+binding/energy = NodePath("../..:energy_left")
+binding/attack_cooldown = NodePath("../..:until_attack")
+binding/attack_distance = NodePath("../..:target_distance")
+binding/max_attack_dist = NodePath("../..:attack_distance")
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_y4tpp"]
+animation = &"Walk"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_5pw88"]
+animation = &"Idle"
+
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_0b7qh"]
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_vwy4y"]
+graph_offset = Vector2(-447.88583, -75.93143)
+nodes/output/position = Vector2(460, 180)
+nodes/walk_blend/node = SubResource("AnimationNodeBlend2_0b7qh")
+nodes/walk_blend/position = Vector2(12.079079, 83.48458)
+nodes/Animation/node = SubResource("AnimationNodeAnimation_5pw88")
+nodes/Animation/position = Vector2(-260, 20)
+"nodes/Animation 2/node" = SubResource("AnimationNodeAnimation_y4tpp")
+"nodes/Animation 2/position" = Vector2(-260, 240)
+node_connections = [&"output", 0, &"walk_blend", &"walk_blend", 0, &"Animation", &"walk_blend", 1, &"Animation 2"]
+
+[node name="Dog_body" type="CharacterBody3D" unique_id=1825636428]
+script = ExtResource("1_y4tpp")
+
+[node name="Dog" parent="." unique_id=364429937 instance=ExtResource("1_w30k1")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="Skeleton3D" parent="Dog/Armature" parent_id_path=PackedInt32Array(364429937, 220048904) index="0" unique_id=106777828]
+bones/0/position = Vector3(-2.8274556e-13, 5.7951336, -3.6430264)
+bones/0/rotation = Quaternion(0.7478973, -3.1653354e-07, -3.566278e-07, 0.6638144)
+bones/2/rotation = Quaternion(-0.11601111, -1.2161217e-07, 1.0502179e-07, 0.9932479)
+bones/3/rotation = Quaternion(0.015139514, -0.053014047, 0.27242514, 0.96059614)
+bones/4/rotation = Quaternion(0.453051, -0.02446515, 0.16360982, 0.87600124)
+bones/5/rotation = Quaternion(0.45305103, 0.024465907, -0.16361015, 0.8760012)
+bones/6/rotation = Quaternion(0.9992315, 5.1537682e-14, -9.529557e-07, -0.039196398)
+bones/8/rotation = Quaternion(0.90721405, -0.07453842, 0.043766838, 0.41169327)
+bones/9/rotation = Quaternion(0.907214, 0.07453878, -0.043767713, 0.41169307)
+bones/10/position = Vector3(-1.0872791, 2.3060908, -4.733507)
+bones/10/rotation = Quaternion(0.9982678, -0.03286022, -0.027197517, -0.040520098)
+bones/11/position = Vector3(1.0872787, 2.3060899, -4.7335067)
+bones/11/rotation = Quaternion(0.9982678, 0.03286022, 0.027197517, -0.040520098)
+bones/12/position = Vector3(-1.296666, 2.0523381, 3.8824368)
+bones/12/rotation = Quaternion(0.9844658, -0.03459276, 0.105427995, 0.13607149)
+bones/13/position = Vector3(1.2966654, 2.0523388, 3.8824358)
+bones/13/rotation = Quaternion(0.9844658, 0.03459276, -0.105427995, 0.13607149)
+bones/14/position = Vector3(-1.051414, 2.443919, -4.5799785)
+bones/14/rotation = Quaternion(-0.69832706, 0.02736213, -0.026733194, 0.7147559)
+bones/15/position = Vector3(1.051414, 2.443919, -4.5799785)
+bones/15/rotation = Quaternion(-0.69832706, -0.02736213, 0.026733194, 0.7147559)
+bones/16/position = Vector3(-1.2295842, 2.2356343, 3.7870982)
+bones/16/rotation = Quaternion(-0.7035344, 0.10545736, -0.106809326, 0.6946293)
+bones/17/position = Vector3(1.2295842, 2.2356343, 3.7870982)
+bones/17/rotation = Quaternion(-0.7035344, -0.10545736, 0.106809326, 0.6946293)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=681834080]
+transform = Transform3D(-4.371139e-08, 0, 1, 1, -4.3711385e-08, 4.371139e-08, 4.371139e-08, 1, 0, 5.293956e-23, 0.603243, -0.19213507)
+shape = SubResource("CapsuleShape3D_vwy4y")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=554840498]
+path_height_offset = 0.5
+avoidance_enabled = true
+debug_enabled = true
+
+[node name="Enemy_SM" type="LimboHSM" parent="." unique_id=1077966147]
+blackboard_plan = SubResource("BlackboardPlan_2w7mt")
+
+[node name="Idle" type="BTState" parent="Enemy_SM" unique_id=1734766058]
+behavior_tree = ExtResource("3_d6ef7")
+blackboard_plan = SubResource("BlackboardPlan_y4tpp")
+script = ExtResource("3_5pw88")
+
+[node name="Patrol_bt" type="BTState" parent="Enemy_SM" unique_id=622000657]
+behavior_tree = ExtResource("4_2w7mt")
+blackboard_plan = SubResource("BlackboardPlan_d6ef7")
+script = ExtResource("4_0b7qh")
+
+[node name="Chase_bt" type="BTState" parent="Enemy_SM" unique_id=1353394375]
+behavior_tree = ExtResource("7_31o5x")
+blackboard_plan = SubResource("BlackboardPlan_0b7qh")
+script = ExtResource("7_64q3d")
+
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=904664360]
+root_node = NodePath("../Dog")
+tree_root = SubResource("AnimationNodeBlendTree_vwy4y")
+anim_player = NodePath("../Dog/AnimationPlayer")
+parameters/walk_blend/blend_amount = 0.0
+
+[editable path="Dog"]

@@ -2,6 +2,11 @@
 
 [ext_resource type="Material" uid="uid://chf0ywp7djeag" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128.tres" id="1_fiixl"]
 
+[sub_resource type="NavigationMesh" id="NavigationMesh_tg6kt"]
+vertices = PackedVector3Array(-3, 0.5, 5, 3, 0.5, 5, 3, 0.5, 3, 5, 0.5, 3, 5, 0.5, -3, -3, 0.5, -3, 18, 0.5, 3, 18, 0.5, -3, -3, 0.5, 18, 3, 0.5, 18)
+polygons = [PackedInt32Array(2, 1, 0), PackedInt32Array(4, 3, 2), PackedInt32Array(0, 5, 2), PackedInt32Array(2, 5, 4), PackedInt32Array(4, 7, 3), PackedInt32Array(3, 7, 6), PackedInt32Array(9, 8, 1), PackedInt32Array(1, 8, 0)]
+agent_radius = 0.0
+
 [sub_resource type="ArrayMesh" id="ArrayMesh_4ypb6"]
 _surfaces = [{
 "aabb": AABB(-3, -1, -3, 21, 1, 21),
@@ -77,11 +82,10 @@ points = PackedVector3Array(3, 0, 0.5, 3, -0.25, 0.75, 2.0000002, 0, 0.5, 1.7500
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_kd7lm"]
 points = PackedVector3Array(1.7500001, -0.24999994, 0.75, 1.2499999, 0, 0.75, 1.75, -0.25, 0.75, 1.7500001, -0.25, 0.75, 0.75, 0, 0.75, 0.75, -0.25, 0.75, 2.0000002, 0, 0.5, 1.7500001, -0.25, 0.75000006, 3, 0, -0.49999988, 3, -0.25, -0.49999988, 3, 2.0861627e-07, -0.4999998, 3.0000002, 0, -0.5, 3, 0, -0.5, 3, -0.25, -0.75, 0.75, 0, -0.5, 0.75, -0.25, -0.75)
 
-[sub_resource type="NavigationMesh" id="NavigationMesh_tg6kt"]
-vertices = PackedVector3Array(-2.5, 0.5, 4.75, 2.5, 0.5, 4.75, 2.5, 0.5, 2.75, 4.75, 0.5, 2.5, 4.75, 0.5, -2.5, -2.5, 0.5, -2.5, 17.5, 0.5, 2.5, 17.5, 0.5, -2.5, -2.5, 0.5, 17.5, 2.5, 0.5, 17.5)
-polygons = [PackedInt32Array(2, 1, 0), PackedInt32Array(2, 4, 3), PackedInt32Array(0, 5, 2), PackedInt32Array(2, 5, 4), PackedInt32Array(4, 7, 3), PackedInt32Array(3, 7, 6), PackedInt32Array(9, 8, 1), PackedInt32Array(1, 8, 0)]
-
 [node name="Corner_street" type="Node3D" unique_id=2143246822]
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=774528616]
+navigation_mesh = SubResource("NavigationMesh_tg6kt")
 
 [node name="entity_0_worldspawn" type="StaticBody3D" parent="." unique_id=1976249347]
 collision_mask = 0
@@ -148,6 +152,3 @@ shape = SubResource("ConvexPolygonShape3D_sdxq8")
 
 [node name="entity_0_brush_19_collision_shape" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=868405931]
 shape = SubResource("ConvexPolygonShape3D_kd7lm")
-
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=774528616]
-navigation_mesh = SubResource("NavigationMesh_tg6kt")

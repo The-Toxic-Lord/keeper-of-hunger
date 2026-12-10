@@ -1,0 +1,91 @@
+[gd_resource type="BehaviorTree" format=3 uid="uid://0lvnn1nissjv"]
+
+[sub_resource type="BlackboardPlan" id="BlackboardPlan_jtj0u"]
+var/rest_time/name = &"rest_time"
+var/rest_time/type = 3
+var/rest_time/value = 0.0
+var/rest_time/hint = 0
+var/rest_time/hint_string = ""
+var/player_detected/name = &"player_detected"
+var/player_detected/type = 1
+var/player_detected/value = false
+var/player_detected/hint = 0
+var/player_detected/hint_string = ""
+var/energy/name = &"energy"
+var/energy/type = 3
+var/energy/value = 0.0
+var/energy/hint = 0
+var/energy/hint_string = ""
+var/max_energy/name = &"max_energy"
+var/max_energy/type = 3
+var/max_energy/value = 0.0
+var/max_energy/hint = 0
+var/max_energy/hint_string = ""
+binding/max_energy = NodePath(".:energy")
+
+[sub_resource type="BBVariant" id="BBVariant_typgk"]
+value_source = 1
+variable = &"max_energy"
+resource_name = "$max_energy"
+
+[sub_resource type="BTCheckVar" id="BTCheckVar_uigba"]
+variable = &"energy"
+value = SubResource("BBVariant_typgk")
+
+[sub_resource type="BBNode" id="BBNode_jtj0u"]
+saved_value = NodePath(".")
+resource_name = "."
+
+[sub_resource type="BTCallMethod" id="BTCallMethod_typgk"]
+node = SubResource("BBNode_jtj0u")
+method = &"detect_player"
+
+[sub_resource type="BBVariant" id="BBVariant_uigba"]
+type = 1
+saved_value = true
+resource_name = "true"
+
+[sub_resource type="BTCheckVar" id="BTCheckVar_4aoml"]
+variable = &"player_detected"
+value = SubResource("BBVariant_uigba")
+
+[sub_resource type="BBNode" id="BBNode_typgk"]
+saved_value = NodePath("Enemy_SM/Idle")
+resource_name = "Enemy_SM/Idle"
+
+[sub_resource type="BTCallMethod" id="BTCallMethod_rs030"]
+node = SubResource("BBNode_typgk")
+method = &"enter_chase"
+
+[sub_resource type="BTSequence" id="BTSequence_b6gq5"]
+custom_name = "Check_for_player"
+children = [SubResource("BTCheckVar_uigba"), SubResource("BTCallMethod_typgk"), SubResource("BTCheckVar_4aoml"), SubResource("BTCallMethod_rs030")]
+
+[sub_resource type="BBVariant" id="BBVariant_jtj0u"]
+type = 3
+saved_value = 0.0
+resource_name = "<null>"
+
+[sub_resource type="BTCheckVar" id="BTCheckVar_typgk"]
+variable = &"rest_time"
+check_type = 2
+value = SubResource("BBVariant_jtj0u")
+
+[sub_resource type="BBNode" id="BBNode_uigba"]
+saved_value = NodePath("Enemy_SM/Idle")
+resource_name = "Enemy_SM/Idle"
+
+[sub_resource type="BTCallMethod" id="BTCallMethod_uigba"]
+node = SubResource("BBNode_uigba")
+method = &"go_patrol"
+
+[sub_resource type="BTSequence" id="BTSequence_jtj0u"]
+custom_name = "Wait_on_target"
+children = [SubResource("BTCheckVar_typgk"), SubResource("BTCallMethod_uigba")]
+
+[sub_resource type="BTSelector" id="BTSelector_njeee"]
+children = [SubResource("BTSequence_b6gq5"), SubResource("BTSequence_jtj0u")]
+
+[resource]
+blackboard_plan = SubResource("BlackboardPlan_jtj0u")
+root_task = SubResource("BTSelector_njeee")

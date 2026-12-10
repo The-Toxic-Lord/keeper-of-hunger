@@ -8,7 +8,7 @@ Car models
 
 Houses:
 	+- Guard house
-	- Hunter's house
+	+- Hunter's house
 	+- Ded house
 	- Watcher house
 	+- Transformer (connectors)
@@ -27,14 +27,14 @@ Sfx:
 
 Player UI
 	Stamina - как в peak, её съедает холод и голод
-	Pockets
+	+- Pockets
 
 Time/weather change
 
 Pickup models
-	Flashlight
+	+- Flashlight
 	Batteries
-	Rifle
+	+- Rifle
 	Bullets
 	Heat packs
 	Food
