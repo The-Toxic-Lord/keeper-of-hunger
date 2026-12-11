@@ -1,0 +1,39 @@
+// Game: Keeper_Of_Hunger
+// Format: Valve
+// Generator: TrenchBroom 2026.2 (Build v2026.2 Release Win64)
+// entity 0
+{
+"mapversion" "220"
+"wad" ""
+"classname" "worldspawn"
+"_tb_mod" "Trenchbroom"
+// brush 0
+{
+( -640 480 16 ) ( -640 -480 16 ) ( -640 -480 -16 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/walls/PaintedBricks004" [ 0 -1.3113417024479546e-07 -0.9999999999999915 0 ] [ 0 0.9999999999999915 -1.3113417024479546e-07 0 ] 90 1 1
+( -640 -480 16 ) ( 640 -480 16 ) ( 640 -480 -16 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/walls/PaintedBricks004" [ 1.3113417024479546e-07 0 -0.9999999999999915 0 ] [ -0.9999999999999915 0 -1.3113417024479546e-07 -32 ] 180 1 1
+( 640 -480 -16 ) ( 640 480 -16 ) ( -640 480 -16 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/walls/PaintedBricks004" [ -1.3113417024479546e-07 -0.9999999999999915 0 0 ] [ 0.9999999999999915 -1.3113417024479546e-07 0 32 ] 0 1 1
+( -640 480 16 ) ( 640 480 16 ) ( 640 -480 16 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/walls/PaintedBricks004" [ 1.3113417024479546e-07 -0.9999999999999915 0 0 ] [ -0.9999999999999915 -1.3113417024479546e-07 0 -32 ] 0 1 1
+( 640 480 -16 ) ( 640 480 16 ) ( -640 480 16 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/walls/PaintedBricks004" [ -1.3113417024479546e-07 0 -0.9999999999999915 0 ] [ 0.9999999999999915 0 -1.3113417024479546e-07 32 ] 0 1 1
+( 640 -480 16 ) ( 640 480 16 ) ( 640 480 -16 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/walls/PaintedBricks004" [ 0 1.3113417024479546e-07 -0.9999999999999915 0 ] [ 0 -0.9999999999999915 -1.3113417024479546e-07 0 ] 0 1 1
+}
+// brush 1
+{
+( -640 480 32 ) ( -640 -480 32 ) ( -640 -480 16 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_08-512x512" [ 0 -1.0000000000000002 0 0 ] [ 0 0 1.0000000000000002 -53.64679 ] 0 1 1
+( -640 -480 32 ) ( 640 -480 32 ) ( 640 -480 16 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_08-512x512" [ 1.0000000000000002 0 0 0 ] [ 0 0 1.0000000000000002 -0.254364 ] 0 1 1
+( 640 -480 16 ) ( 640 480 16 ) ( -640 480 16 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_08-512x512" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 384 144 32 ) ( 640 -480 32 ) ( -640 -480 32 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_08-512x512" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( -640 480 16 ) ( 640 480 16 ) ( -640 480 32 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_08-512x512" [ 0 0 -1.0000000000000002 45.458725 ] [ -1.0000000000000002 0 0 48 ] 0 1 1
+( -640 480 32 ) ( 640 480 16 ) ( 384 144 32 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_08-512x512" [ 0 1.0000000000000002 0 -20.92482 ] [ -1.0000000000000002 0 0 48 ] 0 1 1
+( 384 144 32 ) ( 640 480 16 ) ( 640 -480 32 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_08-512x512" [ 0 1.0000000000000002 0 0 ] [ -1.0000000000000002 0 0 48 ] 0 1 1
+( 640 -480 32 ) ( 640 480 16 ) ( 640 -480 16 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_08-512x512" [ 0 1.0000000000000002 0 0 ] [ 0 0 1.0000000000000002 32 ] 0 1 1
+}
+// brush 2
+{
+( -640 -16 48 ) ( -640 -480 48 ) ( -640 -480 32 ) "screamingbrainstudios/SBS - Circular Texture Pack - 128x128/128x128/Circular/Brick/Circular_Brick_08-128x128" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -640 -480 48 ) ( 160 -480 48 ) ( 160 -480 32 ) "screamingbrainstudios/SBS - Circular Texture Pack - 128x128/128x128/Circular/Brick/Circular_Brick_08-128x128" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -640 -480 32 ) ( 160 -480 32 ) ( 144 -16 32 ) "screamingbrainstudios/SBS - Circular Texture Pack - 128x128/128x128/Circular/Brick/Circular_Brick_08-128x128" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 144 -16 48 ) ( 160 -480 48 ) ( -640 -480 48 ) "screamingbrainstudios/SBS - Circular Texture Pack - 128x128/128x128/Circular/Brick/Circular_Brick_08-128x128" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 144 -16 32 ) ( 144 -16 48 ) ( -640 -16 48 ) "screamingbrainstudios/SBS - Circular Texture Pack - 128x128/128x128/Circular/Brick/Circular_Brick_08-128x128" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 160 -480 32 ) ( 160 -480 48 ) ( 144 -16 48 ) "screamingbrainstudios/SBS - Circular Texture Pack - 128x128/128x128/Circular/Brick/Circular_Brick_08-128x128" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+}
