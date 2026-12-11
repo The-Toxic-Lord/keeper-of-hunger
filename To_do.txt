@@ -1,50 +1,56 @@
 
+Critical:
+	Player UI - hp
+	
+	Time/weather change
+	
+	Pickup models:
+		Heat packs
+		Food
+	
+	Houses:
+		+- Guard house
+		+- Hunter's house
+		+- Ded house
+		- Watcher house
+		+- Transformer (connectors)
+	
+	Item spawn locations
+	
+	\\\\
+	
+	labirynth
+	
+	Map generator:
+		generation algorithm
+	
+	Coprpses models
+	Sfx:
+		- door stuck
+		- lock open
+		- door open
+		- trans door open
+		- switch flicked
+		- enemy attack
+	Enemy model animations
+
 
 Char model
-Enemy model
-	animations
-Coprpses models
-Car models
 
-Houses:
-	+- Guard house
-	+- Hunter's house
-	+- Ded house
-	- Watcher house
-	+- Transformer (connectors)
+Car models
 
 camera FOV sprint
 
 Fences
 	plots fence
 
-Sfx:
-	- door stuck
-	- lock open
-	- door open
-	- trans door open
-	- switch flicked
-	- enemy attack
-
 Player UI
 	+- Stamina - как в peak, её съедает холод и голод
 	+- Pockets
 
-Time/weather change
-
-
-Pickup models
-	Heat packs
-	Food
-
-
-
-Map generator:
-	generation algorithm
-
-
 fix crouch
-
+if running back prevent sprint
+при патрулировании если не дошёл до точки и далеко от игрока - выключить колижн
 
 
 

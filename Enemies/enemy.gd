@@ -8,6 +8,7 @@ class_name Enemy
 @export var sprint_speed := 10.0
 @export var attack_distance := 1.0
 @export var detect_distance : float = 10.0
+@export var damage := 25.0
 
 @onready var enemy_hsm: LimboHSM = $Enemy_SM
 @onready var idle: BTState = $Enemy_SM/Idle
@@ -96,9 +97,14 @@ func set_new_patrol_target():
 	set_target(target.global_position)
 	nav_target_reached = false
 
+@onready var animation_tree: AnimationTree = $AnimationTree
+
 func do_attack():
 	print("Attack!")
+	animation_tree.set("parameters/OneShot/request", 1)
 	until_attack = attack_cooldown
+	await get_tree().create_timer(0.1).timeout
+	ObjectLink.player.hit(damage)
 
 func stun(time : float = 5.0):
 	print("stunned")

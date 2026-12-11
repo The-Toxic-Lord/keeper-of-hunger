@@ -281,7 +281,11 @@ func handle_survival(delta : float):
 		stamina = clampf(stamina + stamina_restore_speed * delta, 0.0, max_stamina)
 	ObjectLink.player_ui.update_survival(self)
 
-
+func hit(damage : float):
+	health = clampf(health - damage, 0.0, 100.0)
+	if health == 0.0:
+		pass
+		# restart game
 
 
 

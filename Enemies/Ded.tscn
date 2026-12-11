@@ -1,0 +1,165 @@
+[gd_scene format=3 uid="uid://crt87tvegr41"]
+
+[ext_resource type="Script" uid="uid://cplel3a6m5ygu" path="res://Enemies/enemy.gd" id="1_refg7"]
+[ext_resource type="BehaviorTree" uid="uid://0lvnn1nissjv" path="res://Enemies/Idle_bt.tres" id="3_adwtk"]
+[ext_resource type="Script" uid="uid://ddiu7lnw3c3ml" path="res://Enemies/idle.gd" id="4_rdh5d"]
+[ext_resource type="BehaviorTree" uid="uid://6mlimvc1vmjn" path="res://Enemies/patrol_bt.tres" id="5_hv0cl"]
+[ext_resource type="Script" uid="uid://eyr3f7cbx0ie" path="res://Enemies/patrol_bt.gd" id="6_wkfwu"]
+[ext_resource type="BehaviorTree" uid="uid://cmwgxixujifdq" path="res://Enemies/Chase_bt.tres" id="7_lqyr5"]
+[ext_resource type="Script" uid="uid://bi67wxv55p71x" path="res://Enemies/chase_bt.gd" id="8_33drb"]
+[ext_resource type="PackedScene" uid="uid://bpblyi8xrk5u" path="res://Blender/Ded/Ded.glb" id="8_refg7"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vwy4y"]
+radius = 0.3935547
+height = 1.8409424
+
+[sub_resource type="BlackboardPlan" id="BlackboardPlan_2w7mt"]
+var/nav_target_reached/name = &"nav_target_reached"
+var/nav_target_reached/type = 1
+var/nav_target_reached/value = false
+var/nav_target_reached/hint = 0
+var/nav_target_reached/hint_string = ""
+var/target_distance/name = &"target_distance"
+var/target_distance/type = 3
+var/target_distance/value = 0.0
+var/target_distance/hint = 0
+var/target_distance/hint_string = ""
+var/player_detected/name = &"player_detected"
+var/player_detected/type = 1
+var/player_detected/value = false
+var/player_detected/hint = 0
+var/player_detected/hint_string = ""
+var/rest_time/name = &"rest_time"
+var/rest_time/type = 3
+var/rest_time/value = 0.0
+var/rest_time/hint = 0
+var/rest_time/hint_string = ""
+binding/nav_target_reached = NodePath("..:nav_target_reached")
+binding/target_distance = NodePath("..:target_distance")
+binding/player_detected = NodePath("..:player_detected")
+binding/rest_time = NodePath("..:rest_time_left")
+
+[sub_resource type="BlackboardPlan" id="BlackboardPlan_y4tpp"]
+mapping/rest_time = &"rest_time"
+mapping/player_detected = &"player_detected"
+binding/energy = NodePath("../..:energy_left")
+binding/max_energy = NodePath("../..:energy")
+
+[sub_resource type="BlackboardPlan" id="BlackboardPlan_d6ef7"]
+mapping/nav_target_reached = &"nav_target_reached"
+mapping/detect_player = &"player_detected"
+
+[sub_resource type="BlackboardPlan" id="BlackboardPlan_0b7qh"]
+binding/energy = NodePath("../..:energy_left")
+binding/attack_cooldown = NodePath("../..:until_attack")
+binding/attack_distance = NodePath("../..:target_distance")
+binding/max_attack_dist = NodePath("../..:attack_distance")
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_y4tpp"]
+animation = &"Walk"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_d5h06"]
+animation = &"Attack"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_refg7"]
+animation = &"Idle"
+
+[sub_resource type="AnimationNodeOneShot" id="AnimationNodeOneShot_refg7"]
+filter_enabled = true
+filters = ["Armature/Skeleton3D:Arm-IK.L", "Armature/Skeleton3D:Arm-IK.R", "Armature/Skeleton3D:Arm.L", "Armature/Skeleton3D:Arm.R", "Armature/Skeleton3D:Bone", "Armature/Skeleton3D:Bone.001", "Armature/Skeleton3D:Bone.003", "Armature/Skeleton3D:Hand.L", "Armature/Skeleton3D:Hand.R", "Armature/Skeleton3D:Upper_arm.L", "Armature/Skeleton3D:Upper_arm.R"]
+
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_0b7qh"]
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_vwy4y"]
+graph_offset = Vector2(-259.9991, 110.10083)
+nodes/output/position = Vector2(740, 280)
+nodes/walk_blend/node = SubResource("AnimationNodeBlend2_0b7qh")
+nodes/walk_blend/position = Vector2(12.079079, 83.48458)
+"nodes/Animation 2/node" = SubResource("AnimationNodeAnimation_y4tpp")
+"nodes/Animation 2/position" = Vector2(-260, 240)
+nodes/Animation/node = SubResource("AnimationNodeAnimation_refg7")
+nodes/Animation/position = Vector2(-320, 20)
+"nodes/Animation 3/node" = SubResource("AnimationNodeAnimation_d5h06")
+"nodes/Animation 3/position" = Vector2(180, 420)
+nodes/OneShot/node = SubResource("AnimationNodeOneShot_refg7")
+nodes/OneShot/position = Vector2(440, 260)
+node_connections = [&"output", 0, &"OneShot", &"walk_blend", 0, &"Animation", &"walk_blend", 1, &"Animation 2", &"OneShot", 0, &"walk_blend", &"OneShot", 1, &"Animation 3"]
+
+[node name="Ded" type="CharacterBody3D" unique_id=1825636428]
+script = ExtResource("1_refg7")
+damage = 50.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=681834080]
+transform = Transform3D(-4.371139e-08, 0, 1, -8.742278e-08, -1, -1.9106855e-15, 1, -8.742278e-08, 4.371139e-08, 5.293956e-23, 0.91287434, 0.0033034058)
+shape = SubResource("CapsuleShape3D_vwy4y")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=554840498]
+path_height_offset = 0.5
+avoidance_enabled = true
+
+[node name="Enemy_SM" type="LimboHSM" parent="." unique_id=1077966147]
+blackboard_plan = SubResource("BlackboardPlan_2w7mt")
+
+[node name="Idle" type="BTState" parent="Enemy_SM" unique_id=1734766058]
+behavior_tree = ExtResource("3_adwtk")
+blackboard_plan = SubResource("BlackboardPlan_y4tpp")
+script = ExtResource("4_rdh5d")
+
+[node name="Patrol_bt" type="BTState" parent="Enemy_SM" unique_id=622000657]
+behavior_tree = ExtResource("5_hv0cl")
+blackboard_plan = SubResource("BlackboardPlan_d6ef7")
+script = ExtResource("6_wkfwu")
+
+[node name="Chase_bt" type="BTState" parent="Enemy_SM" unique_id=1353394375]
+behavior_tree = ExtResource("7_lqyr5")
+blackboard_plan = SubResource("BlackboardPlan_0b7qh")
+script = ExtResource("8_33drb")
+
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=904664360]
+root_node = NodePath("../Ded")
+tree_root = SubResource("AnimationNodeBlendTree_vwy4y")
+anim_player = NodePath("../Ded/AnimationPlayer")
+parameters/walk_blend/blend_amount = 0.0
+parameters/OneShot/active = false
+parameters/OneShot/internal_active = false
+parameters/OneShot/request = 0
+
+[node name="Ded" parent="." unique_id=1650315908 instance=ExtResource("8_refg7")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="Skeleton3D" parent="Ded/Armature" parent_id_path=PackedInt32Array(1650315908, 1540076557) index="0" unique_id=1146235830]
+bones/0/position = Vector3(0.8243549, -0.10182345, -1.0238862)
+bones/0/rotation = Quaternion(-0.5057127, 0.49422133, -0.49422133, 0.5057126)
+bones/1/position = Vector3(-0.8243549, -0.10182345, -1.0238862)
+bones/1/rotation = Quaternion(-0.5057127, -0.49422133, 0.49422133, 0.5057126)
+bones/2/position = Vector3(-1.8773205e-17, -0.3307995, -0.90854424)
+bones/2/rotation = Quaternion(0.013585535, -1.7009784e-27, -4.9191873e-18, 0.9999078)
+bones/3/rotation = Quaternion(7.2561456e-08, -1.4041031e-08, 0.0026454756, 0.9999965)
+bones/5/rotation = Quaternion(-0.04085292, -0.00027601665, 0.0071258955, 0.9991397)
+bones/6/rotation = Quaternion(-0.016676769, 0.017740075, -0.9789372, 0.20270501)
+bones/7/rotation = Quaternion(-0.0019484714, 0.0015956893, -0.13830778, 0.9903861)
+bones/8/rotation = Quaternion(0.014380158, -0.00046931798, -0.02826961, 0.9994968)
+bones/25/rotation = Quaternion(-0.016770372, -0.017651591, 0.977851, 0.2078814)
+bones/26/rotation = Quaternion(-0.0019484562, -0.0015956927, 0.13830751, 0.9903861)
+bones/27/rotation = Quaternion(0.014380158, 0.00046931786, 0.0282696, 0.9994968)
+bones/45/rotation = Quaternion(0.98861164, 0.024026088, 0.006582757, 0.14841323)
+bones/45/scale = Vector3(1.0000345, 0.99999905, 1.0000421)
+bones/46/rotation = Quaternion(0.25310463, 0.006711656, -0.02424271, 0.9671118)
+bones/46/scale = Vector3(1.0000012, 1.000001, 0.99999905)
+bones/47/rotation = Quaternion(0.98861164, -0.024026103, -0.0065827426, 0.14841321)
+bones/47/scale = Vector3(1.0000345, 0.99999905, 1.0000421)
+bones/48/rotation = Quaternion(0.25310463, -0.006711657, 0.02424271, 0.9671118)
+bones/48/scale = Vector3(1.0000012, 1.000001, 0.99999905)
+bones/49/position = Vector3(0.37081864, -2.1805, -1.0402814)
+bones/49/rotation = Quaternion(-0.70702475, 0.010771897, -0.010771897, 0.7070247)
+bones/50/position = Vector3(3.112307e-06, 3.423561e-06, 2.7541904e-07)
+bones/50/rotation = Quaternion(0.9469912, 0.0072120237, 0.0075868363, -0.32108903)
+bones/52/position = Vector3(-0.13731177, -2.1512117, 1.1619716)
+bones/53/position = Vector3(-0.37081864, -2.1805, -1.0402814)
+bones/53/rotation = Quaternion(-0.70702475, -0.010771897, 0.010771897, 0.7070247)
+bones/54/position = Vector3(-3.1414006e-06, 3.5544188e-06, 3.0154763e-07)
+bones/54/rotation = Quaternion(0.9469912, -0.0072120237, -0.0075868363, -0.32108903)
+bones/56/position = Vector3(0.13731177, -2.1512117, 1.1619716)
+bones/56/rotation = Quaternion(0.99882287, 0, -0.048506252, 0)
+
+[editable path="Ded"]

@@ -44,6 +44,7 @@
 [ext_resource type="PackedScene" uid="uid://d13swyblymj2k" path="res://Items/Item_scene/camera.tscn" id="42_1xg14"]
 [ext_resource type="PackedScene" uid="uid://blvl1bqokwbrl" path="res://Items/Item_scene/Bullets.tscn" id="43_8or8f"]
 [ext_resource type="PackedScene" uid="uid://vgsjq7f215ri" path="res://Items/Item_scene/Bullet.tscn" id="44_mikp7"]
+[ext_resource type="PackedScene" uid="uid://crt87tvegr41" path="res://Enemies/Ded.tscn" id="45_tt2e8"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2ea6k"]
 
@@ -2456,3 +2457,7 @@ trans = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3155468, 0.008371884, 0.2906140
 [node name="Bullet3" parent="." unique_id=436531368 instance=ExtResource("44_mikp7")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7394054, 0.008371884, 0.32015324)
 trans = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7394054, 0.008371884, 0.32015324)
+
+[node name="Ded" parent="." unique_id=255247022 node_paths=PackedStringArray("patrol_targets") instance=ExtResource("45_tt2e8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9108086, 0, -39.292595)
+patrol_targets = [NodePath("../Node3D"), NodePath("../Node3D2")]
