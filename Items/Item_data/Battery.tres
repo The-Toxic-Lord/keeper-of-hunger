@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Item_data" format=3 uid="uid://d3qwgwxawkjjg"]
+
+[ext_resource type="Texture2D" uid="uid://m0pehvix54f6" path="res://Items/item_icons/Battery.png" id="1_2iv5y"]
+[ext_resource type="Script" uid="uid://3ka35ykxowgl" path="res://Items/Item_data.gd" id="1_nkc37"]
+
+[resource]
+script = ExtResource("1_nkc37")
+name = "Battery"
+item_scene_path = "res://Items/Item_scene/battery.tscn"
+hand_scene_r = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7132294, -0.34966207, -0.5780008)
+hand_scene_l = Transform3D(-0.9856898, 0, -0.16857006, 0, 1, 0, 0.16857006, 0, -0.9856898, -0.9068371, -0.42497206, -0.5780008)
+icon = ExtResource("1_2iv5y")
+size = 0
+metadata/_custom_type_script = "uid://3ka35ykxowgl"

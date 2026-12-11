@@ -155,6 +155,10 @@ func _input(event: InputEvent) -> void:
 		if ObjectLink.hand_left.item_data.is_empty():
 			return
 		ObjectLink.hand_left.item_data.back().item_node.activate()
+	if event.is_action_pressed("cycle_right"):
+		ObjectLink.hand_right.cycle_through()
+	if event.is_action_pressed("cycle_left"):
+		ObjectLink.hand_left.cycle_through()
 
 var pick_up_tween : Tween
 var can_move_items := true

@@ -1,0 +1,65 @@
+[gd_scene format=4 uid="uid://cygkg3qmwn7ln"]
+
+[ext_resource type="Script" uid="uid://dxp5vtsuxw5o6" path="res://Items/Item_scene.gd" id="1_aufu2"]
+[ext_resource type="Texture2D" uid="uid://b6d6xui71f6ww" path="res://Blender/Survival/Textures/Battery.png" id="2_aufu2"]
+[ext_resource type="Resource" uid="uid://d3qwgwxawkjjg" path="res://Items/Item_data/Battery.tres" id="2_st0y4"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1hpij"]
+resource_name = "Battery"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("2_aufu2")
+emission_enabled = true
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_px106"]
+_surfaces = [{
+"aabb": AABB(-0.009510565, -0.008090171, -0.01, 0.019021131, 0.01809017, 0.05494251),
+"format": 34359742465,
+"index_count": 48,
+"index_data": PackedByteArray("AAABAAIAAgAGAAAABwAAAAYABwABAAAABAAGAAIABgAEAAcAAwACAAEAAQAIAAMACQACAAMACQAEAAIACQADAAgABQAHAAQABAAJAAUABwAFAAEACAAFAAkABQAIAAEA"),
+"lods": [0.02128688, PackedByteArray("AAABAAIAAwACAAEAAgAEAAAAAwAEAAIAAAAFAAEAAQAFAAMABQAAAAQABAADAAUA")],
+"name": "Battery",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 10,
+"vertex_data": PackedByteArray("NNIbPHKESjukFTg9AAAAAArXIzykFTg9AAAAAArXIzwK1yO8M9IbvHiESjsK1yO8/5rAO6OMBLwK1yO8A5vAu6GMBLykFTg9NNIbPHKESjsK1yO8/5rAO6OMBLykFTg9M9IbvHiESjukFTg9A5vAu6GMBLwK1yO8")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_st0y4"]
+resource_name = "Battery"
+_surfaces = [{
+"aabb": AABB(-0.009510565, -0.008090171, -0.01, 0.019021131, 0.01809017, 0.05494251),
+"attribute_data": PackedByteArray("zcxMPwAAAAAAAIA/AAAAAAAAgD8AAAA/mpkZPwAAAD/OzMw+AAAAAM/MTD4AAAA/AAAAMwAAAAAAAAAzAAAAP6bd9D6WAy0/fBffPby0cT8AAIA+XI8CPy2RBT+VAy0/EB1kP720cT8AAEA/XI8CP83MTD8AAAA/mpkZPwAAAADOzMw+AAAAP8/MTD4AAAAAIDrIPr20cT+gJbI8lQMtP/DiGz+8tHE/0256P5YDLT8="),
+"format": 34359742487,
+"index_count": 48,
+"index_data": PackedByteArray("AAABAAIAAgAOAAAADwAAAA4ADgADAA8ABAAPAAMAAwAQAAQAEQAEABAAEAAFABEABgARAAUABQAHAAYAEgAKAAgAEgAJAAoACQATAAoAFAANAAsAFAAMAA0ADAAVAA0A"),
+"lods": [0.02128688, PackedByteArray("AAABAAIAAgADAAAABAAAAAMAAwAFAAQABgAEAAUABQAHAAYACAAJAAoACwAMAA0A")],
+"material": SubResource("StandardMaterial3D_1hpij"),
+"name": "Battery",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 22,
+"vertex_data": PackedByteArray("NNIbPHKESjukFTg9AAAAAArXIzykFTg9AAAAAArXIzwK1yO8/5rAO6OMBLwK1yO8A5vAu6GMBLykFTg9M9IbvHiESjsK1yO8AAAAAArXIzykFTg9AAAAAArXIzwK1yO8NNIbPHKESjukFTg9A5vAu6GMBLykFTg9AAAAAArXIzykFTg9M9IbvHiESjsK1yO8/5rAO6OMBLwK1yO8AAAAAArXIzwK1yO8NNIbPHKESjsK1yO8/5rAO6OMBLykFTg9A5vAu6GMBLwK1yO8M9IbvHiESjukFTg9/5rAO6OMBLykFTg9M9IbvHiESjukFTg9A5vAu6GMBLwK1yO8NNIbPHKESjsK1yO8m+Bjn5tgTfD/f/7/AAD/v/9//v8AAP+/3LXcNSLK7doiStw1IsoQpWMfY5+bYLGP/3/+/wAA/7//f/7/AAD/v/9//3/+//+//3//f////7//f/9//v//v/////////8///////7//z///////v//P5vgY5+bYE3w3LXcNSLK7doiStw1IsoQpWMfY5+bYLGP/3//f/7//7//f/9/////v/////////8///////7//z8=")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_px106")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vwy4y"]
+size = Vector3(0.28674316, 0.25152588, 0.26879883)
+
+[node name="Battery" type="Area3D" unique_id=437182816 node_paths=PackedStringArray("mesh_inst")]
+script = ExtResource("1_aufu2")
+mesh_inst = NodePath("Battery")
+item_data = ExtResource("2_st0y4")
+
+[node name="Battery" type="MeshInstance3D" parent="." unique_id=386734079]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0)
+mesh = SubResource("ArrayMesh_st0y4")
+
+[node name="Battery2" type="MeshInstance3D" parent="." unique_id=1409823533]
+transform = Transform3D(1.9999999, -1.5142069e-07, 3.4641018, -3.4641018, -8.742277e-08, 1.9999999, 0, -4, -1.7484555e-07, -0.10225564, 0, 0.0790312)
+mesh = SubResource("ArrayMesh_st0y4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1828064900]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.04083252, 0.04623413, 0.059692383)
+shape = SubResource("BoxShape3D_vwy4y")

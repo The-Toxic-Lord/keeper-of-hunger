@@ -100,6 +100,16 @@ func add_item(item : Item_data):
 func update_weight_bar():
 	weight_bar.value = fill
 
+func cycle_through():
+	if item_data.is_empty() or item_data.size() == 1:
+		return
+	var item : Item_data = item_data.back()
+	item_data.remove_at(item_data.size()-1)
+	item_data.insert(0, item)
+	item.item_node.hide()
+	item_data.back().item_node.show()
+	texture_rect.texture = item_data.back().icon
+
 
 
 

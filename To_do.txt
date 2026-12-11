@@ -29,6 +29,7 @@ Sfx:
 Player UI
 	+- Stamina - как в peak, её съедает холод и голод
 	+- Pockets
+	- crosshair
 
 Time/weather change
 

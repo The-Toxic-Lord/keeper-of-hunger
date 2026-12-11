@@ -6,6 +6,8 @@ class_name Item_scene
 @export var mesh_inst : MeshInstance3D
 
 func _ready() -> void:
+	set_collision_layer_value(3, true)
+	set_collision_mask_value(3, true)
 	if get_parent().name.find("Hand") >= 0:
 		return
 	if !Engine.is_editor_hint():
