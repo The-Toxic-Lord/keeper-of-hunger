@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Item_data" format=3 uid="uid://kg2xm7uhxog2"]
+
+[ext_resource type="Texture2D" uid="uid://c6adhxobltl2e" path="res://Items/item_icons/Bullets.png" id="1_03x1b"]
+[ext_resource type="Script" uid="uid://3ka35ykxowgl" path="res://Items/Item_data.gd" id="1_bfjc1"]
+
+[resource]
+script = ExtResource("1_bfjc1")
+name = "Bullets"
+item_scene_path = "res://Items/Item_scene/Bullets.tscn"
+hand_scene_r = Transform3D(-1.4901161e-08, 0, -1, 0, 1, 0, 1, 0, -1.4901161e-08, 0.090413064, -0.04287505, -0.05317974)
+hand_scene_l = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.19946623, -0.06262517, 0.024156243)
+icon = ExtResource("1_03x1b")
+metadata/_custom_type_script = "uid://3ka35ykxowgl"

@@ -103,7 +103,8 @@ func do_attack():
 func stun(time : float = 5.0):
 	print("stunned")
 
-
+func hit(damage := 0.0):
+	print("Ouch!")
 
 
 

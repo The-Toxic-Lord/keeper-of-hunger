@@ -1,0 +1,72 @@
+[gd_scene format=4 uid="uid://vgsjq7f215ri"]
+
+[ext_resource type="Script" uid="uid://c2nmhpgo8r68p" path="res://Items/Item_scene/bullet.gd" id="1_0wit1"]
+[ext_resource type="Texture2D" uid="uid://bqimyagt6rg8b" path="res://Blender/Survival/Textures/hunting_rifle.png" id="1_4uqqn"]
+[ext_resource type="Texture2D" uid="uid://cenpga20a4y62" path="res://Items/item_icons/Bullet.png" id="2_0wit1"]
+[ext_resource type="Script" uid="uid://3ka35ykxowgl" path="res://Items/Item_data.gd" id="2_oepj1"]
+
+[sub_resource type="Resource" id="Resource_oepj1"]
+script = ExtResource("2_oepj1")
+name = "Bullet"
+item_scene_path = "res://Items/Item_scene/Bullet.tscn"
+hand_scene_r = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.090789676, 0, 0)
+hand_scene_l = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -0.08096689, 0, 0)
+icon = ExtResource("2_0wit1")
+size = 0
+metadata/_custom_type_script = "uid://3ka35ykxowgl"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bas1k"]
+resource_name = "hunting_rifle"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_4uqqn")
+emission_enabled = true
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_xfyja"]
+_surfaces = [{
+"aabb": AABB(-0.009841706, -0.008371854, -0.05834002, 0.019683406, 0.018720035, 0.13989389),
+"format": 34359742465,
+"index_count": 114,
+"index_data": PackedByteArray("BgAHAAUABQAEAAYAAwAEAAUAAwAFAAcABgAEAAIABwAIAAMAAwAAAAQAAAACAAQAAwAIAAoACgAAAAMACQACAAAAAAAKAAkAAgAJAAYACwAIAAcACgAIAAsADAAHAAYABwAMAAsACwANAAoACQAKAA0ADgALAAwADQALAA4ADQAPAAkABgAJAA8ADgAQAA0ADwANABAADwARAAYABgARAAwAEAASAA8AEQAPABIAAQAQAA4AAQASABAADAATAA4AAQAOABMAEwAMABEAAQAUABIAAQATABQAEgAUABEAEQAUABMA"),
+"lods": [0.006000451, PackedByteArray("BgAHAAUAAwAFAAcABQAEAAYAAwAEAAUABgAEAAIABwAIAAMABgABAAcAAQAIAAcAAgAJAAYACQABAAYAAAACAAQACQACAAAAAwAAAAQACQAKAAEACAABAAoAAAAKAAkAAwAIAAoACgAAAAMA"), 0.01161397, PackedByteArray("AAABAAIAAQAAAAMAAAACAAQAAgABAAQAAwAAAAQABAABAAUABQABAAMAAwAEAAUA")],
+"name": "hunting_rifle",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 21,
+"vertex_data": PackedByteArray("zU/HuxgqCbzy9W69zWnYMI/X2C64Bac9v0/HOxoqCbzy9W69Gz8hvJaRUTvy9W69Fj8hPI+RUTvy9W69MSoRsWmLKTzy9W69MdIbPHKESjtUHNs8Js0+sQrXIzxUHNs8NtIbvHiESjtUHNs8+JrAO6OMBLxUHNs8CZvAu6GMBLxUHNs8Q8IEvEOLLDvfX/c8+BljMUmXCzzfX/c8VBmku+jc4bvfX/c833byuy6QHTsouGI9XxmkO+rc4bvfX/c84tmVu7tAzrsouGI9SsIEPD2LLDvfX/c8EtqVO7tAzrsouGI9nxNOMknx/jsouGI9E3fyOymQHTsouGI9")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_2xh3l"]
+resource_name = "Bullet"
+_surfaces = [{
+"aabb": AABB(-0.009841706, -0.008371854, -0.05834002, 0.019683406, 0.018720035, 0.13989389),
+"attribute_data": PackedByteArray("FbprP5ZQET9aYmk/CDJHP54KZz+WUBE/vLNuP7cJRz8y7XE/RCgRP3B4bT9EKBE/7QhhP0QoET/tCGE/twlHP0/TZD9EKBE/lBx3P27LUz+UHHc/qDZMP41bdD8LAVA/VZF7P8ZYUj9VkXs/UKlNP4o+XT9EKBE/7QhhP7cJRz/tCGE/RCgRP6BIeD9EKBE/Kw91P7cJRz/e03M/RCgRPzFfXT/I7TE/7QhhP8jtMT/aLHg/yO0xP3recz/I7TE/56VrPxoWMj/MHmc/GhYyPwyDbT/I7TE/a9FxP8jtMT/tCGE/yO0xP6myZD/I7TE/HCJ0PyvyPD/Je3c/K/I8P4HiYz8r8jw/7QhhPyvyPD/tCGE/K/I8P1gvXj8r8jw/cp9nP3waPT9BJWs/fBo9P1ogcT8r8jw/rsZtPyvyPD+uxm0/K/I8P1ogcT8r8jw/XFtxP/hBMz8ksG0/+EEzP0Elaz98Gj0/cp9nP3waPT+SdGc/SWozPyBQaz9JajM/7QhhPyvyPD/tCGE/+EEzP/vpXT/4QTM/WC9ePyvyPD+B4mM/K/I8P98nZD/4QTM/7QhhP/hBMz/tCGE/K/I8P8l7dz8r8jw/HCJ0PyvyPD+SC3Q/+EEzP8u2dz/4QTM/y7Z3P/hBMz+SC3Q/+EEzP3recz/I7TE/2ix4P8jtMT/fJ2Q/+EEzP6myZD/I7TE/7QhhP8jtMT/tCGE/+EEzP+0IYT/4QTM/7QhhP8jtMT8xX10/yO0xP/vpXT/4QTM/IFBrP0lqMz+SdGc/SWozP8weZz8aFjI/56VrPxoWMj8ksG0/+EEzP1xbcT/4QTM/a9FxP8jtMT8Mg20/yO0xPw=="),
+"format": 34359742487,
+"index_count": 114,
+"index_data": PackedByteArray("FAAVABAAEAAOABQAEQAWABcAFwATABEAAAAYABkAGQACAAAAEgAeAB8ABQAaABsAGwAEAAUAHAAdAAgACAAGABwACQAKAAsACQAMAAoADAANAAoABwAgACEADwAiACMAAQAkACUAAwAmACcAKAApACoAKgArACgALAAtAC4ALgAvACwAMAAxADIAMgAzADAANAA1ADYANgA3ADQAOAA5ADoAOgA7ADgAPAA9AD4APgA/ADwAQABBAEIAQgBDAEAARABFAEYARgBHAEQASABJAEoASgBLAEgATABNAE4ATgBPAEwA"),
+"lods": [0.006000451, PackedByteArray("FAAVABAAFAAPABUAEAAOABQAEQAWABcAFgASABcAFwATABEAAAAYABkAGQAYAAEAGQACAAAABQAaABsAGgADABsAGwAEAAUAHAAdAAgABwAdABwACAAGABwACQAKAAsACQAMAAoADAANAAoA"), 0.01161397, PackedByteArray("AAABAAIAAwAEAAUABgAHAAgACQAKAAsACQAMAAoADAANAAoADgAPABAAEQASABMA")],
+"material": SubResource("StandardMaterial3D_bas1k"),
+"name": "hunting_rifle",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 80,
+"vertex_data": PackedByteArray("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")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_xfyja")
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vwy4y"]
+radius = 0.029296875
+height = 0.16244507
+
+[node name="Bullet" type="Area3D" unique_id=219634991 node_paths=PackedStringArray("meshs_inst")]
+script = ExtResource("1_0wit1")
+meshs_inst = [NodePath("Bullet")]
+item_data = SubResource("Resource_oepj1")
+
+[node name="Bullet" type="MeshInstance3D" parent="." unique_id=1900898136]
+mesh = SubResource("ArrayMesh_2xh3l")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1601716916]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, -4.0485892e-10, 0.009262085)
+shape = SubResource("CapsuleShape3D_vwy4y")

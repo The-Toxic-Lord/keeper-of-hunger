@@ -1167,7 +1167,7 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_p6dhb")
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_xfyja"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_pogng"]
 _surfaces = [{
 "aabb": AABB(-0.009841706, -0.008371854, -0.05834002, 0.019683406, 0.018720035, 0.13989389),
 "format": 34359742465,
@@ -1199,7 +1199,7 @@ _surfaces = [{
 "vertex_data": PackedByteArray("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")
 }]
 blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_xfyja")
+shadow_mesh = SubResource("ArrayMesh_pogng")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o10w1"]
 resource_name = "Trunk"

@@ -19,6 +19,8 @@ class_name Door_node
 @onready var door: Door_test = $Door
 
 func _ready() -> void:
+	if Engine.is_editor_hint():
+		return
 	set_door_data()
 	door.open.connect(open_pass)
 	door.close.connect(close_pass)

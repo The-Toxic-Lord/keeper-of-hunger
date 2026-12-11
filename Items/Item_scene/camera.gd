@@ -9,6 +9,7 @@ func activate():
 	if hit:
 		return
 	if charges > 0:
+		super()
 		charges -= 1
 		hit = true
 		spot_light_3d.show()

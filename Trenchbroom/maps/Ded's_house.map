@@ -2620,10 +2620,10 @@
 }
 // brush 290
 {
-( 64 72 252 ) ( -128 72 116 ) ( 64 72 116 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_22-128x128" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
 ( -120 64 124 ) ( -120 64 116 ) ( -120 192 116 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_22-128x128" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 ( 64 72 252 ) ( -120 72 124 ) ( -120 200 124 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_22-128x128" [ 0.8209052017854871 0 0.5710644881985998 0 ] [ 0 -1 0 0 ] 180 1 1
 ( 64 64 252 ) ( -128 64 116 ) ( -128 64 252 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_22-128x128" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 64 72 252 ) ( -128 72 116 ) ( 64 72 116 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_22-128x128" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
 ( -120 72 116 ) ( 64 72 244 ) ( 64 200 244 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_22-128x128" [ -0.8209052017854871 0 -0.5710644881985998 0 ] [ 0 -1 0 0 ] 270 1 1
 ( 64 72 252 ) ( 64 64 116 ) ( 64 64 252 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_22-128x128" [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 1 1
 }

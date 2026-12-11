@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://c2apb7vx3ef8t"
+path="res://.godot/imported/H3.map-55737370c48ab37654b33905d8bab5bc.tres"
+
+[deps]
+
+source_file="res://Trenchbroom/maps/H3.map"
+dest_files=["res://.godot/imported/H3.map-55737370c48ab37654b33905d8bab5bc.tres"]
+
+[params]
+

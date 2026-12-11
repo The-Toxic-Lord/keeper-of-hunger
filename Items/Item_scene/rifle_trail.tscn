@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://bdpre5hagh48c"]
+
+[ext_resource type="Shader" uid="uid://i7pj0qt6pqjh" path="res://addons/GPUTrail-main/shaders/trail.gdshader" id="1_q0lhp"]
+[ext_resource type="Shader" uid="uid://yx7kpxux4ls3" path="res://addons/GPUTrail-main/shaders/trail_draw_pass.gdshader" id="2_gauf1"]
+[ext_resource type="Script" uid="uid://dvgdb7v4b8ypk" path="res://addons/GPUTrail-main/GPUTrail3D.gd" id="3_svnm6"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_q2tyh"]
+shader = ExtResource("1_q0lhp")
+
+[sub_resource type="Gradient" id="Gradient_q2xk5"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_08ls4"]
+gradient = SubResource("Gradient_q2xk5")
+
+[sub_resource type="Curve" id="Curve_h7q0e"]
+bake_resolution = 16
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0.1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_edwg6"]
+curve = SubResource("Curve_h7q0e")
+
+[sub_resource type="Gradient" id="Gradient_3x33g"]
+colors = PackedColorArray(1, 0.5254902, 0.3019608, 1, 1, 0.5237828, 0.30311853, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_y2mvu"]
+gradient = SubResource("Gradient_3x33g")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_h8gy6"]
+resource_local_to_scene = true
+render_priority = 0
+shader = ExtResource("2_gauf1")
+shader_parameter/tex = SubResource("GradientTexture1D_y2mvu")
+shader_parameter/mask_strength = 1.0
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/color_ramp = SubResource("GradientTexture1D_08ls4")
+shader_parameter/curve = SubResource("CurveTexture_edwg6")
+shader_parameter/emmission_transform = Projection(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1)
+shader_parameter/flags = 40
+
+[sub_resource type="QuadMesh" id="QuadMesh_qncuy"]
+material = SubResource("ShaderMaterial_h8gy6")
+
+[node name="GPUTrail3D" type="GPUParticles3D" unique_id=1991353466]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0, 0, 0)
+amount = 120
+lifetime = 120.0
+explosiveness = 1.0
+fixed_fps = 60
+process_material = SubResource("ShaderMaterial_q2tyh")
+draw_pass_1 = SubResource("QuadMesh_qncuy")
+script = ExtResource("3_svnm6")
+length = 120
+length_seconds = 2.0
+texture = SubResource("GradientTexture1D_y2mvu")
+color_ramp = SubResource("GradientTexture1D_08ls4")
+curve = SubResource("CurveTexture_edwg6")
+_defaults_have_been_set = true
+metadata/_custom_type_script = "uid://dvgdb7v4b8ypk"

@@ -2,20 +2,32 @@
 
 class_name Item_scene
 
+@export_tool_button("load_scene_trans") var ld_bt = load_q
+
+func load_q():
+	quaternion = get_parent().quaternion * item_data.ground_scene.basis.get_rotation_quaternion()
+	if get_parent().name == "Hand_right":
+		transform = item_data.hand_scene_r
+	if get_parent().name == "Hand_left":
+		transform = item_data.hand_scene_l
+
 @export var trans : Transform3D
 @export var meshs_inst : Array[MeshInstance3D] = []
+var sfx_player : AudioStreamPlayer3D
 
 func _ready() -> void:
-	set_collision_layer_value(3, true)
-	set_collision_mask_value(3, true)
-	if get_parent().name.find("Hand") >= 0:
-		return
 	if !Engine.is_editor_hint():
+		set_collision_layer_value(3, true)
+		set_collision_mask_value(3, true)
+		if get_parent().name.find("Hand") >= 0:
+			return
 		set_physics_process(false)
 		item_data = item_data.duplicate(true)
 		item_data.item_node = self
-	quaternion = get_parent().quaternion * item_data.ground_scene.basis.get_rotation_quaternion()
-	drop()
+		if find_child("AudioStreamPlayer3D") != null:
+			sfx_player = find_child("AudioStreamPlayer3D")
+		quaternion = get_parent().quaternion * item_data.ground_scene.basis.get_rotation_quaternion()
+		drop()
 
 func set_data(_item_data : Item_data):
 	item_data = _item_data
@@ -60,7 +72,8 @@ func pick_up():
 			mat.z_clip_scale = 0.9
 
 func activate():
-	return
+	if sfx_player:
+		sfx_player.play()
 
 func remove_item():
 	item_data.item_slot.remove_item()

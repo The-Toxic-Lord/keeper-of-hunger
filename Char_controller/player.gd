@@ -119,6 +119,10 @@ func _physics_process(delta: float) -> void:
 
 	move_and_slide()
 	handle_survival(delta)
+	if interact_check.is_colliding():
+		player_ui.highlight_cross()
+	else:
+		player_ui.shadow_cross()
 
 var height_changing := false
 var height_tween : Tween
@@ -268,7 +272,6 @@ func hand_back(hand : Node3D, item : Item_data = null):
 	tween.set_parallel()
 	tween.tween_property(hand, "position", hand.position + Vector3(0, 0.25, 0), 0.5)
 	tween.tween_property(hand, "rotation_degrees", hand.rotation_degrees + Vector3(40, 0, 0), 0.5)
-
 
 func handle_survival(delta : float):
 	cold += delta * cold_rate

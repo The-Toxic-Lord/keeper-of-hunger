@@ -10,9 +10,10 @@ func _process(delta: float) -> void:
 		energy -= delta * discharge_speed
 		return
 	if energy < 0.0:
-		light.hide()
+		activate()
 
 func activate():
+	super()
 	if light.visible:
 		light.hide()
 		return

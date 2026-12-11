@@ -1,14 +1,14 @@
 [gd_scene format=4 uid="uid://rn4sogvcb2lu"]
 
-[ext_resource type="Script" uid="uid://dxp5vtsuxw5o6" path="res://Items/Item_scene.gd" id="1_oc3pv"]
+[ext_resource type="Script" uid="uid://bsplofjqark58" path="res://Items/Item_scene/rifle.gd" id="1_oc3pv"]
 [ext_resource type="Resource" uid="uid://d0eh02s6bqvjg" path="res://Items/Item_data/rifle.tres" id="2_oc3pv"]
 [ext_resource type="Texture2D" uid="uid://bqimyagt6rg8b" path="res://Blender/Survival/Textures/hunting_rifle.png" id="3_t316i"]
+[ext_resource type="AudioStream" uid="uid://8ddki322okw1" path="res://Sound/SFX/V_22P.ogg" id="4_6hdb1"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bas1k"]
 resource_name = "hunting_rifle"
 vertex_color_use_as_albedo = true
 albedo_texture = ExtResource("3_t316i")
-use_z_clip_scale = true
 z_clip_scale = 0.9
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_g1iia"]
@@ -136,3 +136,12 @@ mesh = SubResource("ArrayMesh_fjwqv")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1131187052]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21362306, -0.036193844, 0.015991211)
 shape = SubResource("BoxShape3D_vwy4y")
+
+[node name="Trail_start" type="Node3D" parent="." unique_id=1300708720]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 1.2567737, 0, 0)
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=793983811]
+stream = ExtResource("4_6hdb1")
+
+[node name="reload" type="AudioStreamPlayer3D" parent="." unique_id=1911129397]
+stream = ExtResource("4_6hdb1")

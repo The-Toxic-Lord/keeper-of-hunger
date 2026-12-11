@@ -1,0 +1,59 @@
+[gd_scene format=4 uid="uid://blvl1bqokwbrl"]
+
+[ext_resource type="Script" uid="uid://c1l6lxberum3i" path="res://Items/Item_scene/bullets.gd" id="1_01n4v"]
+[ext_resource type="Texture2D" uid="uid://bqimyagt6rg8b" path="res://Blender/Survival/Textures/hunting_rifle.png" id="1_xpc2d"]
+[ext_resource type="Resource" uid="uid://kg2xm7uhxog2" path="res://Items/Item_data/Bullets.tres" id="2_thlt7"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bas1k"]
+resource_name = "hunting_rifle"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_xpc2d")
+emission_enabled = true
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_p6dhb"]
+_surfaces = [{
+"aabb": AABB(-0.01, -0.01, -0.01, 0.03687209, 0.02, 0.02),
+"format": 34359742465,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAgADAAAAAQAAAAQABAAAAAMABQACAAEAAwACAAUABAAGAAEAAQAGAAUAAwAHAAQABgAEAAcABQAHAAMABwAFAAYA"),
+"name": "hunting_rifle",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("CtcjvArXIzwK1yM8CtcjvArXI7wK1yM8CtcjvArXI7wK1yO8CtcjvArXIzwK1yO82iLcPArXIzwK1yM82iLcPArXI7wK1yO82iLcPArXI7wK1yM82iLcPArXIzwK1yO8")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_01n4v"]
+resource_name = "Ammunition"
+_surfaces = [{
+"aabb": AABB(-0.01, -0.01, -0.01, 0.03687209, 0.02, 0.02),
+"attribute_data": PackedByteArray("2jpHP/BYbj3aOkc/yNalPSYQTT/I1qU9JhBNP/BYbj1NAgU/WOibPV11Ij9Y6Js9XXUiP0BDMDxNAgU/AEMwPNo6Rz9wiGU92jpHP7AzCD0mEE0/sDMIPSYQTT9wiGU9Eb0iP8inFz6ZugQ/yKcXPpm6BD/Q46Y9Eb0iP9Djpj1l7QQ/0OOmPWXtBD/Ipxc+3e8iP8inFz7d7yI/0OOmPRG9Ij/AEyY8Eb0iP0gunT2ZugQ/SC6dPZm6BD+AEyY8"),
+"format": 34359742487,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQACAAJAAoACgALAAgADAANAA4ADgAPAAwAEAARABIAEgATABAAFAAVABYAFgAXABQA"),
+"material": SubResource("StandardMaterial3D_bas1k"),
+"name": "hunting_rifle",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("CtcjvArXIzwK1yM8CtcjvArXI7wK1yM8CtcjvArXI7wK1yO8CtcjvArXIzwK1yO82iLcPArXIzwK1yM8CtcjvArXIzwK1yM8CtcjvArXIzwK1yO82iLcPArXIzwK1yO82iLcPArXI7wK1yM82iLcPArXIzwK1yM82iLcPArXIzwK1yO82iLcPArXI7wK1yO8CtcjvArXI7wK1yM82iLcPArXI7wK1yM82iLcPArXI7wK1yO8CtcjvArXI7wK1yO82iLcPArXI7wK1yO82iLcPArXIzwK1yO8CtcjvArXIzwK1yO8CtcjvArXI7wK1yO8CtcjvArXI7wK1yM8CtcjvArXIzwK1yM82iLcPArXIzwK1yM82iLcPArXI7wK1yM8AAD/f///AAAAAP9///8AAAAA/3///wAAAAD/f///AAD/f///AAD/P/9///8AAP8//3///wAA/z//f///AAD/P////3//////////f/////////9//////////3///////38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//////AAD/P/////8AAP8//////wAA/z//////AAD/P/9//38AAP+//3//fwAA/7//f/9/AAD/v/9//38AAP+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_p6dhb")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vwy4y"]
+size = Vector3(0.23703003, 0.13922119, 0.1394043)
+
+[node name="Bullets" type="Area3D" unique_id=1409939893 node_paths=PackedStringArray("meshs_inst")]
+script = ExtResource("1_01n4v")
+meshs_inst = [NodePath("Ammunition")]
+item_data = ExtResource("2_thlt7")
+
+[node name="Ammunition" type="MeshInstance3D" parent="." unique_id=1744694391]
+transform = Transform3D(5.443962, 0, 0, 0, -6.4897085e-07, 5.4439616, 0, -5.4439616, -6.4897085e-07, 0, 0.057193026, 0)
+mesh = SubResource("ArrayMesh_01n4v")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1068919792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04096985, 0.057589754, 0.00061035156)
+shape = SubResource("BoxShape3D_vwy4y")

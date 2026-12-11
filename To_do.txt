@@ -29,19 +29,13 @@ Sfx:
 Player UI
 	+- Stamina - как в peak, её съедает холод и голод
 	+- Pockets
-	- crosshair
 
 Time/weather change
 
 
 Pickup models
-	+ Flashlight
-	+ Batteries
-	+- Rifle
-	Bullets
 	Heat packs
 	Food
-	+- Camera
 
 
 

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dywlkt1omlync" path="res://Items/Item_scene/camera.gd" id="1_1jx4l"]
 [ext_resource type="Resource" uid="uid://dpcnvtfh7tdyw" path="res://Items/Item_data/Camera.tres" id="2_1jx4l"]
 [ext_resource type="Texture2D" uid="uid://b4ixln8chmef" path="res://Blender/PSXExplorationItemPack/old-camera/camera-texture.png" id="3_1jx4l"]
+[ext_resource type="AudioStream" uid="uid://cewm82t8bwaqn" path="res://Sound/SFX/alexis_gaming_cam-camera-appareil-photo-prise-shot-346097.ogg" id="4_oitci"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1jx4l"]
 resource_name = "m_d4c95f64-543f-11cc-86b3-91a3ef7e77dd"
@@ -181,3 +182,6 @@ spot_angle = 60.0
 [node name="CSGBakedCollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=2019945510]
 transform = Transform3D(1, -4.371139e-08, -4.371139e-08, 4.371139e-08, -4.371139e-08, 1, -4.371139e-08, -1, -4.3711385e-08, 0, 0, 0)
 shape = SubResource("ConcavePolygonShape3D_1jx4l")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=694444140]
+stream = ExtResource("4_oitci")

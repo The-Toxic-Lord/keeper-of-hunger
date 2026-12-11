@@ -42,6 +42,8 @@
 [ext_resource type="PackedScene" uid="uid://cygkg3qmwn7ln" path="res://Items/Item_scene/battery.tscn" id="40_is3ei"]
 [ext_resource type="PackedScene" uid="uid://drkvx5s237x6h" path="res://Items/Item_scene/flashlight.tscn" id="41_pcuwa"]
 [ext_resource type="PackedScene" uid="uid://d13swyblymj2k" path="res://Items/Item_scene/camera.tscn" id="42_1xg14"]
+[ext_resource type="PackedScene" uid="uid://blvl1bqokwbrl" path="res://Items/Item_scene/Bullets.tscn" id="43_8or8f"]
+[ext_resource type="PackedScene" uid="uid://vgsjq7f215ri" path="res://Items/Item_scene/Bullet.tscn" id="44_mikp7"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2ea6k"]
 
@@ -2399,11 +2401,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, -0.5, -150)
 [node name="Ded\'s plot" parent="." unique_id=1503011395 instance=ExtResource("37_l4q85")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 165, -0.5, 108)
 
-[node name="Rifle" parent="." unique_id=1903158362 instance=ExtResource("38_l4q85")]
+[node name="Rifle" parent="." unique_id=1903158362 node_paths=PackedStringArray("meshs_inst") instance=ExtResource("38_l4q85")]
 transform = Transform3D(0.25881907, 0.96592593, -8.940697e-08, 2.9802326e-08, 0, -1, -0.96592593, 0.25881904, 0, 0, 0, 0)
 collision_layer = 7
 collision_mask = 7
 trans = Transform3D(0.25881907, 0.96592593, -8.940697e-08, 2.9802326e-08, 0, -1, -0.96592593, 0.25881904, 0, 0, 0, 0)
+meshs_inst = []
 
 [node name="CharacterBody3D" parent="." unique_id=1825636428 node_paths=PackedStringArray("patrol_targets") instance=ExtResource("39_vbp46")]
 transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 14.139467, 4.7683716e-07, -163.55328)
@@ -2416,17 +2419,40 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46, 0, 0)
 [node name="Node3D2" type="Node3D" parent="." unique_id=254317835]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107, 0, 0)
 
-[node name="Battery" parent="." unique_id=437182816 instance=ExtResource("40_is3ei")]
+[node name="Battery" parent="." unique_id=437182816 node_paths=PackedStringArray("meshs_inst") instance=ExtResource("40_is3ei")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.41262555, 0.052944615, -2.4139233)
 collision_layer = 7
 collision_mask = 7
 trans = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.41262555, 0.052944615, -2.4139233)
+meshs_inst = []
 
-[node name="Flashlight" parent="." unique_id=172592483 instance=ExtResource("41_pcuwa")]
+[node name="Flashlight" parent="." unique_id=172592483 node_paths=PackedStringArray("meshs_inst") instance=ExtResource("41_pcuwa")]
 transform = Transform3D(1.0000001, 0, 0, 0, 0, -1, 0, 1.0000001, 0, 1.152, 0, 0.062)
 discharge_speed = 20.0
 trans = Transform3D(1.0000001, 0, 0, 0, 0, -1, 0, 1.0000001, 0, 1.152, 0, 0.062)
+meshs_inst = []
 
-[node name="Camera" parent="." unique_id=202157167 instance=ExtResource("42_1xg14")]
+[node name="Camera" parent="." unique_id=202157167 node_paths=PackedStringArray("meshs_inst") instance=ExtResource("42_1xg14")]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.98527014, 0, -2.4189181)
 trans = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.98527014, 0, -2.4189181)
+meshs_inst = []
+
+[node name="Rifle2" parent="." unique_id=1204648911 instance=ExtResource("38_l4q85")]
+transform = Transform3D(0.25881907, 0.96592593, -8.940697e-08, 2.9802326e-08, 0, -1, -0.96592593, 0.25881904, 0, 4.454991, 0.06881614, -0.19635272)
+trans = Transform3D(0.25881907, 0.96592593, -8.940697e-08, 2.9802326e-08, 0, -1, -0.96592593, 0.25881904, 0, 4.454991, 0.06881614, -0.19635272)
+
+[node name="Bullets" parent="." unique_id=1409939893 instance=ExtResource("43_8or8f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4548764, 0, -0.099788904)
+trans = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4548764, 0, -0.099788904)
+
+[node name="Bullet" parent="." unique_id=219634991 instance=ExtResource("44_mikp7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4979053, 0.008371854, 0.30648947)
+trans = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4979053, 0.008371854, 0.30648947)
+
+[node name="Bullet2" parent="." unique_id=246937934 instance=ExtResource("44_mikp7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3155468, 0.008371884, 0.29061404)
+trans = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3155468, 0.008371884, 0.29061404)
+
+[node name="Bullet3" parent="." unique_id=436531368 instance=ExtResource("44_mikp7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7394054, 0.008371884, 0.32015324)
+trans = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7394054, 0.008371884, 0.32015324)
