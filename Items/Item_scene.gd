@@ -3,7 +3,7 @@
 class_name Item_scene
 
 @export var trans : Transform3D
-@export var mesh_inst : MeshInstance3D
+@export var meshs_inst : Array[MeshInstance3D] = []
 
 func _ready() -> void:
 	set_collision_layer_value(3, true)
@@ -45,14 +45,19 @@ func bake_g():
 		item_data.ground_scene = transform
 
 func drop():
-	var mesh : ArrayMesh = mesh_inst.mesh
-	var mat : StandardMaterial3D = mesh.surface_get_material(0)
-	mat.use_z_clip_scale = false
+	for mesh_inst in meshs_inst:
+		var mesh : ArrayMesh = mesh_inst.mesh
+		for i in mesh.get_surface_count():
+			var mat : StandardMaterial3D = mesh.surface_get_material(i)
+			mat.use_z_clip_scale = false
 
 func pick_up():
-	var mesh : ArrayMesh = mesh_inst.mesh
-	var mat : StandardMaterial3D = mesh.surface_get_material(0)
-	mat.use_z_clip_scale = true
+	for mesh_inst in meshs_inst:
+		var mesh : ArrayMesh = mesh_inst.mesh
+		for i in mesh.get_surface_count():
+			var mat : StandardMaterial3D = mesh.surface_get_material(i)
+			mat.use_z_clip_scale = true
+			mat.z_clip_scale = 0.9
 
 func activate():
 	return
@@ -61,7 +66,10 @@ func remove_item():
 	item_data.item_slot.remove_item()
 	queue_free()
 
-
+func get_oposite_hand() -> Item_slot:
+	if item_data.item_slot == ObjectLink.hand_left:
+		return ObjectLink.hand_right
+	return ObjectLink.hand_left
 
 
 

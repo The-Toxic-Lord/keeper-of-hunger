@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Item_data" format=3 uid="uid://dpcnvtfh7tdyw"]
+
+[ext_resource type="Script" uid="uid://3ka35ykxowgl" path="res://Items/Item_data.gd" id="1_qfu11"]
+
+[resource]
+script = ExtResource("1_qfu11")
+name = "Camera"
+item_scene_path = "res://Items/Item_scene/camera.tscn"
+ground_scene = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
+hand_scene_r = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.34395766, -0.30303824, -0.23395789)
+hand_scene_l = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35314578, -0.32238925, -0.24741971)
+size = 2
+metadata/_custom_type_script = "uid://3ka35ykxowgl"

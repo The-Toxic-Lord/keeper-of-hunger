@@ -11,7 +11,6 @@ func _process(delta: float) -> void:
 		return
 	if energy < 0.0:
 		light.hide()
-		remove_item()
 
 func activate():
 	if light.visible:

@@ -33,14 +33,15 @@ Player UI
 
 Time/weather change
 
+
 Pickup models
-	+- Flashlight
-	Batteries
+	+ Flashlight
+	+ Batteries
 	+- Rifle
 	Bullets
 	Heat packs
 	Food
-	Camera
+	+- Camera
 
 
 

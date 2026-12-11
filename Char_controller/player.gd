@@ -150,9 +150,13 @@ func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("hand_right"):
 		if ObjectLink.hand_right.item_data.is_empty() or !can_move_items:
 			return
+		if ObjectLink.player_ui.inventory_panel.visible:
+			return
 		ObjectLink.hand_right.item_data.back().item_node.activate()
-	if event.is_action_pressed("hand_left") or !can_move_items:
-		if ObjectLink.hand_left.item_data.is_empty():
+	if event.is_action_pressed("hand_left"):
+		if ObjectLink.hand_left.item_data.is_empty() or !can_move_items:
+			return
+		if ObjectLink.player_ui.inventory_panel.visible:
 			return
 		ObjectLink.hand_left.item_data.back().item_node.activate()
 	if event.is_action_pressed("cycle_right"):

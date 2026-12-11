@@ -41,6 +41,7 @@
 [ext_resource type="PackedScene" uid="uid://krn1glidhvnw" path="res://Enemies/Dog.tscn" id="39_vbp46"]
 [ext_resource type="PackedScene" uid="uid://cygkg3qmwn7ln" path="res://Items/Item_scene/battery.tscn" id="40_is3ei"]
 [ext_resource type="PackedScene" uid="uid://drkvx5s237x6h" path="res://Items/Item_scene/flashlight.tscn" id="41_pcuwa"]
+[ext_resource type="PackedScene" uid="uid://d13swyblymj2k" path="res://Items/Item_scene/camera.tscn" id="42_1xg14"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2ea6k"]
 
@@ -2423,4 +2424,9 @@ trans = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.41262555, 0.052944615, -2.4139
 
 [node name="Flashlight" parent="." unique_id=172592483 instance=ExtResource("41_pcuwa")]
 transform = Transform3D(1.0000001, 0, 0, 0, 0, -1, 0, 1.0000001, 0, 1.152, 0, 0.062)
+discharge_speed = 20.0
 trans = Transform3D(1.0000001, 0, 0, 0, 0, -1, 0, 1.0000001, 0, 1.152, 0, 0.062)
+
+[node name="Camera" parent="." unique_id=202157167 instance=ExtResource("42_1xg14")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.98527014, 0, -2.4189181)
+trans = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.98527014, 0, -2.4189181)

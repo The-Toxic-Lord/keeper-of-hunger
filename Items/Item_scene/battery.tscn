@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://cygkg3qmwn7ln"]
 
-[ext_resource type="Script" uid="uid://dxp5vtsuxw5o6" path="res://Items/Item_scene.gd" id="1_aufu2"]
+[ext_resource type="Script" uid="uid://dy2gao4xmg7av" path="res://Items/Item_scene/battery.gd" id="1_st0y4"]
 [ext_resource type="Texture2D" uid="uid://b6d6xui71f6ww" path="res://Blender/Survival/Textures/Battery.png" id="2_aufu2"]
 [ext_resource type="Resource" uid="uid://d3qwgwxawkjjg" path="res://Items/Item_data/Battery.tres" id="2_st0y4"]
 
@@ -47,9 +47,11 @@ shadow_mesh = SubResource("ArrayMesh_px106")
 [sub_resource type="BoxShape3D" id="BoxShape3D_vwy4y"]
 size = Vector3(0.28674316, 0.25152588, 0.26879883)
 
-[node name="Battery" type="Area3D" unique_id=437182816 node_paths=PackedStringArray("mesh_inst")]
-script = ExtResource("1_aufu2")
-mesh_inst = NodePath("Battery")
+[node name="Battery" type="Area3D" unique_id=437182816 node_paths=PackedStringArray("meshs_inst")]
+collision_layer = 5
+collision_mask = 5
+script = ExtResource("1_st0y4")
+meshs_inst = [NodePath("Battery"), NodePath("Battery2")]
 item_data = ExtResource("2_st0y4")
 
 [node name="Battery" type="MeshInstance3D" parent="." unique_id=386734079]

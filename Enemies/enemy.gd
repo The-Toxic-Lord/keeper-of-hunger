@@ -100,6 +100,13 @@ func do_attack():
 	print("Attack!")
 	until_attack = attack_cooldown
 
+func stun(time : float = 5.0):
+	print("stunned")
+
+
+
+
+
 
 
 #
