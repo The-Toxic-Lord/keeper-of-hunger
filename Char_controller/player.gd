@@ -34,6 +34,20 @@ var is_crouching := false
 @export var camera_stand := 1.6
 @export var camera_crouch := 0.8
 
+@export_group("Survival stats")
+@export var health := 100.0
+@export var max_stamina := 100.0
+var stamina := 100.0
+@export var stamina_cooldown := 2.0
+@export var stamina_restore_speed := 5.0
+@export var stamina_sprint_cost := 5.0
+@onready var Stamina_cooldown_timer: Timer = $Stamina_cooldown_timer
+var hunger_rate := 0.1
+var hunger := 0.0
+var cold_rate := 0.1
+var cold := 0.0
+
+# Inventory stuff
 @onready var hand_right: Node3D = %Hand_right
 @onready var hand_left: Node3D = %Hand_left
 @onready var player_ui: Player_UI = $Player_UI
@@ -78,8 +92,10 @@ func _physics_process(delta: float) -> void:
 	var speed : float
 	if is_crouching:
 		speed = crouch_speed
-	elif Input.is_action_pressed("sprint") and !height_changing:
+	elif Input.is_action_pressed("sprint") and !height_changing and stamina > 0.0 and is_on_floor():
 		speed = sprint_speed
+		Stamina_cooldown_timer.start(stamina_cooldown)
+		stamina -= delta * stamina_sprint_cost
 		#camera.fov = 90
 	else:
 		speed = walk_speed
@@ -102,6 +118,7 @@ func _physics_process(delta: float) -> void:
 	
 
 	move_and_slide()
+	handle_survival(delta)
 
 var height_changing := false
 var height_tween : Tween
@@ -243,6 +260,16 @@ func hand_back(hand : Node3D, item : Item_data = null):
 	tween.set_parallel()
 	tween.tween_property(hand, "position", hand.position + Vector3(0, 0.25, 0), 0.5)
 	tween.tween_property(hand, "rotation_degrees", hand.rotation_degrees + Vector3(40, 0, 0), 0.5)
+
+
+func handle_survival(delta : float):
+	cold += delta * cold_rate
+	hunger += delta * hunger_rate
+	stamina = clampf(stamina, 0.0, max_stamina - cold - hunger)
+	if Stamina_cooldown_timer.time_left == 0.0:
+		stamina = clampf(stamina + stamina_restore_speed * delta, 0.0, max_stamina)
+	ObjectLink.player_ui.update_survival(self)
+
 
 
 

@@ -3,6 +3,7 @@ extends BTState
 @onready var animation_tree: AnimationTree = $"../../AnimationTree"
 
 func _enter() -> void:
+	print("patrolling")
 	var enemy : Enemy = $"../.."
 	enemy.set_new_patrol_target()
 	animation_tree.set("parameters/walk_blend/blend_amount", 1)

@@ -4,6 +4,7 @@ extends BTState
 @onready var animation_tree: AnimationTree = $"../../AnimationTree"
 
 func _enter() -> void:
+	print("chasing")
 	enemy.target = ObjectLink.player
 	enemy.set_target(enemy.target.global_position)
 	enemy.chasing = true

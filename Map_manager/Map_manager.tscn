@@ -828,6 +828,14 @@ snow_str = Dictionary[String, int]({
 "strong": 500000
 })
 
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Managers/Weather_manager" unique_id=1134999923]
+environment = SubResource("Environment_ehygg")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Managers/Weather_manager" unique_id=586952497]
+transform = Transform3D(1, 0, 0, 0, -0.69276756, 0.72116095, 0, -0.72116095, -0.69276756, 0, -11.685249, 0)
+layers = 3
+shadow_enabled = true
+
 [node name="map_holder" type="Node3D" parent="." unique_id=579535958 node_paths=PackedStringArray("plot_holders", "main_street_holders")]
 unique_name_in_owner = true
 script = ExtResource("6_s1fu3")
@@ -1157,14 +1165,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 110, -0.5, -15)
 
 [node name="(5, 7)" type="Node3D" parent="map_holder/Plots_holder_04" unique_id=318475384]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140, -0.5, -15)
-
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=586952497]
-transform = Transform3D(1, 0, 0, 0, -0.69276756, 0.72116095, 0, -0.72116095, -0.69276756, 0, -11.685249, 0)
-layers = 3
-shadow_enabled = true
-
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1134999923]
-environment = SubResource("Environment_ehygg")
 
 [node name="Player" parent="." unique_id=1427418035 instance=ExtResource("1_2ckh6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, -158)

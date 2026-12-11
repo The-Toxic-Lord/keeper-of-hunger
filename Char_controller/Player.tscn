@@ -9,6 +9,7 @@ height = 1.8
 
 [node name="Node3D" type="CharacterBody3D" unique_id=1427418035]
 script = ExtResource("1_nkjqh")
+stamina_cooldown = 5.0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=52617904]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
@@ -35,3 +36,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3622402, -0.23793471, -0.3
 
 [node name="Drop_node" type="Node3D" parent="." unique_id=602253769]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.38981426)
+
+[node name="Stamina_cooldown_timer" type="Timer" parent="." unique_id=439130097]
+one_shot = true

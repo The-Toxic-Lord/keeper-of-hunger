@@ -44,7 +44,6 @@ func check_lock_id(id : int = 0):
 		switch(id)
 
 func send_signal():
-	print("sending signal")
 	if opened:
 		open.emit()
 	else:

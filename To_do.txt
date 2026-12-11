@@ -27,7 +27,7 @@ Sfx:
 	- enemy attack
 
 Player UI
-	Stamina - как в peak, её съедает холод и голод
+	+- Stamina - как в peak, её съедает холод и голод
 	+- Pockets
 
 Time/weather change
