@@ -14,3 +14,7 @@ enum Size { MICRO, SMALL, MEDIUM, BIG }
 
 var item_node : Item_scene
 var item_slot : Item_slot
+
+var charge : float
+var rate : float
+var loaded := false

@@ -81,22 +81,22 @@ script = ExtResource("1_y4tpp")
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
 [node name="Skeleton3D" parent="Dog/Armature" parent_id_path=PackedInt32Array(364429937, 220048904) index="0" unique_id=106777828]
-bones/0/position = Vector3(-3.607913e-13, 6.0262494, -3.6201751)
+bones/0/position = Vector3(-2.2155662e-13, 6.1162157, -3.6608639)
 bones/0/rotation = Quaternion(0.7478973, -3.1653354e-07, -3.566278e-07, 0.6638144)
-bones/2/rotation = Quaternion(-0.14755766, -1.3131964e-07, 7.698265e-08, 0.98905355)
-bones/3/rotation = Quaternion(0.0156152565, 0.025659937, -0.13186051, 0.99081314)
-bones/4/rotation = Quaternion(0.4798381, -0.014137109, 0.15535395, 0.8633776)
-bones/5/rotation = Quaternion(0.4798379, 0.014137927, -0.15535432, 0.8633776)
+bones/2/rotation = Quaternion(-0.16248092, -1.2018207e-07, 1.5882493e-07, 0.9867117)
+bones/3/rotation = Quaternion(0.01575824, -0.00029374767, 0.0015088737, 0.99987465)
+bones/4/rotation = Quaternion(0.4802836, -0.009898146, 0.15072545, 0.8640091)
+bones/5/rotation = Quaternion(0.48028338, 0.00989896, -0.15072583, 0.86400914)
 bones/6/rotation = Quaternion(0.9992315, 5.1537682e-14, -9.529557e-07, -0.039196398)
-bones/8/rotation = Quaternion(0.89721715, -0.0710197, 0.03980027, 0.4340202)
-bones/9/rotation = Quaternion(0.8972173, 0.07102013, -0.039801124, 0.43402)
-bones/10/position = Vector3(-1.0573245, 2.4185896, -4.6055713)
+bones/8/rotation = Quaternion(0.89096045, -0.07067804, 0.03833781, 0.44690526)
+bones/9/rotation = Quaternion(0.89096045, 0.070678465, -0.038338672, 0.44690517)
+bones/10/position = Vector3(-1.0516064, 2.4430273, -4.5807996)
 bones/10/rotation = Quaternion(0.9982678, -0.03286022, -0.027197517, -0.040520098)
-bones/11/position = Vector3(1.0573243, 2.4185886, -4.6055713)
+bones/11/position = Vector3(1.0516064, 2.4430265, -4.5807996)
 bones/11/rotation = Quaternion(0.9982678, 0.03286022, 0.027197517, -0.040520098)
-bones/12/position = Vector3(-1.2374552, 2.2113938, 3.797878)
+bones/12/position = Vector3(-1.2114364, 2.2947686, 3.7607749)
 bones/12/rotation = Quaternion(0.9844658, -0.03459276, 0.105427995, 0.13607149)
-bones/13/position = Vector3(1.2374549, 2.2113948, 3.7978776)
+bones/13/position = Vector3(1.2114358, 2.2947693, 3.7607744)
 bones/13/rotation = Quaternion(0.9844658, 0.03459276, -0.105427995, 0.13607149)
 bones/14/position = Vector3(-1.051414, 2.443919, -4.5799785)
 bones/14/rotation = Quaternion(-0.69832706, 0.02736213, -0.026733194, 0.7147559)
@@ -114,7 +114,7 @@ shape = SubResource("CapsuleShape3D_vwy4y")
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=554840498]
 path_height_offset = 0.5
 avoidance_enabled = true
-radius = 0.7
+debug_enabled = true
 
 [node name="Enemy_SM" type="LimboHSM" parent="." unique_id=1077966147]
 blackboard_plan = SubResource("BlackboardPlan_2w7mt")

@@ -76,6 +76,8 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 
 func set_target(target_pos : Vector3):
+	if (nav.target_position - target_pos).length() < 1.0:
+		return
 	nav.target_position = target_pos
 	target_distance = (target_pos - global_position).length()
 

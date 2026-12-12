@@ -9,7 +9,7 @@ func _process(delta: float) -> void:
 	if energy > 0.0 and light.visible:
 		energy -= delta * discharge_speed
 		return
-	if energy < 0.0:
+	if energy < 0.0 and light.visible:
 		activate()
 
 func activate():
@@ -22,3 +22,15 @@ func activate():
 
 func recharge():
 	energy = 100.0
+
+func write_data():
+	item_data.charge = energy
+	item_data.rate = discharge_speed
+
+func load_data():
+	energy = item_data.charge
+	discharge_speed = item_data.rate
+
+
+
+#

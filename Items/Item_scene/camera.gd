@@ -28,4 +28,10 @@ func stun_targets():
 			target.stun(5.0)
 
 
+func write_data():
+	item_data.charge = charges
+
+func load_data():
+	charges = item_data.charge as int
+
 #

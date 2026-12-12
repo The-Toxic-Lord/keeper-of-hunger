@@ -31,6 +31,7 @@ func hide_inventory():
 @onready var stamina_bar: ProgressBar = %Stamina_bar
 @onready var hunger_bar: ProgressBar = %Hunger_bar
 @onready var cold_bar: ProgressBar = %Cold_bar
+@onready var health_bar: ProgressBar = %Health_bar
 
 @export var stamina_bar_length := 500.0
 
@@ -41,6 +42,7 @@ func update_survival(player : Player):
 	update_bar_size(cold_bar, cold_l)
 	var stamina_l : float = stamina_bar_length - hunger_l - cold_l
 	update_bar_size(stamina_bar, stamina_l)
+	
 	
 	stamina_bar.max_value = player.max_stamina - player.cold - player.hunger
 	stamina_bar.value = player.stamina
@@ -55,7 +57,20 @@ func highlight_cross():
 func shadow_cross():
 	crosshair.self_modulate = Color(1.0, 1.0, 1.0, 0.451)
 
-
+var health_tween : Tween
+func update_health(value : float):
+	if health_tween and health_tween.is_running():
+		health_tween.kill()
+	health_bar.self_modulate = Color(1.0, 1.0, 1.0, 1.0)
+	health_tween = create_tween()
+	health_tween.set_ease(Tween.EASE_IN)
+	health_tween.set_trans(Tween.TRANS_CUBIC)
+	health_tween.tween_property(health_bar, "value", value, 0.25)
+	await health_tween.finished
+	if value != 100.0:
+		return
+	health_tween = create_tween()
+	health_tween.tween_property(health_bar, "self_modulate", Color(1.0, 1.0, 1.0, 0.0), 1.0)
 
 
 

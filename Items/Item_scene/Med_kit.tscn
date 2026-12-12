@@ -1,0 +1,75 @@
+[gd_scene format=4 uid="uid://beg7yyrlevg7k"]
+
+[ext_resource type="Script" uid="uid://cyda7dr8p6h4f" path="res://Items/Item_scene/med_kit.gd" id="1_a0gkp"]
+[ext_resource type="Script" uid="uid://3ka35ykxowgl" path="res://Items/Item_data.gd" id="2_a0gkp"]
+[ext_resource type="Texture2D" uid="uid://b2hher7s8gyom" path="res://Items/item_icons/Med_kit.png" id="2_e00vd"]
+[ext_resource type="Texture2D" uid="uid://i53k6a3ceiir" path="res://Blender/animimostudios/PSX Asset Pack 3_Atlas.png" id="2_xgv3x"]
+[ext_resource type="AudioStream" uid="uid://wnsqvsj5jw1k" path="res://Sound/SFX/healing.ogg" id="5_e00vd"]
+
+[sub_resource type="Resource" id="Resource_a0gkp"]
+script = ExtResource("2_a0gkp")
+name = "Med kit"
+item_scene_path = "res://Items/Item_scene/Med_kit.tscn"
+hand_scene_r = Transform3D(0.9659258, 0, 0.25881904, 0, 1, 0, -0.25881904, 0, 0.9659258, 0.07088846, -0.12854981, 0)
+hand_scene_l = Transform3D(0.96592593, 0, -0.25881907, 0, 1, 0, 0.25881907, 0, 0.96592593, -0.18197954, -0.11046374, 0)
+icon = ExtResource("2_e00vd")
+size = 2
+metadata/_custom_type_script = "uid://3ka35ykxowgl"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ysp2x"]
+resource_name = "PSX Asset Pack 3 Atlas"
+cull_mode = 2
+albedo_texture = ExtResource("2_xgv3x")
+texture_filter = 2
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_j2j32"]
+_surfaces = [{
+"aabb": AABB(-0.28387955, 0, -1, 0.5677591, 1, 2),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"name": "PSX Asset Pack 3 Atlas",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD/////AAAAAP//AAD//wAA////////AAD//wAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_jrbui"]
+resource_name = "PSX Asset Pack 3_Cube"
+_surfaces = [{
+"aabb": AABB(-0.28387955, 0, -1, 0.5677591, 1, 2),
+"attribute_data": PackedByteArray("+3bnHBJAIAD7diAAEkDnHCV3xxbzfyAKJXcgCvN/xxbtduI/JkADIu12AyImQOI/83/HFiV3IArzfyAKJXfHFul/5j8idyIgInfmP+l/IiD5f/IfJHcVACR38h/5fxUA"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_ysp2x"),
+"name": "PSX Asset Pack 3 Atlas",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAP///78AAP//AAD/vwAA//////+/AAAAAAAA/78AAAAAAAAAAP////8AAAAAAAD//wAAAAD//wAAAAAAAP//AAAAAP+//////////7//////AAD/v///AAD///+///8AAP//AIAAAP////8AgP///////wCAAAAAAP//AIAAAAAAAAAAAP//AAD//wAA//8AAAAAAAAAAAAA//8AAP////8AAP8/AAD//////z8AAP//AAD/P/////////8//3////9/////f////3///////3////9/////f////3//fwAA/38AAP9/AAD/fwAA/3////9/////f////3////9//z//f/8//3//P/9//z////9/////f////3////9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_j2j32")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vwy4y"]
+size = Vector3(0.18896484, 0.28082275, 0.5383301)
+
+[node name="Med_kit" type="Area3D" unique_id=1519702716 node_paths=PackedStringArray("meshs_inst")]
+script = ExtResource("1_a0gkp")
+meshs_inst = [NodePath("First_aid_kit_variant_one")]
+item_data = SubResource("Resource_a0gkp")
+
+[node name="First_aid_kit_variant_one" type="MeshInstance3D" parent="." unique_id=191911310]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, 0, 0)
+mesh = SubResource("ArrayMesh_jrbui")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1643520365]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0026855469, 0.12606812, -0.006713867)
+shape = SubResource("BoxShape3D_vwy4y")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=707822946]
+stream = ExtResource("5_e00vd")

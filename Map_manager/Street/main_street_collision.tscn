@@ -1,5 +1,9 @@
 [gd_scene format=3 uid="uid://fpwjs2rk5exr"]
 
+[sub_resource type="NavigationMesh" id="NavigationMesh_a2ap6"]
+vertices = PackedVector3Array(-2.5, 0.5, -7, -2.5, 0.5, 7, 2.5, 0.5, 7, 2.5, 0.5, -7)
+polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1)]
+
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_tbq6t"]
 points = PackedVector3Array(1.25, -0.25, 7.5, 1.25, -1, 7.5, 0.75, -0.25, 7.5, 0.75, -1, 7.5, 1.25, -0.25, -7.5, 1.25, -1, -7.5, 0.75, -0.25, -7.5, 0.75, -1, -7.5)
 
@@ -15,13 +19,16 @@ points = PackedVector3Array(-0.75, -0.25, 7.5, -0.75, -1, 7.5, -1.25, -0.25, 7.5
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_b4wh0"]
 points = PackedVector3Array(-1.25, -0.24999994, 7.5, -1.25, -1, 7.5, -1.5, 0, 7.5, -3, 0, 7.5, -3, -1, 7.5, -1.25, -0.24999994, -7.5, -1.25, -1, -7.5, -1.5, 0, -7.5, -3, 0, -7.5, -3, -1, -7.5)
 
-[sub_resource type="NavigationMesh" id="NavigationMesh_a2ap6"]
-vertices = PackedVector3Array(-3, 0.5, -7.5, -3, 0.5, 7.5, 3, 0.5, 7.5, 3, 0.5, -7.5)
-polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1)]
-agent_radius = 0.0
-
 [node name="Street" type="Node3D" unique_id=2056640127]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="NavigationRegion3D2" type="NavigationRegion3D" parent="." unique_id=380131053]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+navigation_mesh = SubResource("NavigationMesh_a2ap6")
+
+[node name="NavigationLink3D" type="NavigationLink3D" parent="NavigationRegion3D2" unique_id=904227399]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 6)
+end_position = Vector3(0, 0, 3)
 
 [node name="entity_0_brush_0_collision_shape" type="CollisionShape3D" parent="." unique_id=1912410971]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
@@ -42,7 +49,3 @@ shape = SubResource("ConvexPolygonShape3D_fo6i1")
 [node name="entity_0_brush_4_collision_shape" type="CollisionShape3D" parent="." unique_id=1544426372]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
 shape = SubResource("ConvexPolygonShape3D_b4wh0")
-
-[node name="NavigationRegion3D2" type="NavigationRegion3D" parent="." unique_id=380131053]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
-navigation_mesh = SubResource("NavigationMesh_a2ap6")

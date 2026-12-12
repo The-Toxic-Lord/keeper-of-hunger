@@ -19,19 +19,20 @@ func _ready() -> void:
 	if !Engine.is_editor_hint():
 		set_collision_layer_value(3, true)
 		set_collision_mask_value(3, true)
-		if get_parent().name.find("Hand") >= 0:
-			return
-		set_physics_process(false)
-		item_data = item_data.duplicate(true)
-		item_data.item_node = self
 		if find_child("AudioStreamPlayer3D") != null:
 			sfx_player = find_child("AudioStreamPlayer3D")
+		if get_parent().name.find("Hand") >= 0:
+			item_data.item_node = self
+			return
+		item_data = item_data.duplicate(true)
+		item_data.item_node = self
 		quaternion = get_parent().quaternion * item_data.ground_scene.basis.get_rotation_quaternion()
 		drop()
 
 func set_data(_item_data : Item_data):
 	item_data = _item_data
 	item_data.item_node = self
+	load_data()
 
 @warning_ignore("unused_parameter")
 func _physics_process(delta: float) -> void:
@@ -83,6 +84,12 @@ func get_oposite_hand() -> Item_slot:
 	if item_data.item_slot == ObjectLink.hand_left:
 		return ObjectLink.hand_right
 	return ObjectLink.hand_left
+
+func write_data():
+	pass
+
+func load_data():
+	pass
 
 
 

@@ -1,7 +1,7 @@
 
+крось на трупы можно добавить шейдером с зависимьстью от положения вертекса
+
 Critical:
-	Player UI - hp
-	
 	Time/weather change
 	
 	Pickup models:

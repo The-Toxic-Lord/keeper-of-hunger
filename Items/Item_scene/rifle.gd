@@ -70,6 +70,10 @@ func reload(value := 5, drop_remaining := true):
 	reloading = false
 
 
+func write_data():
+	item_data.charge = charges
 
+func load_data():
+	charges = item_data.charge as int
 
 #

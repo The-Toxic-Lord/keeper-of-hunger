@@ -163,9 +163,9 @@ func _input(event: InputEvent) -> void:
 		if ObjectLink.player_ui.inventory_panel.visible:
 			return
 		ObjectLink.hand_left.item_data.back().item_node.activate()
-	if event.is_action_pressed("cycle_right"):
+	if event.is_action_pressed("cycle_right") and can_move_items:
 		ObjectLink.hand_right.cycle_through()
-	if event.is_action_pressed("cycle_left"):
+	if event.is_action_pressed("cycle_left") and can_move_items:
 		ObjectLink.hand_left.cycle_through()
 
 var pick_up_tween : Tween
@@ -249,6 +249,8 @@ func get_hand_from_slot(item_slot : Item_slot) -> Node3D:
 	return null
 
 func remove_item(hand : Node3D, item : Item_data = null):
+	if item and item.item_node:
+		item.item_node.write_data()
 	var tween := create_tween()
 	tween.set_parallel()
 	tween.tween_property(hand, "position", hand.position + Vector3(0, -0.25, 0), 0.5)
@@ -283,6 +285,7 @@ func handle_survival(delta : float):
 
 func hit(damage : float):
 	health = clampf(health - damage, 0.0, 100.0)
+	player_ui.update_health(health)
 	if health == 0.0:
 		pass
 		# restart game
