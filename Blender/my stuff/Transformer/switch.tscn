@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://djem4q2j5xbvs" path="res://Aseprite/Switch.png" id="1_7e82d"]
 [ext_resource type="Script" uid="uid://dp5p3myerkqfy" path="res://switch.gd" id="1_u5ele"]
+[ext_resource type="AudioStream" uid="uid://lbna1g8u2y3" path="res://Sound/SFX/metal_06.ogg" id="3_8v33o"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h0aqh"]
 resource_local_to_scene = true
@@ -87,3 +88,8 @@ shape = SubResource("BoxShape3D_vwy4y")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2025005346]
 libraries/ = SubResource("AnimationLibrary_2dro2")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=1844911073]
+stream = ExtResource("3_8v33o")
+volume_db = -18.0
+bus = &"Sfx"

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://ce25wk42lexvr"]
+
+[ext_resource type="Script" uid="uid://cavghax748sln" path="res://Map_manager/plot_number.gd" id="1_vk66f"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_msuoa"]
+size = Vector2(1, 1)
+orientation = 2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_msuoa"]
+albedo_color = Color(0.31517, 0.8400171, 7.70092e-07, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vwy4y"]
+size = Vector3(1, 1, 0.021728516)
+
+[node name="Plot_number" type="MeshInstance3D" unique_id=129782704]
+mesh = SubResource("PlaneMesh_msuoa")
+surface_material_override/0 = SubResource("StandardMaterial3D_msuoa")
+script = ExtResource("1_vk66f")
+
+[node name="Label3D" type="Label3D" parent="." unique_id=1918559426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.006142497)
+text = "60"
+font_size = 150
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1087128518]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=647650726]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0032958984)
+shape = SubResource("BoxShape3D_vwy4y")

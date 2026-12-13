@@ -1,0 +1,12 @@
+CubeForge Sound Effects License
+
+You may use these sound effects in unlimited personal and commercial projects
+(games, apps, videos, streams, trailers), modified or unmodified, without credit.
+
+You may not:
+- resell, share or redistribute the sound files themselves, on their own or as part of
+  another sound pack, asset pack or library, modified or unmodified;
+- use them to train AI models or include them in AI training datasets;
+- mint them as NFTs.
+
+Credit ("Sounds by CubeForge") is appreciated but not required.

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://sl5hr8a23wck" path="res://Map_manager/Door/door_node.gd" id="1_dxvmn"]
 [ext_resource type="Script" uid="uid://bhldqf2fua223" path="res://Map_manager/Door/Door_test.gd" id="2_th0ra"]
 [ext_resource type="Texture2D" uid="uid://dssf2sm3gihkp" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks007.png" id="3_7tjd1"]
+[ext_resource type="AudioStream" uid="uid://bnxl3t7byg2me" path="res://Sound/SFX/door_01.ogg" id="4_dib3o"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hebe0"]
 albedo_texture = ExtResource("3_7tjd1")
@@ -44,3 +45,8 @@ mesh = SubResource("ArrayMesh_gjwje")
 [node name="entity_0_brush_0_collision_shape" type="CollisionShape3D" parent="Door" unique_id=1659661630]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.75)
 shape = SubResource("ConvexPolygonShape3D_kylbx")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Door" unique_id=247650372]
+stream = ExtResource("4_dib3o")
+volume_db = -12.0
+bus = &"Sfx"

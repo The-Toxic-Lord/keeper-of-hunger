@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b18k12r56g1bu"
-path.s3tc="res://.godot/imported/Safe_atlas 11.png-d4a0cfca89ae3d2489baa3e265d43782.s3tc.ctex"
+uid="uid://cmsukardwliyj"
+path.s3tc="res://.godot/imported/skeleton33_albedo_indexed.webp-6896edd50231de361f7f5f634882303e.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "a61e8a7926b9b2c06438b7e8008c0734"
+"md5": "a418e9c0d1e9267507b3d17dd919cef0"
 }
 
 [deps]
 
-source_file="res://Blender/animimostudios/Safe_atlas 11.png"
-dest_files=["res://.godot/imported/Safe_atlas 11.png-d4a0cfca89ae3d2489baa3e265d43782.s3tc.ctex"]
+source_file="res://Blender/skeleton33_albedo_indexed.webp"
+dest_files=["res://.godot/imported/skeleton33_albedo_indexed.webp-6896edd50231de361f7f5f634882303e.s3tc.ctex"]
 
 [params]
 

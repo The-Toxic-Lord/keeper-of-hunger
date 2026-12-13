@@ -1,0 +1,228 @@
+[gd_scene format=4 uid="uid://ccbnn74h6uad2"]
+
+[ext_resource type="Script" uid="uid://sl5hr8a23wck" path="res://Map_manager/Door/door_node.gd" id="1_im4bo"]
+[ext_resource type="Texture2D" uid="uid://cpjh3qty6upcq" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/MetalWalkway003.png" id="2_e2dng"]
+[ext_resource type="Script" uid="uid://bhldqf2fua223" path="res://Map_manager/Door/Door_test.gd" id="3_e2dng"]
+[ext_resource type="Material" uid="uid://bs5nvn1xfwphm" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C.tres" id="5_a07lv"]
+[ext_resource type="Material" uid="uid://damy6c8ru2h30" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/MetalWalkway003.tres" id="6_6374a"]
+[ext_resource type="Script" uid="uid://btjys86a114x4" path="res://Map_manager/Door/keypad.gd" id="7_6374a"]
+[ext_resource type="AudioStream" uid="uid://cht42obudisbd" path="res://Sound/SFX/metal_12.ogg" id="8_6374a"]
+[ext_resource type="Texture2D" uid="uid://c3ic2c4l7eux0" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/MetalWalkway006.png" id="8_gfbtc"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hebe0"]
+albedo_texture = ExtResource("2_e2dng")
+metallic_specular = 0.0
+texture_filter = 2
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_7pwim"]
+_surfaces = [{
+"aabb": AABB(-0.125, 0, -0.75, 1.125, 2, 1.5),
+"attribute_data": PackedByteArray("AACAPgAAQD4AAKA+AABAPgAAoD4AAIA+AACAPgAAgD4AAAA/AACAPgAAgL4AAIA+AACAvgAAQD4AAAA/AABAPgAAAL8AAKA+AAAAvwAAgD4AAIA+AACAPgAAgD4AAKA+AAAAPwAAoD4AAIC+AACgPgAAgL4AAIA+AAAAPwAAgD4AAAC/AABAPgAAgD4AAEA+AACAPgAAgD4AAAC/AACAPgAAgL4AAIA+AACgvgAAgD4AAKC+AABAPgAAgL4AAEA+AACAPgAAQL8AAKA+AABAvwAAoD4AADC/AACAPgAAML8AAAA/AAAwvwAAgL4AADC/AACAvgAAQL8AAAA/AABAvwAAAL8AAKA+AAAAvwAAgD4AAIA+AACAPgAAgD4AAKA+AAAAPwAAoD4AAIC+AACgPgAAgL4AAIA+AAAAPwAAgD4AAAC/AABAvwAAgD4AAEC/AACAPgAAML8AAAC/AAAwvwAAgL4AADC/AACgvgAAML8AAKC+AABAvwAAgL4AAEC/AACAPgAAML8AAKA+AAAwvwAAoD4AAEA+AACAPgAAQD4AAAA/AABAPgAA4D4AAEA+AADgPgAAML8AAAA/AAAwvwAAAL8AAKA+AAAAvwAAgD4AAOC+AACAPgAA4L4AAKA+AAAAPwAAoD4AAOA+AACgPgAA4D4AAIA+AAAAPwAAgD4AAAC/AAAwvwAA4L4AADC/AADgvgAAQD4AAAC/AABAPgAAgL4AAEA+AACgvgAAQD4AAKC+AAAwvwAAgL4AADC/AACAPgAAML8AAKA+AAAwvwAAoD4AAEA+AACAPgAAQD4AAEC+AABAPgAAgL4AAEA+AACAvgAAML8AAEC+AAAwvwAAQD4AAKA+AABAPgAAgD4AAIA+AACAPgAAgD4AAKA+AABAvgAAoD4AAIC+AACgPgAAgL4AAIA+AABAvgAAgD4AAEA+AAAwvwAAgD4AADC/AACAPgAAQD4AAEA+AABAPgAAgL4AAEA+AACgvgAAQD4AAKC+AAAwvwAAgL4AADC/AACAvgAAQL8AAIA+AABAvwAAgD4AAIA+AACAvgAAgD4AAAA/AACAPgAA4D4AAIA+AADgPgAAQL8AAAA/AABAvwAAAL8AAIA+AAAAvwAAgL4AAOC+AACAvgAA4L4AAIA+AAAAPwAAgD4AAOA+AACAPgAA4D4AAIC+AAAAPwAAgL4AAAC/AABAvwAA4L4AAEC/AADgvgAAgD4AAAC/AACAPgAAgD4AAIA+AACAvgAAgD4AAIC+AABAvwAAgD4AAEC/AACAvgAAQL8AAIA+AABAvwAAgD4AAIA+AACAvgAAgD4AAEC+AACAPgAAgL4AAIA+AACAvgAAQL8AAEC+AABAvwAAQD4AAIA+AABAPgAAgL4AAIA+AACAvgAAgD4AAIA+AABAvgAAgD4AAIC+AACAPgAAgL4AAIC+AABAvgAAgL4AAEA+AABAvwAAgD4AAEC/AACAPgAAgD4AAEA+AACAPgAAgD4AAIA+AACAvgAAgD4AAIC+AABAvwAAgD4AAEC/AACAvgAAQL8AAIA+AABAvwAAgD4AADC/AACAvgAAML8AAOA+AAAwvwAAQL4AADC/AABAvgAAQL8AAOA+AABAvwAA4L4AAIA+AADgvgAAgL4AAEA+AACAvgAAQD4AAIA+AADgPgAAgD4AAEC+AACAPgAAQL4AAIC+AADgPgAAgL4AAOC+AABAvwAAQD4AAEC/AABAPgAAML8AAOC+AAAwvwAAgD4AADC/AACAvgAAML8AAIC+AABAvwAAgD4AAEC/AACAvgAAQD4AAIA+AABAPgAAgD4AAIA+AACAvgAAgD4AAOA+AACAPgAAQL4AAIA+AABAvgAAQD4AAOA+AABAPgAA4L4AAIA+AADgvgAAgL4AAEA+AACAvgAAQD4AAIA+AADgPgAAgD4AAEC+AACAPgAAQL4AAIC+AADgPgAAgL4AAOC+AABAPgAAQD4AAEA+AABAPgAAgD4AAOC+AACAPgAAgD4AAIA+AACAvgAAgD4AAIC+AABAPgAAgD4AAEA+AACAvgAAML8AAEC+AAAwvwAAQL4AAEA+AACAvgAAQD4AAOA+AABAPgAAQL4AAEA+AABAvgAAML8AAOA+AAAwvwAA4L4AAEC+AADgvgAAgL4AAEA+AACAvgAAQD4AAEC+AADgPgAAQL4AAEC+AABAvgAAQL4AAIC+AADgPgAAgL4AAOC+AAAwvwAAQD4AADC/AABAPgAAQD4AAOC+AABAPgAAgD4AAEA+AABAPgAAQD4AAEA+AAAwvwAAgD4AADC/AAAwvwAA4L4AAIC+AADgvgAAgL4AAMC+AAAwvwAAwL4AAKA+AADAvgAAoL4AAMC+AACgvgAA4L4AAKA+AADgvgAAoL4AAIC+AACgvgAAML8AAKA+AAAwvwAAoD4AAIC+AACgPgAAgL4AAKC+AACAvgAAoL4AADC/AACgPgAAML8AAKC+AADgvgAAoD4AAOC+AACgPgAAwL4AAKC+AADAvgAAMD8AAMC+AACAPgAAwL4AAIA+AADgvgAAMD8AAOC+AAAwvwAAML8AAIC+AAAwvwAAgL4AACC/AAAwvwAAIL8AAKA+AAAgvwAAoL4AACC/AACgvgAAML8AAKA+AAAwvwAAoL4AAIC+AACgvgAAML8AAKA+AAAwvwAAoD4AAIC+AACgPgAAgL4AAKC+AACAvgAAoL4AADC/AACgPgAAML8AAKC+AAAwvwAAoD4AADC/AACgPgAAIL8AAKC+AAAgvwAAMD8AACC/AACAPgAAIL8AAIA+AAAwvwAAMD8AADC/"),
+"format": 34359742487,
+"index_count": 396,
+"index_data": PackedByteArray("AAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8AEAARABIAEAASABMAFAAVABYAFAAWABcAGAAZABoAGAAaABsAHAAdAB4AHAAeAB8AIAAhACIAIAAiACMAJAAlACYAJAAmACcAKAApACoAKAAqACsALAAtAC4ALAAuAC8AMAAxADIAMAAyADMANAA1ADYANAA2ADcAOAA5ADoAOAA6ADsAPAA9AD4APAA+AD8AQABBAEIAQABCAEMARABFAEYARABGAEcASABJAEoASABKAEsATABNAE4ATABOAE8AUABRAFIAUABSAFMAVABVAFYAVABWAFcAWABZAFoAWABaAFsAXABdAF4AXABeAF8AYABhAGIAYABiAGMAZABlAGYAZABmAGcAaABpAGoAaABqAGsAbABtAG4AbABuAG8AcABxAHIAcAByAHMAdAB1AHYAdAB2AHcAeAB5AHoAeAB6AHsAfAB9AH4AfAB+AH8AgACBAIIAgACCAIMAhACFAIYAhACGAIcAiACJAIoAiACKAIsAjACNAI4AjACOAI8AkACRAJIAkACSAJMAlACVAJYAlACWAJcAmACZAJoAmACaAJsAnACdAJ4AnACeAJ8AoAChAKIAoACiAKMApAClAKYApACmAKcAqACpAKoAqACqAKsArACtAK4ArACuAK8AsACxALIAsACyALMAtAC1ALYAtAC2ALcAuAC5ALoAuAC6ALsAvAC9AL4AvAC+AL8AwADBAMIAwADCAMMAxADFAMYAxADGAMcAyADJAMoAyADKAMsAzADNAM4AzADOAM8A0ADRANIA0ADSANMA1ADVANYA1ADWANcA2ADZANoA2ADaANsA3ADdAN4A3ADeAN8A4ADhAOIA4ADiAOMA5ADlAOYA5ADmAOcA6ADpAOoA6ADqAOsA7ADtAO4A7ADuAO8A8ADxAPIA8ADyAPMA9AD1APYA9AD2APcA+AD5APoA+AD6APsA/AD9AP4A/AD+AP8AAAEBAQIBAAECAQMBBAEFAQYBBAEGAQcB"),
+"material": SubResource("StandardMaterial3D_hebe0"),
+"name": "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/MetalWalkway003",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 264,
+"vertex_data": PackedByteArray("AAAAAAAAAD4AAEC/AAAAvgAAAD4AAEC/AAAAvgAAAAAAAEC/AAAAAAAAAAAAAEC/AAAAvgAAAAAAAEA/AAAAvgAAAAAAAEC/AAAAvgAAAD4AAEC/AAAAvgAAAD4AAEA/AAAAvgAAAAAAAEA/AAAAAAAAAAAAAEA/AAAAAAAAAAAAAEC/AAAAvgAAAAAAAEC/AAAAvgAAAD4AAEA/AAAAvgAAAD4AAEC/AAAAAAAAAD4AAEC/AAAAAAAAAD4AAEA/AAAAAAAAAD4AAEA/AAAAAAAAAD4AAEC/AAAAAAAAAAAAAEC/AAAAAAAAAAAAAEA/AAAAAAAAAAAAAEA/AAAAvgAAAAAAAEA/AAAAvgAAAD4AAEA/AAAAAAAAAD4AAEA/AAAAAAAAAEAAAEC/AAAAvgAAAEAAAEC/AAAAvgAA8D8AAEC/AAAAAAAA8D8AAEC/AAAAvgAA8D8AAEA/AAAAvgAA8D8AAEC/AAAAvgAAAEAAAEC/AAAAvgAAAEAAAEA/AAAAvgAA8D8AAEA/AAAAAAAA8D8AAEA/AAAAAAAA8D8AAEC/AAAAvgAA8D8AAEC/AAAAvgAAAEAAAEA/AAAAvgAAAEAAAEC/AAAAAAAAAEAAAEC/AAAAAAAAAEAAAEA/AAAAAAAAAEAAAEA/AAAAAAAAAEAAAEC/AAAAAAAA8D8AAEC/AAAAAAAA8D8AAEA/AAAAAAAA8D8AAEA/AAAAvgAA8D8AAEA/AAAAvgAAAEAAAEA/AAAAAAAAAEAAAEA/AAAAAAAA8D8AACA/AAAAvgAA8D8AACA/AAAAvgAAAD4AACA/AAAAAAAAAD4AACA/AAAAvgAAAD4AAEA/AAAAvgAAAD4AACA/AAAAvgAA8D8AACA/AAAAvgAA8D8AAEA/AAAAvgAAAD4AAEA/AAAAAAAAAD4AAEA/AAAAAAAAAD4AACA/AAAAvgAAAD4AACA/AAAAvgAA8D8AAEA/AAAAvgAA8D8AACA/AAAAAAAA8D8AACA/AAAAAAAA8D8AAEA/AAAAAAAA8D8AAEA/AAAAAAAA8D8AACA/AAAAAAAAAD4AACA/AAAAAAAAAD4AAEA/AAAAAAAAAD4AAEA/AAAAvgAAAD4AAEA/AAAAvgAA8D8AAEA/AAAAAAAA8D8AAEA/AAAAAAAA8D8AAEC/AAAAvgAA8D8AAEC/AAAAvgAAAD4AAEC/AAAAAAAAAD4AAEC/AAAAvgAAAD4AACC/AAAAvgAAAD4AAEC/AAAAvgAA8D8AAEC/AAAAvgAA8D8AACC/AAAAvgAAAD4AACC/AAAAAAAAAD4AACC/AAAAAAAAAD4AAEC/AAAAvgAAAD4AAEC/AAAAvgAA8D8AACC/AAAAvgAA8D8AAEC/AAAAAAAA8D8AAEC/AAAAAAAA8D8AACC/AAAAAAAA8D8AACC/AAAAAAAA8D8AAEC/AAAAAAAAAD4AAEC/AAAAAAAAAD4AACC/AAAAAAAAAD4AACC/AAAAvgAAAD4AACC/AAAAvgAA8D8AACC/AAAAAAAA8D8AACC/AACAPwAAAEAAACA/AAAAAAAAAEAAACA/AAAAAAAAAAAAACA/AACAPwAAAAAAACA/AAAAAAAAAAAAAEA/AAAAAAAAAAAAACA/AAAAAAAAAEAAACA/AAAAAAAAAEAAAEA/AAAAAAAAAAAAAEA/AACAPwAAAAAAAEA/AACAPwAAAAAAACA/AAAAAAAAAAAAACA/AAAAAAAAAEAAAEA/AAAAAAAAAEAAACA/AACAPwAAAEAAACA/AACAPwAAAEAAAEA/AACAPwAAAEAAAEA/AACAPwAAAEAAACA/AACAPwAAAAAAACA/AACAPwAAAAAAAEA/AACAPwAAAAAAAEA/AAAAAAAAAAAAAEA/AAAAAAAAAEAAAEA/AACAPwAAAEAAAEA/AACAPwAAAEAAAEC/AAAAAAAAAEAAAEC/AAAAAAAAAAAAAEC/AACAPwAAAAAAAEC/AAAAAAAAAAAAACC/AAAAAAAAAAAAAEC/AAAAAAAAAEAAAEC/AAAAAAAAAEAAACC/AAAAAAAAAAAAACC/AACAPwAAAAAAACC/AACAPwAAAAAAAEC/AAAAAAAAAAAAAEC/AAAAAAAAAEAAACC/AAAAAAAAAEAAAEC/AACAPwAAAEAAAEC/AACAPwAAAEAAACC/AACAPwAAAEAAACC/AACAPwAAAEAAAEC/AACAPwAAAAAAAEC/AACAPwAAAAAAACC/AACAPwAAAAAAACC/AAAAAAAAAAAAACC/AAAAAAAAAEAAACC/AACAPwAAAEAAACC/AACAPwAAAEAAACC/AAAAAAAAAEAAACC/AAAAAAAA8D8AACC/AACAPwAA8D8AACC/AAAAAAAA8D8AACA/AAAAAAAA8D8AACC/AAAAAAAAAEAAACC/AAAAAAAAAEAAACA/AAAAAAAA8D8AACA/AACAPwAA8D8AACA/AACAPwAA8D8AACC/AAAAAAAA8D8AACC/AAAAAAAAAEAAACA/AAAAAAAAAEAAACC/AACAPwAAAEAAACC/AACAPwAAAEAAACA/AACAPwAAAEAAACA/AACAPwAAAEAAACC/AACAPwAA8D8AACC/AACAPwAA8D8AACA/AACAPwAA8D8AACA/AAAAAAAA8D8AACA/AAAAAAAAAEAAACA/AACAPwAAAEAAACA/AACAPwAAAD4AACC/AAAAAAAAAD4AACC/AAAAAAAAAAAAACC/AACAPwAAAAAAACC/AAAAAAAAAAAAACA/AAAAAAAAAAAAACC/AAAAAAAAAD4AACC/AAAAAAAAAD4AACA/AAAAAAAAAAAAACA/AACAPwAAAAAAACA/AACAPwAAAAAAACC/AAAAAAAAAAAAACC/AAAAAAAAAD4AACA/AAAAAAAAAD4AACC/AACAPwAAAD4AACC/AACAPwAAAD4AACA/AACAPwAAAD4AACA/AACAPwAAAD4AACC/AACAPwAAAAAAACC/AACAPwAAAAAAACA/AACAPwAAAAAAACA/AAAAAAAAAAAAACA/AAAAAAAAAD4AACA/AACAPwAAAD4AACA/AACAPwAA8D8AACC/AABgPwAA8D8AACC/AABgPwAAAD4AACC/AACAPwAAAD4AACC/AABgPwAAAD4AACA/AABgPwAAAD4AACC/AABgPwAA8D8AACC/AABgPwAA8D8AACA/AABgPwAAAD4AACA/AACAPwAAAD4AACA/AACAPwAAAD4AACC/AABgPwAAAD4AACC/AABgPwAA8D8AACA/AABgPwAA8D8AACC/AACAPwAA8D8AACC/AACAPwAA8D8AACA/AACAPwAA8D8AACA/AACAPwAA8D8AACC/AACAPwAAAD4AACC/AACAPwAAAD4AACA/AACAPwAAAD4AACA/AABgPwAAAD4AACA/AABgPwAA8D8AACA/AACAPwAA8D8AACA/AABgPwAAQD8AACC/AAAAAAAAQD8AACC/AAAAAAAAID8AACC/AABgPwAAID8AACC/AAAAAAAAID8AACA/AAAAAAAAID8AACC/AAAAAAAAQD8AACC/AAAAAAAAQD8AACA/AAAAAAAAID8AACA/AABgPwAAID8AACA/AABgPwAAID8AACC/AAAAAAAAID8AACC/AAAAAAAAQD8AACA/AAAAAAAAQD8AACC/AABgPwAAQD8AACC/AABgPwAAQD8AACA/AABgPwAAQD8AACA/AABgPwAAQD8AACC/AABgPwAAID8AACC/AABgPwAAID8AACA/AABgPwAAID8AACA/AAAAAAAAID8AACA/AAAAAAAAQD8AACA/AABgPwAAQD8AACA/AABgPwAAsD8AACC/AAAAAAAAsD8AACC/AAAAAAAAoD8AACC/AABgPwAAoD8AACC/AAAAAAAAoD8AACA/AAAAAAAAoD8AACC/AAAAAAAAsD8AACC/AAAAAAAAsD8AACA/AAAAAAAAoD8AACA/AABgPwAAoD8AACA/AABgPwAAoD8AACC/AAAAAAAAoD8AACC/AAAAAAAAsD8AACA/AAAAAAAAsD8AACC/AABgPwAAsD8AACC/AABgPwAAsD8AACA/AABgPwAAsD8AACA/AABgPwAAsD8AACC/AABgPwAAoD8AACC/AABgPwAAoD8AACA/AABgPwAAoD8AACA/AAAAAAAAoD8AACA/AAAAAAAAsD8AACA/AABgPwAAsD8AACA//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+/")
+}]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_82vxl"]
+points = PackedVector3Array(0, 0.125, 0.75, 0, 0, 0.75, -0.125, 0.125, 0.75, -0.125, 0, 0.75, 0, 0.125, -0.75, 0, 0, -0.75, -0.125, 0.125, -0.75, -0.125, 0, -0.75)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_tk2h2"]
+points = PackedVector3Array(0, 2, 0.75, 0, 1.875, 0.75, -0.125, 2, 0.75, -0.125, 1.875, 0.75, 0, 2, -0.75, 0, 1.875, -0.75, -0.125, 2, -0.75, -0.125, 1.875, -0.75)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_a07lv"]
+points = PackedVector3Array(0, 1.875, 0.75, 0, 0.125, 0.75, -0.125, 1.875, 0.75, -0.125, 0.125, 0.75, 0, 1.875, 0.625, 0, 0.125, 0.625, -0.125, 1.875, 0.625, -0.125, 0.125, 0.625)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_6374a"]
+points = PackedVector3Array(0, 1.875, -0.625, 0, 0.125, -0.625, -0.125, 1.875, -0.625, -0.125, 0.125, -0.625, 0, 1.875, -0.75, 0, 0.125, -0.75, -0.125, 1.875, -0.75, -0.125, 0.125, -0.75)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_gfbtc"]
+points = PackedVector3Array(1, 2, 0.75, 1, 0, 0.75, 0, 2, 0.75, 0, 0, 0.75, 1, 2, 0.625, 1, 0, 0.625, 0, 2, 0.625, 0, 0, 0.625)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_7obpg"]
+points = PackedVector3Array(1, 2, -0.625, 1, 0, -0.625, 0, 2, -0.625, 0, 0, -0.625, 1, 2, -0.75, 1, 0, -0.75, 0, 2, -0.75, 0, 0, -0.75)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_d0slk"]
+points = PackedVector3Array(1, 2, 0.625, 1, 1.875, 0.625, 0, 2, 0.625, 0, 1.875, 0.625, 1, 2, -0.625, 1, 1.875, -0.625, 0, 2, -0.625, 0, 1.875, -0.625)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_pg4fi"]
+points = PackedVector3Array(1, 0.125, 0.625, 1, 0, 0.625, 0, 0.125, 0.625, 0, 0, 0.625, 1, 0.125, -0.625, 1, 0, -0.625, 0, 0.125, -0.625, 0, 0, -0.625)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_i2ud0"]
+points = PackedVector3Array(1, 1.875, 0.625, 1, 0.125, 0.625, 0.875, 1.875, 0.625, 0.875, 0.125, 0.625, 1, 1.875, -0.625, 1, 0.125, -0.625, 0.875, 1.875, -0.625, 0.875, 0.125, -0.625)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_uiqok"]
+points = PackedVector3Array(0.875, 0.75, 0.625, 0.875, 0.625, 0.625, 0, 0.75, 0.625, 0, 0.625, 0.625, 0.875, 0.75, -0.625, 0.875, 0.625, -0.625, 0, 0.75, -0.625, 0, 0.625, -0.625)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_icmo1"]
+points = PackedVector3Array(0.875, 1.375, 0.625, 0.875, 1.25, 0.625, 0, 1.375, 0.625, 0, 1.25, 0.625, 0.875, 1.375, -0.625, 0.875, 1.25, -0.625, 0, 1.375, -0.625, 0, 1.25, -0.625)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_tk2h2"]
+_surfaces = [{
+"aabb": AABB(-0.25, 0, -0.75, 0.25, 2, 1.5),
+"attribute_data": PackedByteArray("AACgPgAAQL8AAMA+AABAvwAAwD4AAIA+AACgPgAAgD4AAAA/AACAPgAAgL4AAIA+AACAvgAAQL8AAAA/AABAvwAAAL8AAMA+AAAAvwAAoD4AAIA+AACgPgAAgD4AAMA+AAAAPwAAwD4AAIC+AADAPgAAgL4AAKA+AAAAPwAAoD4AAAC/AABAvwAAgD4AAEC/AACAPgAAgD4AAAC/AACAPgAAoL4AAIA+AADAvgAAgD4AAMC+AABAvwAAoL4AAEC/AACAPgAAQD4AAKA+AABAPgAAoD4AAIA+AACAPgAAgD4AAAA/AACAPgAAgL4AAIA+AACAvgAAQD4AAAA/AABAPgAAAL8AAKA+AAAAvwAAgD4AAIA+AACAPgAAgD4AAKA+AAAAPwAAoD4AAIC+AACgPgAAgL4AAIA+AAAAPwAAgD4AAAC/AABAPgAAgD4AAEA+AACAPgAAgD4AAAC/AACAPgAAgL4AAIA+AACgvgAAgD4AAKC+AABAPgAAgL4AAEA+AACAPgAAQL8AAKA+AABAvwAAoD4AADC/AACAPgAAML8AAAA/AAAwvwAAgL4AADC/AACAvgAAQL8AAAA/AABAvwAAAL8AAKA+AAAAvwAAgD4AAIA+AACAPgAAgD4AAKA+AAAAPwAAoD4AAIC+AACgPgAAgL4AAIA+AAAAPwAAgD4AAAC/AABAvwAAgD4AAEC/AACAPgAAML8AAAC/AAAwvwAAgL4AADC/AACgvgAAML8AAKC+AABAvwAAgL4AAEC/AACAPgAAML8AAKA+AAAwvwAAoD4AAEA+AACAPgAAQD4AAAA/AABAPgAA4D4AAEA+AADgPgAAML8AAAA/AAAwvwAAAL8AAKA+AAAAvwAAgD4AAOC+AACAPgAA4L4AAKA+AAAAPwAAoD4AAOA+AACgPgAA4D4AAIA+AAAAPwAAgD4AAAC/AAAwvwAA4L4AADC/AADgvgAAQD4AAAC/AABAPgAAgL4AAEA+AACgvgAAQD4AAKC+AAAwvwAAgL4AADC/AACAPgAAML8AAKA+AAAwvwAAoD4AAEA+AACAPgAAQD4AAEC+AABAPgAAgL4AAEA+AACAvgAAML8AAEC+AAAwvwAAQD4AAKA+AABAPgAAgD4AAIA+AACAPgAAgD4AAKA+AABAvgAAoD4AAIC+AACgPgAAgL4AAIA+AABAvgAAgD4AAEA+AAAwvwAAgD4AADC/AACAPgAAQD4AAEA+AABAPgAAgL4AAEA+AACgvgAAQD4AAKC+AAAwvwAAgL4AADC/"),
+"format": 34359742487,
+"index_count": 180,
+"index_data": PackedByteArray("AAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8AEAARABIAEAASABMAFAAVABYAFAAWABcAGAAZABoAGAAaABsAHAAdAB4AHAAeAB8AIAAhACIAIAAiACMAJAAlACYAJAAmACcAKAApACoAKAAqACsALAAtAC4ALAAuAC8AMAAxADIAMAAyADMANAA1ADYANAA2ADcAOAA5ADoAOAA6ADsAPAA9AD4APAA+AD8AQABBAEIAQABCAEMARABFAEYARABGAEcASABJAEoASABKAEsATABNAE4ATABOAE8AUABRAFIAUABSAFMAVABVAFYAVABWAFcAWABZAFoAWABaAFsAXABdAF4AXABeAF8AYABhAGIAYABiAGMAZABlAGYAZABmAGcAaABpAGoAaABqAGsAbABtAG4AbABuAG8AcABxAHIAcAByAHMAdAB1AHYAdAB2AHcA"),
+"material": ExtResource("6_6374a"),
+"name": "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/MetalWalkway003",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 120,
+"vertex_data": PackedByteArray("AAAAvgAAAEAAAEC/AACAvgAAAEAAAEC/AACAvgAAAAAAAEC/AAAAvgAAAAAAAEC/AACAvgAAAAAAAEA/AACAvgAAAAAAAEC/AACAvgAAAEAAAEC/AACAvgAAAEAAAEA/AACAvgAAAAAAAEA/AAAAvgAAAAAAAEA/AAAAvgAAAAAAAEC/AACAvgAAAAAAAEC/AACAvgAAAEAAAEA/AACAvgAAAEAAAEC/AAAAvgAAAEAAAEC/AAAAvgAAAEAAAEA/AAAAvgAAAEAAAEA/AAAAvgAAAEAAAEC/AAAAvgAAAAAAAEC/AAAAvgAAAAAAAEA/AAAAvgAAAAAAAEA/AACAvgAAAAAAAEA/AACAvgAAAEAAAEA/AAAAvgAAAEAAAEA/AAAAAAAAAD4AAEC/AAAAvgAAAD4AAEC/AAAAvgAAAAAAAEC/AAAAAAAAAAAAAEC/AAAAvgAAAAAAAEA/AAAAvgAAAAAAAEC/AAAAvgAAAD4AAEC/AAAAvgAAAD4AAEA/AAAAvgAAAAAAAEA/AAAAAAAAAAAAAEA/AAAAAAAAAAAAAEC/AAAAvgAAAAAAAEC/AAAAvgAAAD4AAEA/AAAAvgAAAD4AAEC/AAAAAAAAAD4AAEC/AAAAAAAAAD4AAEA/AAAAAAAAAD4AAEA/AAAAAAAAAD4AAEC/AAAAAAAAAAAAAEC/AAAAAAAAAAAAAEA/AAAAAAAAAAAAAEA/AAAAvgAAAAAAAEA/AAAAvgAAAD4AAEA/AAAAAAAAAD4AAEA/AAAAAAAAAEAAAEC/AAAAvgAAAEAAAEC/AAAAvgAA8D8AAEC/AAAAAAAA8D8AAEC/AAAAvgAA8D8AAEA/AAAAvgAA8D8AAEC/AAAAvgAAAEAAAEC/AAAAvgAAAEAAAEA/AAAAvgAA8D8AAEA/AAAAAAAA8D8AAEA/AAAAAAAA8D8AAEC/AAAAvgAA8D8AAEC/AAAAvgAAAEAAAEA/AAAAvgAAAEAAAEC/AAAAAAAAAEAAAEC/AAAAAAAAAEAAAEA/AAAAAAAAAEAAAEA/AAAAAAAAAEAAAEC/AAAAAAAA8D8AAEC/AAAAAAAA8D8AAEA/AAAAAAAA8D8AAEA/AAAAvgAA8D8AAEA/AAAAvgAAAEAAAEA/AAAAAAAAAEAAAEA/AAAAAAAA8D8AACA/AAAAvgAA8D8AACA/AAAAvgAAAD4AACA/AAAAAAAAAD4AACA/AAAAvgAAAD4AAEA/AAAAvgAAAD4AACA/AAAAvgAA8D8AACA/AAAAvgAA8D8AAEA/AAAAvgAAAD4AAEA/AAAAAAAAAD4AAEA/AAAAAAAAAD4AACA/AAAAvgAAAD4AACA/AAAAvgAA8D8AAEA/AAAAvgAA8D8AACA/AAAAAAAA8D8AACA/AAAAAAAA8D8AAEA/AAAAAAAA8D8AAEA/AAAAAAAA8D8AACA/AAAAAAAAAD4AACA/AAAAAAAAAD4AAEA/AAAAAAAAAD4AAEA/AAAAvgAAAD4AAEA/AAAAvgAA8D8AAEA/AAAAAAAA8D8AAEA/AAAAAAAA8D8AAEC/AAAAvgAA8D8AAEC/AAAAvgAAAD4AAEC/AAAAAAAAAD4AAEC/AAAAvgAAAD4AACC/AAAAvgAAAD4AAEC/AAAAvgAA8D8AAEC/AAAAvgAA8D8AACC/AAAAvgAAAD4AACC/AAAAAAAAAD4AACC/AAAAAAAAAD4AAEC/AAAAvgAAAD4AAEC/AAAAvgAA8D8AACC/AAAAvgAA8D8AAEC/AAAAAAAA8D8AAEC/AAAAAAAA8D8AACC/AAAAAAAA8D8AACC/AAAAAAAA8D8AAEC/AAAAAAAAAD4AAEC/AAAAAAAAAD4AACC/AAAAAAAAAD4AACC/AAAAvgAAAD4AACC/AAAAvgAA8D8AACC/AAAAAAAA8D8AACC//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+/")
+}]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_fvy6h"]
+points = PackedVector3Array(-0.125, 2, 0.75, -0.125, 0, 0.75, -0.25, 2, 0.75, -0.25, 0, 0.75, -0.125, 2, -0.75, -0.125, 0, -0.75, -0.25, 2, -0.75, -0.25, 0, -0.75)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_jh4ho"]
+points = PackedVector3Array(0, 0.125, 0.75, 0, 0, 0.75, -0.125, 0.125, 0.75, -0.125, 0, 0.75, 0, 0.125, -0.75, 0, 0, -0.75, -0.125, 0.125, -0.75, -0.125, 0, -0.75)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_erwfs"]
+points = PackedVector3Array(0, 2, 0.75, 0, 1.875, 0.75, -0.125, 2, 0.75, -0.125, 1.875, 0.75, 0, 2, -0.75, 0, 1.875, -0.75, -0.125, 2, -0.75, -0.125, 1.875, -0.75)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_dtwxc"]
+points = PackedVector3Array(0, 1.875, 0.75, 0, 0.125, 0.75, -0.125, 1.875, 0.75, -0.125, 0.125, 0.75, 0, 1.875, 0.625, 0, 0.125, 0.625, -0.125, 1.875, 0.625, -0.125, 0.125, 0.625)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_p337q"]
+points = PackedVector3Array(0, 1.875, -0.625, 0, 0.125, -0.625, -0.125, 1.875, -0.625, -0.125, 0.125, -0.625, 0, 1.875, -0.75, 0, 0.125, -0.75, -0.125, 1.875, -0.75, -0.125, 0.125, -0.75)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7obpg"]
+size = Vector3(0.27716064, 0.79833984, 0.673584)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8im7v"]
+albedo_texture = ExtResource("8_gfbtc")
+metallic_specular = 0.0
+texture_filter = 2
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_d0slk"]
+_surfaces = [{
+"aabb": AABB(0, 1.375, -2.125, 0.125, 0.75, 0.625),
+"attribute_data": PackedByteArray("AAAAAAAAiL8AAIA9AACIvwAAgD0AADC/AAAAAAAAML8AACC/AAAwvwAAcL8AADC/AABwvwAAiL8AACC/AACIvwAAID8AAIA9AAAgPwAAAAAAAHA/AAAAAAAAcD8AAIA9AAAgvwAAgD0AAHC/AACAPQAAcL8AAAAAAAAgvwAAAAAAACA/AACIvwAAcD8AAIi/AABwPwAAML8AACA/AAAwvwAAAAAAADC/AACAvQAAML8AAIC9AACIvwAAAAAAAIi/"),
+"format": 34359742487,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8AEAARABIAEAASABMAFAAVABYAFAAWABcA"),
+"material": ExtResource("5_a07lv"),
+"name": "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAPgAACEAAAAjAAAAAAAAACEAAAAjAAAAAAAAAsD8AAAjAAAAAPgAAsD8AAAjAAAAAAAAAsD8AAMC/AAAAAAAAsD8AAAjAAAAAAAAACEAAAAjAAAAAAAAACEAAAMC/AAAAAAAAsD8AAMC/AAAAPgAAsD8AAMC/AAAAPgAAsD8AAAjAAAAAAAAAsD8AAAjAAAAAAAAACEAAAMC/AAAAAAAACEAAAAjAAAAAPgAACEAAAAjAAAAAPgAACEAAAMC/AAAAPgAACEAAAMC/AAAAPgAACEAAAAjAAAAAPgAAsD8AAAjAAAAAPgAAsD8AAMC/AAAAPgAAsD8AAMC/AAAAAAAAsD8AAMC/AAAAAAAACEAAAMC/AAAAPgAACEAAAMC//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+/")
+}, {
+"aabb": AABB(0.125, 1.5, -2, 0.125, 0.5, 0.375),
+"attribute_data": PackedByteArray("AAAAvgAAgL8AAIC9AACAvwAAgL0AAEC/AAAAvgAAQL8AAFC/AABAvwAAgL8AAEC/AACAvwAAgL8AAFC/AACAvwAAUD8AAIC9AABQPwAAAL4AAIA/AAAAvgAAgD8AAIC9AABQvwAAgL0AAIC/AACAvQAAgL8AAAC+AABQvwAAAL4AAFA/AACAvwAAgD8AAIC/AACAPwAAQL8AAFA/AABAvwAAAD4AAEC/AACAPQAAQL8AAIA9AACAvwAAAD4AAIC/"),
+"format": 34359742487,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8AEAARABIAEAASABMAFAAVABYAFAAWABcA"),
+"material": SubResource("StandardMaterial3D_8im7v"),
+"name": "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/MetalWalkway006",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AACAPgAAAEAAAADAAAAAPgAAAEAAAADAAAAAPgAAwD8AAADAAACAPgAAwD8AAADAAAAAPgAAwD8AANC/AAAAPgAAwD8AAADAAAAAPgAAAEAAAADAAAAAPgAAAEAAANC/AAAAPgAAwD8AANC/AACAPgAAwD8AANC/AACAPgAAwD8AAADAAAAAPgAAwD8AAADAAAAAPgAAAEAAANC/AAAAPgAAAEAAAADAAACAPgAAAEAAAADAAACAPgAAAEAAANC/AACAPgAAAEAAANC/AACAPgAAAEAAAADAAACAPgAAwD8AAADAAACAPgAAwD8AANC/AACAPgAAwD8AANC/AAAAPgAAwD8AANC/AAAAPgAAAEAAANC/AACAPgAAAEAAANC//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+/")
+}]
+
+[node name="Safe" type="Node3D" unique_id=1569689517]
+
+[node name="entity_0_worldspawn" type="StaticBody3D" parent="." unique_id=463644980]
+collision_mask = 0
+
+[node name="entity_0_mesh_instance" type="MeshInstance3D" parent="entity_0_worldspawn" unique_id=335630383]
+mesh = SubResource("ArrayMesh_7pwim")
+
+[node name="entity_0_brush_0_collision_shape" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=2116638152]
+shape = SubResource("ConvexPolygonShape3D_82vxl")
+
+[node name="entity_0_brush_1_collision_shape" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=394264181]
+shape = SubResource("ConvexPolygonShape3D_tk2h2")
+
+[node name="entity_0_brush_2_collision_shape" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=926577727]
+shape = SubResource("ConvexPolygonShape3D_a07lv")
+
+[node name="entity_0_brush_3_collision_shape" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=339038217]
+shape = SubResource("ConvexPolygonShape3D_6374a")
+
+[node name="entity_0_brush_4_collision_shape" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=192959688]
+shape = SubResource("ConvexPolygonShape3D_gfbtc")
+
+[node name="entity_0_brush_5_collision_shape" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=1052007279]
+shape = SubResource("ConvexPolygonShape3D_7obpg")
+
+[node name="entity_0_brush_6_collision_shape" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=1691110725]
+shape = SubResource("ConvexPolygonShape3D_d0slk")
+
+[node name="entity_0_brush_7_collision_shape" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=1763649082]
+shape = SubResource("ConvexPolygonShape3D_pg4fi")
+
+[node name="entity_0_brush_8_collision_shape" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=929471224]
+shape = SubResource("ConvexPolygonShape3D_i2ud0")
+
+[node name="entity_0_brush_9_collision_shape" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=1942588404]
+shape = SubResource("ConvexPolygonShape3D_uiqok")
+
+[node name="entity_0_brush_10_collision_shape" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=95474433]
+shape = SubResource("ConvexPolygonShape3D_icmo1")
+
+[node name="Door_node" type="Node3D" parent="." unique_id=492804256 node_paths=PackedStringArray("keypad") groups=["Transformator_switch_2"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12817478, 0, -0.7479145)
+script = ExtResource("1_im4bo")
+rot_y = -74.0
+powered = false
+locked = true
+keypad = NodePath("Door/Area3D")
+keyword = "739468"
+metadata/_custom_type_script = "uid://sl5hr8a23wck"
+
+[node name="Door" type="StaticBody3D" parent="Door_node" unique_id=1429766039]
+transform = Transform3D(0.2756374, 0, -0.9612617, 0, 1, 0, 0.9612617, 0, 0.2756374, 0, 0, 0)
+collision_mask = 0
+script = ExtResource("3_e2dng")
+
+[node name="entity_0_mesh_instance" type="MeshInstance3D" parent="Door_node/Door" unique_id=1741116121]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.75259304)
+mesh = SubResource("ArrayMesh_tk2h2")
+
+[node name="entity_0_brush_0_collision_shape" type="CollisionShape3D" parent="Door_node/Door" unique_id=903567935]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.75259304)
+shape = SubResource("ConvexPolygonShape3D_fvy6h")
+
+[node name="entity_0_brush_1_collision_shape" type="CollisionShape3D" parent="Door_node/Door" unique_id=323825192]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.75259304)
+shape = SubResource("ConvexPolygonShape3D_jh4ho")
+
+[node name="entity_0_brush_2_collision_shape" type="CollisionShape3D" parent="Door_node/Door" unique_id=2023447292]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.75259304)
+shape = SubResource("ConvexPolygonShape3D_erwfs")
+
+[node name="entity_0_brush_3_collision_shape" type="CollisionShape3D" parent="Door_node/Door" unique_id=2073867241]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.75259304)
+shape = SubResource("ConvexPolygonShape3D_dtwxc")
+
+[node name="entity_0_brush_4_collision_shape" type="CollisionShape3D" parent="Door_node/Door" unique_id=1171015729]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.75259304)
+shape = SubResource("ConvexPolygonShape3D_p337q")
+
+[node name="Area3D" type="Area3D" parent="Door_node/Door" unique_id=399977911 node_paths=PackedStringArray("door_node")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.25309575, 0.966406, 1.1127152)
+collision_layer = 4
+collision_mask = 4
+script = ExtResource("7_6374a")
+door_node = NodePath("../..")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Door_node/Door/Area3D" unique_id=1167302727]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15628052, 0.0793457, 0.080444336)
+shape = SubResource("BoxShape3D_7obpg")
+
+[node name="entity_0_mesh_instance" type="MeshInstance3D" parent="Door_node/Door/Area3D" unique_id=1719412954]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6776631, 1.8882787)
+mesh = SubResource("ArrayMesh_d0slk")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Door_node/Door" unique_id=1301155375]
+stream = ExtResource("8_6374a")
+volume_db = -12.0
+bus = &"Sfx"

@@ -4,15 +4,27 @@ xxxxx-12-03\nThe power is behaving weird. It's fluctuating. Some homes have it, 
 => END
 
 ~ watcher_note
-xxxxx-12-03\nThere are problems with power. And the fixers botched up the job. Now only one power works. Well, it's not a big issue. There are only three of us here during this season. And it's now like Tau really consumes electricity. In the past few days the only thing he was consuming was copious amounts of alcohol. A poor old man lost his beloved dogs. I don't quite understand how they have managed to leave the confines of the fence, but they evidently did. Even I can't find them from the attic.\nxxxxx-12-04\nI don't know what happened. The fixers and guard went to fix the apparent electricity leak at an old and decrepit house. They had to rip the boards from the door, and after they went in, the screams started. The guard flew out of there, as if he was stung by a bee. And then one of the fixers crawled out, covered in blood. I was going to go and help him, but I saw IT. Some kind of thing came out of the house and slaughtered him. That was not human. I went to the guard to ask what happened, but he told me to … well, go away. I dragged Tau here with his rifle. He is drunk, but a good shot. I hope he will be of help, if need be. One thing of note - that thing seemed to really dislike the light. It covered its eyes, or where they were supposed to be, with its claw. Perhaps …
+xxxxx-12-03\nThere are problems with power. And the fixers botched up the job. Now only one power works. Well, it's not a big issue. There are only three of us here during this season. And it's now like Tau really consumes electricity. In the past few days the only thing he was consuming was copious amounts of alcohol. A poor old man lost his beloved dogs. I don't quite understand how they have managed to leave the confines of the fence, but they evidently did. Even I can't find them from the attic.\nxxxxx-12-04\nI don't know what happened. The fixers and guard went to fix the apparent electricity leak at an old and decrepit house. They had to rip the boards from the door, and after they went in, the screams started. The guard flew out of there, as if he was stung by a bee. And then one of the fixers crawled out, covered in blood. I was going to go and help him, but I saw IT. Some kind of thing came out of the house and slaughtered him. That was not human. I went to the guard to ask what happened, but he told me to … well, go away. I dragged Tau here with his rifle. He is drunk, but a good shot. I hope he will be of help, if need be. Could not get his safe to open, though. The password was 739468, but there was no power. Well, he always had enough ammunition on his person before. One thing of note - that thing seemed to really dislike the light. It covered its eyes, or where they were supposed to be, with its claw. Perhaps …
 xxxxx-12-05\nThis is my death note. I know it. When Tau woke up and listened to what happened, something in him changed. It was dead of the night, but he looked out the window and peered into it, looking for something. And when he found his apparent target, he turned for his rifle. His eyes were that of a cat. Completely yellow, with vertical slits. And his grin was that of a maniac. His appearance made me think that he and the thing were somehow similar. He leaped out from the attic into the night. I was worried for a second, but then I heard the gunshots on an empty plot. The moon finally decided to come out of the clouds and revealed an unbelievable sight. Tau did not miss. His bullets always found their targets. Both the thing and the dogs, that turned against their master. But it was all fruitless. The dogs fell, but after a few seconds rose back. And the thing was just a bit inconvenient by the look of it. But Tau did not give up. He fought like a madman until he ran out of bullets. In the end, I think he realized something and tried to run towards the old house, but he did not make it far. And what's worse, IT noticed me. But I was not empty-handed. I rewired an old camera, to get some extra kick out of its flash. And it worked! The bright light it produced drove the thing away. But it's relentless. It just waits a bit and then tries to rush in again. I don't have enough batteries to last to the morning. If somebody finds this, run away. But if you are here to get rid of that monster, search its house. My only guess is that there must be something that its guarding.
 => END
 
-~ hunter_note
+~ first_time
+[#Time]My target is here. I can faintly feel his presence. This stupid test will soon be over.
 => END
 
-~ first_encounter
-Hello![#Hunger]
-Goodbye![#Time]
+~ second_time
+[#Time]This went poorly. Let's try a different approach. Wait. Did the layout change? That bastard. He took a bite out of my power. Guess this one will be a bit tricky.
+=> END
+
+~ more_time
+[#Time]...
+=> END
+
+~ hunter_note
+Pavel helped me install a new safe. Something tells me that it's not a matter of chance but of time before I forget the password. So if I ever need a reminder, he is the man. Although I hope he keeps it safer than the password to his door. Just the number of his house three times? Really? Just because he can see a lot from his attic doesn't mean that only he has good eyes.
+=> END
+
+~ win
 test
+good
 => END

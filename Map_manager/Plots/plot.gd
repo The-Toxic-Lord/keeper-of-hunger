@@ -13,6 +13,8 @@ var item_spawn_nodes: Node3D
 @export var fence : Fence_data
 @export var doors : Array[Door_node] = []
 
+@export var plot_num : Plot_number
+
 func _ready() -> void:
 	if find_child("Item_spawn_nodes") != null:
 		item_spawn_nodes = find_child("Item_spawn_nodes")
@@ -42,6 +44,7 @@ func populate_items():
 		var item_scene : Item_scene = load(item.item_scene_path).instantiate()
 		add_child(item_scene)
 		item_scene.position = child.position
+
 
 
 

@@ -2,7 +2,7 @@
 
 class_name Key
 
-var id := 0:
+@export var id := 0:
 	set(value):
 		id = value
 		if Engine.is_editor_hint():

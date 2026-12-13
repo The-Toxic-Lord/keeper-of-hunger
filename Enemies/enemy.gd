@@ -17,11 +17,19 @@ class_name Enemy
 
 @export var patrol_targets : Array[Node3D] = []
 
+@onready var detection: AudioStreamPlayer3D = %Detection
+@onready var attack: AudioStreamPlayer3D = %Attack
+
+
 @export_group("state_props")
 @export var target : Node3D
 @export var nav_target_reached : bool = false
 @export var target_distance : float = 9999.0
-@export var player_detected : bool = false
+@export var player_detected : bool = false:
+	set(value):
+		player_detected = value
+		if value:
+			detection.play()
 var idling := true
 @export var rest_time : float = 5.0
 @export var rest_time_left := 0.0
@@ -35,12 +43,13 @@ var chasing := false
 
 func _ready() -> void:
 	set_physics_process(false)
+	while ObjectLink.map_manager == null:
+		await get_tree().process_frame
+	ObjectLink.map_manager.enemies.append(self)
 	await _init_state_machine()
 	match initial_state:
 		"play_dead":
 			animation_tree.set("parameters/play_dead/blend_amount", 1.0)
-		_:
-			start()
 
 func _init_state_machine():
 	enemy_hsm.add_transition(idle, patrol_bt, &"patrol_start")
@@ -50,9 +59,13 @@ func _init_state_machine():
 	enemy_hsm.add_transition(idle, chase_bt, &"idle_chase")
 
 func start():
-	if initial_state == "play_dead":
-		animation_tree.set("parameters/play_dead/blend_amount", 0.0)
+	if rise:
+		return
 	rise = true
+	if initial_state == "play_dead":
+		var tween := create_tween()
+		tween.tween_property(animation_tree, "parameters/play_dead/blend_amount", 0.0, 0.5)
+		await tween.finished
 	patrol_targets = ObjectLink.map_manager.patrol_nodes
 	enemy_hsm.initialize(self)
 	enemy_hsm.set_active(true)
@@ -92,16 +105,23 @@ func set_target(target_pos : Vector3):
 	target_distance = (target_pos - global_position).length()
 
 func detect_player():
+	if !rise:
+		return false
+	if player_detected:
+		return
 	#return false
 	if (global_position - ObjectLink.player.global_position).length_squared() > detect_distance * detect_distance:
 		player_detected = false
 		return
 	
-	if (global_position - ObjectLink.player.global_position).length_squared() < 25.0:
+	if (global_position - ObjectLink.player.global_position).length_squared() < 10.0:
 		player_detected = true
 		return
 	
-	var query := PhysicsRayQueryParameters3D.create(ObjectLink.player.camera.global_position, global_position + Vector3(0, 1, 0))
+	var dir : Vector3 = ObjectLink.player.camera.global_position - global_position
+	dir = dir.normalized()
+	var query := PhysicsRayQueryParameters3D.create(global_position + dir * 2,\
+	 ObjectLink.player.camera.global_position)
 	query.collision_mask = 0x0001
 	var space_state = ObjectLink.map_manager.get_world_3d().direct_space_state
 	var result = space_state.intersect_ray(query)
@@ -111,7 +131,7 @@ func detect_player():
 			print("got them!")
 			return
 	
-	player_detected = true
+	player_detected = false
 
 func set_new_patrol_target():
 	if target and (target.global_position - global_position).length() > 1.0 and target != ObjectLink.player:
@@ -127,18 +147,30 @@ func set_new_patrol_target():
 @onready var animation_tree: AnimationTree = $AnimationTree
 
 func do_attack():
-	print("Attack!")
+	attack.play()
 	animation_tree.set("parameters/OneShot/request", 1)
 	until_attack = attack_cooldown
 	await get_tree().create_timer(0.1).timeout
 	ObjectLink.player.hit(damage)
 
 func stun(time : float = 5.0):
-	print("stunned")
+	#print("stunned")
+	set_physics_process(false)
+	await get_tree().create_timer(time).timeout
+	set_physics_process(true)
 
-
+@export var dies_on_hit := true
+@warning_ignore("unused_parameter")
 func hit(value := 0.0):
-	print("Ouch!")
+	#print("Ouch!")
+	if dies_on_hit:
+		var tween := create_tween()
+		tween.tween_property(animation_tree, "parameters/play_dead/blend_amount", 1.0, 0.5)
+		await stun(30)
+		tween = create_tween()
+		tween.tween_property(animation_tree, "parameters/play_dead/blend_amount", 0.0, 0.5)
+	else:
+		stun(10)
 
 
 

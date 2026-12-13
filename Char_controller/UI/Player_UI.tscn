@@ -10,6 +10,8 @@
 [ext_resource type="Texture2D" uid="uid://dpugrdytctwsa" path="res://Aseprite/Hunger.png" id="6_t0b5u"]
 [ext_resource type="PackedScene" uid="uid://ce5qacp4u0wr8" path="res://Char_controller/UI/Key_pad.tscn" id="7_vqwnn"]
 [ext_resource type="PackedScene" uid="uid://cw74744wjquox" path="res://Char_controller/UI/Settings/settings.tscn" id="8_2tho0"]
+[ext_resource type="AudioStream" uid="uid://vdrj4u5g3kou" path="res://Sound/Horror_SFX/heartbeat_fast.ogg" id="11_odhte"]
+[ext_resource type="FontFile" uid="uid://cnmogkpcvxovh" path="res://Dialogue stuff/Ghastly Panic.ttf" id="12_0dqo5"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qcao0"]
 bg_color = Color(0, 0, 0, 0.42745098)
@@ -285,3 +287,33 @@ visible = false
 
 [node name="Settings" parent="." unique_id=1104411629 instance=ExtResource("8_2tho0")]
 visible = false
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1898866923]
+stream = ExtResource("11_odhte")
+volume_db = -6.0
+bus = &"Sfx"
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=768020252]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="ColorRect" unique_id=208681061]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -222.0
+offset_top = -167.0
+offset_right = -42.0
+offset_bottom = -56.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("12_0dqo5")
+theme_override_font_sizes/font_size = 120
+text = "LOADING"

@@ -2,10 +2,31 @@
 
 [ext_resource type="Script" uid="uid://q556ux7fcud4" path="res://Char_controller/player.gd" id="1_nkjqh"]
 [ext_resource type="PackedScene" uid="uid://bxykg1ridp3js" path="res://Char_controller/UI/Player_UI.tscn" id="2_lywrd"]
+[ext_resource type="Shader" uid="uid://cljpn27rf5det" path="res://addons/psx_screen.gdshader" id="3_g1iia"]
+[ext_resource type="AudioStream" uid="uid://b1pth318fhc8d" path="res://Sound/qubodup-snow_steps_dry/snow_step_dry-01.ogg" id="4_so4fg"]
+[ext_resource type="AudioStream" uid="uid://cmk1mies0ocdd" path="res://Sound/qubodup-snow_steps_dry/snow_step_dry-02.ogg" id="5_fjwqv"]
+[ext_resource type="AudioStream" uid="uid://da7dpiwvpgb8y" path="res://Sound/qubodup-snow_steps_dry/snow_step_dry-03.ogg" id="6_tfjlv"]
+[ext_resource type="AudioStream" uid="uid://b14kolp55qv57" path="res://Sound/qubodup-snow_steps_dry/snow_step_dry-04.ogg" id="7_umlv1"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vwy4y"]
 radius = 0.4
 height = 1.8
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_np8x3"]
+shader = ExtResource("3_g1iia")
+shader_parameter/screen_amount = 1.0
+shader_parameter/screen_pixel_size = 2.0
+shader_parameter/screen_color_bits = 5
+shader_parameter/screen_dither = 1.0
+shader_parameter/grain = 0.0
+shader_parameter/vignette = 0.0
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_np8x3"]
+streams_count = 4
+stream_0/stream = ExtResource("4_so4fg")
+stream_1/stream = ExtResource("5_fjwqv")
+stream_2/stream = ExtResource("6_tfjlv")
+stream_3/stream = ExtResource("7_umlv1")
 
 [node name="Node3D" type="CharacterBody3D" unique_id=1427418035]
 script = ExtResource("1_nkjqh")
@@ -39,3 +60,26 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.38981426)
 
 [node name="Stamina_cooldown_timer" type="Timer" parent="." unique_id=439130097]
 one_shot = true
+
+[node name="psx" type="CanvasLayer" parent="." unique_id=444581448]
+layer = 2
+
+[node name="ColorRect" type="ColorRect" parent="psx" unique_id=1433340009]
+material = SubResource("ShaderMaterial_np8x3")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Footsteps" type="AudioStreamPlayer3D" parent="." unique_id=990882488]
+unique_name_in_owner = true
+stream = SubResource("AudioStreamRandomizer_np8x3")
+volume_db = -12.0
+max_polyphony = 2
+bus = &"Sfx"
+
+[node name="AudioListener3D" type="AudioListener3D" parent="." unique_id=1864510456]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5759255, 0)
+current = true

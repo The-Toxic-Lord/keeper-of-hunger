@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://btjys86a114x4" path="res://Map_manager/Door/keypad.gd" id="2_8im7v"]
 [ext_resource type="Material" uid="uid://bs5nvn1xfwphm" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C.tres" id="3_8im7v"]
 [ext_resource type="Texture2D" uid="uid://c3ic2c4l7eux0" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/MetalWalkway006.png" id="4_2aaha"]
+[ext_resource type="AudioStream" uid="uid://cdt5le2uuwggo" path="res://Sound/Horror Sound Library/Horror Sound Library/Wav/Gate_Open_00.wav" id="6_1ccxk"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_m8u4e"]
 size = Vector3(0.27716064, 0.79833984, 0.673584)
@@ -66,11 +67,12 @@ locked = true
 keypad = NodePath("Area3D")
 metadata/_custom_type_script = "uid://sl5hr8a23wck"
 
-[node name="Area3D" type="Area3D" parent="." unique_id=889677661]
+[node name="Area3D" type="Area3D" parent="." unique_id=889677661 node_paths=PackedStringArray("door_node")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 1.678, -2.888)
 collision_layer = 4
 collision_mask = 4
 script = ExtResource("2_8im7v")
+door_node = NodePath("..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1737313635]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15628052, 0.0793457, 0.080444336)
@@ -91,3 +93,8 @@ shape = SubResource("BoxShape3D_vwy4y")
 [node name="entity_0_mesh_instance3" type="MeshInstance3D" parent="Door" unique_id=172591366]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 0, -0.75)
 mesh = SubResource("ArrayMesh_uxmdf")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Door" unique_id=900330226]
+stream = ExtResource("6_1ccxk")
+volume_db = -12.0
+bus = &"Sfx"

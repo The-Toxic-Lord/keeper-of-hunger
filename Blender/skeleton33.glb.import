@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://e472ob2wo6uf"
-path="res://.godot/imported/Safe.glb-4bae3e0c17219a0ff71d4fd3b7564ae0.scn"
+uid="uid://b7csyfhin2pm3"
+path="res://.godot/imported/skeleton33.glb-ef30bb807cab132dbab40d9f918f71c9.scn"
 
 [deps]
 
-source_file="res://Blender/animimostudios/Safe.glb"
-dest_files=["res://.godot/imported/Safe.glb-4bae3e0c17219a0ff71d4fd3b7564ae0.scn"]
+source_file="res://Blender/skeleton33.glb"
+dest_files=["res://.godot/imported/skeleton33.glb-ef30bb807cab132dbab40d9f918f71c9.scn"]
 
 [params]
 

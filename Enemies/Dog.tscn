@@ -8,6 +8,8 @@
 [ext_resource type="BehaviorTree" uid="uid://6mlimvc1vmjn" path="res://Enemies/patrol_bt.tres" id="4_2w7mt"]
 [ext_resource type="BehaviorTree" uid="uid://cmwgxixujifdq" path="res://Enemies/Chase_bt.tres" id="7_31o5x"]
 [ext_resource type="Script" uid="uid://bi67wxv55p71x" path="res://Enemies/chase_bt.gd" id="7_64q3d"]
+[ext_resource type="AudioStream" uid="uid://k1qr1dk01vju" path="res://Sound/Horror Sound Library/Horror Sound Library/Wav/Monster_00.wav" id="9_ryij8"]
+[ext_resource type="AudioStream" uid="uid://bay774xoyxm3u" path="res://Sound/Horror Sound Library/Horror Sound Library/Wav/Monster_01.wav" id="10_lytl8"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vwy4y"]
 radius = 0.6230469
@@ -89,7 +91,8 @@ radius = 7.0
 
 [node name="Dog_body" type="CharacterBody3D" unique_id=1825636428]
 script = ExtResource("1_y4tpp")
-detect_distance = 30.0
+attack_distance = 3.0
+detect_distance = 35.0
 damage = 20.0
 initial_state = "play_dead"
 
@@ -97,22 +100,22 @@ initial_state = "play_dead"
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
 [node name="Skeleton3D" parent="Dog/Armature" parent_id_path=PackedInt32Array(364429937, 259828862) index="0" unique_id=43310290]
-bones/0/position = Vector3(3.485544e-14, 5.8561025, -3.544554)
+bones/0/position = Vector3(-1.0542855e-13, 5.6392746, -3.448186)
 bones/0/rotation = Quaternion(0.7478973, -3.1653354e-07, -3.566278e-07, 0.6638144)
-bones/2/rotation = Quaternion(-0.1192909, -1.2624828e-07, 8.015243e-08, 0.99285936)
-bones/3/rotation = Quaternion(0.01532229, 0.044604827, -0.22921348, 0.97223294)
-bones/4/rotation = Quaternion(0.47860155, -0.0232369, 0.16524626, 0.8620292)
-bones/5/rotation = Quaternion(0.47860134, 0.023237716, -0.16524665, 0.8620292)
+bones/2/rotation = Quaternion(-0.08314086, -1.1963915e-07, 8.4096115e-08, 0.99653786)
+bones/3/rotation = Quaternion(0.01493149, 0.06104379, -0.31368902, 0.9474439)
+bones/4/rotation = Quaternion(0.47663432, -0.03738067, 0.1805858, 0.85954136)
+bones/5/rotation = Quaternion(0.47663417, 0.03738144, -0.18058611, 0.85954124)
 bones/6/rotation = Quaternion(0.9992315, 5.1537682e-14, -9.529557e-07, -0.039196398)
-bones/8/rotation = Quaternion(0.9088114, -0.0716699, 0.04262628, 0.40878907)
-bones/9/rotation = Quaternion(0.9088113, 0.071670294, -0.042627152, 0.40878895)
-bones/10/position = Vector3(-1.0673856, 2.3807943, -4.6514683)
+bones/8/rotation = Quaternion(0.9230856, -0.072445534, 0.04632044, 0.37485883)
+bones/9/rotation = Quaternion(0.9230855, 0.07244589, -0.046321325, 0.37485868)
+bones/10/position = Vector3(-1.0782275, 2.3489852, -4.704893)
 bones/10/rotation = Quaternion(0.9982678, -0.03286022, -0.027197517, -0.040520098)
-bones/11/position = Vector3(1.0673853, 2.3807933, -4.6514683)
+bones/11/position = Vector3(1.0782272, 2.3489845, -4.704892)
 bones/11/rotation = Quaternion(0.9982678, 0.03286022, 0.027197517, -0.040520098)
-bones/12/position = Vector3(-1.2929752, 2.056938, 3.8665872)
+bones/12/position = Vector3(-1.3784139, 1.8670946, 3.9510536)
 bones/12/rotation = Quaternion(0.9844658, -0.03459276, 0.105427995, 0.13607149)
-bones/13/position = Vector3(1.2929744, 2.0569396, 3.8665864)
+bones/13/position = Vector3(1.3784131, 1.8670963, 3.951053)
 bones/13/rotation = Quaternion(0.9844658, 0.03459276, -0.105427995, 0.13607149)
 bones/14/position = Vector3(-1.051414, 2.443919, -4.5799785)
 bones/14/rotation = Quaternion(-0.69832706, 0.02736213, -0.026733194, 0.7147559)
@@ -130,8 +133,6 @@ shape = SubResource("CapsuleShape3D_vwy4y")
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=554840498]
 path_height_offset = 0.5
 avoidance_enabled = true
-debug_enabled = true
-debug_use_custom = true
 
 [node name="Enemy_SM" type="LimboHSM" parent="." unique_id=1077966147]
 blackboard_plan = SubResource("BlackboardPlan_2w7mt")
@@ -164,6 +165,18 @@ process_mode = 3
 [node name="CollisionShape3D" type="CollisionShape3D" parent="play_dead" unique_id=925332788]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
 shape = SubResource("CylinderShape3D_vwy4y")
+
+[node name="Detection" type="AudioStreamPlayer3D" parent="." unique_id=720150145]
+unique_name_in_owner = true
+stream = ExtResource("9_ryij8")
+volume_db = -6.0
+bus = &"Sfx"
+
+[node name="Attack" type="AudioStreamPlayer3D" parent="." unique_id=415577138]
+unique_name_in_owner = true
+stream = ExtResource("10_lytl8")
+volume_db = -6.0
+bus = &"Sfx"
 
 [connection signal="body_exited" from="play_dead" to="." method="play_dead_stop"]
 

@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://dq1wtxcp3gtwr"
+path="res://.godot/imported/safe.map-6f9cbc7f70d704d85cab1fbcfda820ce.tres"
+
+[deps]
+
+source_file="res://Trenchbroom/models/safe.map"
+dest_files=["res://.godot/imported/safe.map-6f9cbc7f70d704d85cab1fbcfda820ce.tres"]
+
+[params]
+

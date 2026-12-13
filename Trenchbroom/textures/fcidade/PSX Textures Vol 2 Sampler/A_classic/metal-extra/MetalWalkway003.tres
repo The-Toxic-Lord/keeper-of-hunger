@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://damy6c8ru2h30"]
+
+[ext_resource type="Texture2D" uid="uid://cpjh3qty6upcq" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/MetalWalkway003.png" id="1_6p6jd"]
+
+[resource]
+albedo_texture = ExtResource("1_6p6jd")
+metallic_specular = 0.0
+texture_filter = 2

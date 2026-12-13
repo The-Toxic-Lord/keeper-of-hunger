@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://ce5qacp4u0wr8"]
 
 [ext_resource type="Script" uid="uid://b7532bdawyrnq" path="res://Char_controller/UI/key_pad.gd" id="1_butf5"]
+[ext_resource type="AudioStream" uid="uid://d3cpy7581jihd" path="res://Sound/SFX/FUI Button Beep Clean.wav" id="2_a4hoy"]
+[ext_resource type="AudioStream" uid="uid://daq4h2b2d8fa2" path="res://Sound/SFX/UIGlitch_Error Tone_03.wav" id="3_falou"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qcao0"]
 bg_color = Color(0, 0, 0, 0.42745098)
@@ -161,6 +163,16 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_7qboh")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_vqwnn")
 theme_override_styles/hover = SubResource("StyleBoxFlat_2tho0")
 text = "E"
+
+[node name="sfx" type="AudioStreamPlayer" parent="." unique_id=194865297]
+stream = ExtResource("2_a4hoy")
+volume_db = -12.0
+max_polyphony = 4
+
+[node name="sfx_error" type="AudioStreamPlayer" parent="." unique_id=328904403]
+stream = ExtResource("3_falou")
+volume_db = -12.0
+max_polyphony = 4
 
 [connection signal="pressed" from="MarginContainer/GridContainer/Reset" to="." method="_on_reset_pressed"]
 [connection signal="pressed" from="MarginContainer/GridContainer/Enter" to="." method="_on_enter_pressed"]

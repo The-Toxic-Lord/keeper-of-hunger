@@ -7,8 +7,8 @@ signal turn_on
 signal turn_off
 
 @export var state := false
-@export var sfx : AudioStream
 @export var power := false
+@onready var sfx: AudioStreamPlayer3D = $AudioStreamPlayer3D
 
 @export var group_name : String = ""
 
@@ -30,6 +30,7 @@ func switch():
 		animation_player.play("turn_off")
 		state = false
 	send()
+	sfx.play()
 
 func switch_on():
 	if state:

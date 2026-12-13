@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://byy2b2g6jvpkr"
+path="res://.godot/imported/Monster_03.wav-5caa1bf92ea258ca0ffdde663d41adb9.sample"
+
+[deps]
+
+source_file="res://Sound/Horror Sound Library/Horror Sound Library/Wav/Monster_03.wav"
+dest_files=["res://.godot/imported/Monster_03.wav-5caa1bf92ea258ca0ffdde663d41adb9.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

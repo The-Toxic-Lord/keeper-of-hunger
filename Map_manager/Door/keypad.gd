@@ -2,7 +2,7 @@ extends Area3D
 
 class_name Keypad
 
-@onready var door_node: Door_node = $".."
+@export var door_node: Door_node
 
 func _ready() -> void:
 	set_collision_layer_value(3, true)

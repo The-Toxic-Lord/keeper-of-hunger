@@ -46,8 +46,15 @@ var env : Environment
 func start():
 	set_physics_process(true)
 
+var disabled := false
+func disable():
+	disabled = true
+	snow.amount_ratio = 0.0
+
 var prev_stage := -1
 func _physics_process(delta: float) -> void:
+	if disabled:
+		return
 	game_time += delta
 	@warning_ignore("narrowing_conversion")
 	var stage : int = game_time / stage_time
@@ -68,6 +75,8 @@ func _physics_process(delta: float) -> void:
 		await update_snow(stage, time_into_stage / stage_time)
 	
 	if prev_stage != stage:
+		if stage == 2:
+			sun.hide()
 		prev_stage = stage
 		stage_change.emit()
 		ObjectLink.player.set_cold(player_cold[stage])

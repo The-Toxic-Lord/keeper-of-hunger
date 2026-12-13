@@ -42,10 +42,12 @@ var stamina := 100.0
 @export var stamina_restore_speed := 5.0
 @export var stamina_sprint_cost := 5.0
 @onready var Stamina_cooldown_timer: Timer = $Stamina_cooldown_timer
-var hunger_rate := 0.1
-var hunger := 20.0
-var cold_rate := 0.1
-var cold := 20.0
+var hunger_rate := 0.0
+var hunger := 0.0
+var cold_rate := 0.0
+var cold := 0.0
+
+@onready var footsteps: AudioStreamPlayer3D = %Footsteps
 
 # Inventory stuff
 @onready var hand_right: Node3D = %Hand_right
@@ -88,6 +90,8 @@ func look(pixels: Vector2) -> void:
 	var limit := deg_to_rad(max_pitch)
 	camera.rotation.x = clampf(camera.rotation.x - pixels.y * mouse_sensitivity, -limit, limit)
 
+
+var until_next_step := 0.5
 func _physics_process(delta: float) -> void:
 	if not is_on_floor():
 		velocity += get_gravity() * delta
@@ -102,7 +106,9 @@ func _physics_process(delta: float) -> void:
 
 	var input := Input.get_vector("move_left", "move_right", "move_forward", "move_back")
 	var direction := transform.basis * Vector3(input.x, 0.0, input.y)
-	var speed : float
+	
+	
+	var speed : float = 0.0
 	if is_crouching:
 		speed = crouch_speed
 	elif Input.is_action_pressed("sprint") and !height_changing and stamina > 0.0 and is_on_floor():
@@ -115,6 +121,10 @@ func _physics_process(delta: float) -> void:
 	else:
 		speed = walk_speed
 		#camera.fov = 75
+	
+	if direction == Vector3.ZERO:
+		speed = 0.0
+	handle_step_sfx(delta, speed)
 	
 	if height_changing:
 		var cap_shape : CapsuleShape3D = collision_shape_3d.shape
@@ -139,6 +149,23 @@ func _physics_process(delta: float) -> void:
 	else:
 		player_ui.shadow_cross()
 
+func handle_step_sfx(delta : float, speed := 0.0):
+	if !is_on_floor():
+		return
+	if speed == 0.0:
+		return
+	var value := 1.0
+	match speed:
+		crouch_speed:
+			value = 0.5
+		sprint_speed:
+			value = 2
+	
+	until_next_step -= delta * value
+	if until_next_step <= 0.0:
+		until_next_step = 0.5
+		footsteps.play()
+
 var height_changing := false
 var height_tween : Tween
 func change_height(new_height : float):
@@ -158,6 +185,8 @@ func height_changed():
 
 @onready var interact_check: RayCast3D = %Interact_check
 func _input(event: InputEvent) -> void:
+	if DialogueBalloon.visible:
+		return
 	if event.is_action_pressed("Interact"):
 		var target = interact_check.get_collider()
 		if !target:
@@ -296,6 +325,8 @@ func hand_back(hand : Node3D, item : Item_data = null):
 func handle_survival(delta : float):
 	cold += delta * cold_rate
 	hunger += delta * hunger_rate
+	if cold + hunger >= 100.0:
+		death()
 	stamina = clampf(stamina, 0.0, max_stamina - cold - hunger)
 	if Stamina_cooldown_timer.time_left == 0.0:
 		stamina = clampf(stamina + stamina_restore_speed * delta, 0.0, max_stamina)
@@ -305,8 +336,8 @@ func hit(damage : float):
 	health = clampf(health - damage, 0.0, 100.0)
 	player_ui.update_health(health)
 	if health == 0.0:
-		pass
 		#death()
+		pass
 
 func heat(value : float):
 	cold = clampf(cold - value, 0.0, 100.0)

@@ -2,20 +2,10 @@
 крось на трупы можно добавить шейдером с зависимьстью от положения вертекса
 
 Critical:
-	
 	Houses:
-		+- Hunter's house:
-			note with hint to safe
-			safe and bullets
 		+- Ded house
-		+- Watcher house:
-			keypad sfx
-			note with password to safe
 	
-	enemy light detect
-	
-	footsteps sfx
-	drone ambient
+	-- enemy light detect
 	
 	\\\\
 	
@@ -24,11 +14,6 @@ Critical:
 	Coprpses models
 	Sfx:
 		- door stuck
-		- lock open
-		- door open
-		- trans door open
-		- switch flicked
-		- enemy attack
 	Enemy model animations
 	battle plot
 

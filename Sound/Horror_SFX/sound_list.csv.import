@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cpkptmn24it3q"
+
+[deps]
+
+files=["res://Sound/Horror_SFX/sound_list.file.translation", "res://Sound/Horror_SFX/sound_list.seconds.translation", "res://Sound/Horror_SFX/sound_list.type.translation"]
+
+source_file="res://Sound/Horror_SFX/sound_list.csv"
+dest_files=["res://Sound/Horror_SFX/sound_list.file.translation", "res://Sound/Horror_SFX/sound_list.seconds.translation", "res://Sound/Horror_SFX/sound_list.type.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

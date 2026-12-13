@@ -43,10 +43,26 @@ func _ready() -> void:
 	for switch : Switch in transformer.switch_array:
 		switch.send()
 	
+	await set_plot_num()
+	
+	for fence in fences:
+		if fence.fence_finished:
+			continue
+		while !fence.fence_finished:
+			await get_tree().physics_frame
+	
 	await get_tree().physics_frame
 	weather_manager.start()
 	
-	#$Dog_body.start()
+	await ObjectLink.player_ui.deblind()
+	
+	match player.save.deaths_num:
+		0:
+			DialogueBalloon.start(load("uid://bdydfhb7rxvsh"), "first_time")
+		1:
+			DialogueBalloon.start(load("uid://bdydfhb7rxvsh"), "second_time")
+		_:
+			DialogueBalloon.start(load("uid://bdydfhb7rxvsh"), "more_time")
 
 @export var fences_data : Array[Fence_data] = []
 @export var fence_gen : PackedScene
@@ -71,6 +87,9 @@ func load_fences():
 			await get_tree().process_frame
 			new_fence.name = child.name
 			new_fence.start(fence_data)
+			fences.append(new_fence)
+
+var fences : Array[Fence_generator] = []
 
 func load_main_streets():
 	var count := 0
@@ -260,7 +279,6 @@ func place_plot(home : Plot, node_pos : Node3D):
 
 @export var cab_l : Array[Cable_loader] = []
 
-
 @export_file_path() var story_plots : Array[String] = []
 func load_story_plots():
 	var occupied : Array[String] = ["21"]
@@ -269,6 +287,16 @@ func load_story_plots():
 	
 	var plot : Plot = spawn_plot_path(v, 0)
 	plot.doors[0].keypad.keyword = st+st+st
+	var st_gr : String = "Transformator_switch_"
+	match v.y:
+		0,1,2:
+			st_gr += "2"
+		3,4:
+			st_gr += "1"
+		5,6,7:
+			st_gr += "3"
+	
+	plot.doors[0].add_to_group(st_gr)
 	
 	occupied.append(st)
 	v = get_plot_v(occupied)
@@ -301,7 +329,59 @@ func spawn_plot_path(v : Vector2i, id : int) -> Plot:
 			return plot
 	return null
 
+@onready var ambient: AudioStreamPlayer = $Ambient
+var enemies : Array[Enemy] = []
 
+@export_file_path() var amb : Array[String] = []
+@export var ambients : Dictionary[String, float] = {}
+func _on_weather_manager_stage_change() -> void:
+	var stage : int = weather_manager.prev_stage
+	if stage == 0:
+		return
+	ambient.stop()
+	$Bell.play()
+	await $Bell.finished
+	ambient.stream = load(amb[stage])
+	ambient.volume_db = ambients[amb[stage]]
+	ambient.play()
+	match stage:
+		2:
+			for enemy in enemies:
+				if enemy.initial_state != "frozen":
+					enemy.start()
+		3:
+			for enemy in enemies:
+				if enemy.name == "Ded":
+					return
+			var dist := 999999.0
+			var node_pos : Node3D
+			for node in patrol_nodes:
+				var d : float = (player.global_position - node.global_position).length_squared()
+				if d < dist and d > 800:
+					dist = d
+					node_pos = node
+			spawn_ded(node_pos)
+
+func spawn_ded(node_pos : Node3D):
+	var ded : Enemy = preload("res://Enemies/Ded.tscn").instantiate()
+	add_child(ded)
+	ded.global_position = node_pos.global_position
+	ded.start()
+	ded.player_detected = true
+
+func set_plot_num():
+	for plot_holder in map_holder.plot_holders:
+		for child : Node3D in plot_holder.get_children():
+			if child.get_child(0) is not Plot:
+				continue
+			var plot : Plot = child.get_child(0)
+			if plot.plot_num == null:
+				continue
+			var st := child.name
+			var v : Vector2i = Vector2i(st.substr(1,1).to_int(),\
+			 st.substr(4,1).to_int())
+			var num : int = v.y * 6 + v.x + 1
+			plot.plot_num.set_num(num)
 
 
 

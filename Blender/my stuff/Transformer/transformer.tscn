@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://drkvx5s237x6h" path="res://Items/Item_scene/flashlight.tscn" id="7_447o5"]
 [ext_resource type="Texture2D" uid="uid://dyl4hjlgyu1v5" path="res://Items/item_icons/Flashlight.png" id="8_xrqj1"]
 [ext_resource type="Script" uid="uid://3ka35ykxowgl" path="res://Items/Item_data.gd" id="9_8x6we"]
+[ext_resource type="AudioStream" uid="uid://cdt5le2uuwggo" path="res://Sound/Horror Sound Library/Horror Sound Library/Wav/Gate_Open_00.wav" id="11_1gqum"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vwy4y"]
 size = Vector3(0.6357422, 2.99115, 1.5025635)
@@ -97,6 +98,11 @@ shape = SubResource("BoxShape3D_m8u4e")
 transform = Transform3D(-4.3711385e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 1, -4.371139e-08, 0, -0.06, 1.5, 0.65)
 material_override = SubResource("StandardMaterial3D_m8u4e")
 mesh = SubResource("PlaneMesh_vwy4y")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Door_node/Door" unique_id=2026498152]
+stream = ExtResource("11_1gqum")
+volume_db = -18.0
+bus = &"Sfx"
 
 [connection signal="turn_on" from="Switch" to="Switch2" method="switch_off"]
 [connection signal="turn_on" from="Switch" to="Switch3" method="switch_off"]

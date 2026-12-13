@@ -27,14 +27,23 @@ var current_str : String = ""
 var door : Door_node
 
 func add_number(st : String):
+	sfx.play()
 	current_str += st
 
 func _on_reset_pressed() -> void:
+	sfx_error.play()
 	current_str = ""
+
+@onready var sfx: AudioStreamPlayer = $sfx
+@onready var sfx_error: AudioStreamPlayer = $sfx_error
+
 
 func _on_enter_pressed() -> void:
 	if check_str == current_str:
+		sfx.play()
 		door.unlock()
+	else:
+		sfx_error.play()
 	current_str = ""
 	hide()
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED

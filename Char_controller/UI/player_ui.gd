@@ -67,8 +67,13 @@ func highlight_cross():
 func shadow_cross():
 	crosshair.self_modulate = Color(1.0, 1.0, 1.0, 0.451)
 
+@onready var hp_low: AudioStreamPlayer = $AudioStreamPlayer
 var health_tween : Tween
 func update_health(value : float):
+	if value <= 40.0:
+		hp_low.play()
+	else:
+		hp_low.stop()
 	if health_tween and health_tween.is_running():
 		health_tween.kill()
 	health_bar.self_modulate = Color(1.0, 1.0, 1.0, 1.0)
@@ -119,6 +124,12 @@ func update_effects(cold_rate : int, hunger_rate : int):
 			atl_text.region = Rect2((hunger_rate - 1) * 32, 0, 32, 64)
 
 
+func deblind():
+	var color_rect: ColorRect = $ColorRect
+	var tween := create_tween()
+	tween.tween_property(color_rect, "modulate", Color(0.0, 0.0, 0.0, 0.0), 1.0)
+	await tween.finished
+	color_rect.hide()
 
 
 

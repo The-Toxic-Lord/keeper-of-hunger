@@ -1,1 +1,11 @@
 Dialogue System by Nathan Hoad
+fcidade - psx-godot-shader and textures
+cubeforge - horror sfx
+Little Robot Sound Factory - Horror Sound Effects Library
+Sirren - wolf model
+yewbic - Dark Ambience Soundscapes
+tiko479 - Privacy Fence
+luenis - Low Poly Wooden Fence Bundle
+onlyhooks - Low poly Food
+daniel-jurys - PSX Derelict Furniture
+LonesomeDucky - Low-poly Retro PSX Skeleton

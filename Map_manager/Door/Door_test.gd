@@ -20,11 +20,15 @@ signal close
 
 var tween : Tween
 
+var sfx_player : AudioStreamPlayer3D
+
 func _ready() -> void:
 	position = Vector3.ZERO
 	quaternion = q_closed if !opened else q_open
 	set_collision_layer_value(3, true)
 	set_collision_mask_value(3, true)
+	if find_child("AudioStreamPlayer3D") != null:
+		sfx_player = find_child("AudioStreamPlayer3D")
 
 func switch():
 	if !powered:
@@ -43,6 +47,8 @@ func switch():
 	tween.tween_property(self, "position", pos, delta)
 	opened = !opened
 	tween.tween_callback(send_signal)
+	if sfx_player != null:
+		sfx_player.play()
 
 func switch_lock_id(id : int = 0):
 	if lock_id == id:

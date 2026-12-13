@@ -31,7 +31,7 @@
 [ext_resource type="PackedScene" uid="uid://cxg8caj6yql5l" path="res://Map_manager/Plots/emtpty_plot.tscn" id="25_vbp46"]
 [ext_resource type="Material" uid="uid://0ptmshpfd0ks" path="res://Trenchbroom/textures/PSX-Horror-Textures/128/metal_riveted_128.tres" id="28_r21ju"]
 [ext_resource type="Material" uid="uid://cpj5y542mglvk" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Tiny Texture Pack 2 - 128x128/128x128/Metal/Metal_06-128x128.tres" id="31_lbm40"]
-[ext_resource type="PackedScene" uid="uid://krn1glidhvnw" path="res://Enemies/Dog.tscn" id="35_sqa8t"]
+[ext_resource type="AudioStream" uid="uid://brnjijopvr7ui" path="res://Sound/Horror_SFX/bell_toll.ogg" id="35_sqa8t"]
 [ext_resource type="PackedScene" uid="uid://cmo1j4p6t4vjf" path="res://Map_manager/Plots/hunter's_plot.tscn" id="36_a4lk6"]
 [ext_resource type="PackedScene" uid="uid://bp8mn1kcumpv8" path="res://Blender/my stuff/Transformer/transformer.tscn" id="37_70vse"]
 [ext_resource type="PackedScene" uid="uid://dpuyt1rt750hs" path="res://Map_manager/Plots/ded's_plot.tscn" id="37_l4q85"]
@@ -419,6 +419,13 @@ targ = NodePath("map_holder/Plots_holder_04")
 empty_houses = Array[PackedScene]([ExtResource("11_jsi5r"), ExtResource("9_sqa8t"), ExtResource("10_l4q85"), ExtResource("11_vbp46"), ExtResource("12_is3ei")])
 cab_l = [NodePath("Pole_holder/Pole_light_04/Cable_loader"), NodePath("Pole_holder/Pole_light_06/Cable_loader"), NodePath("Pole_holder/Pole_light_13/Cable_loader"), NodePath("Pole_holder/Pole_light_16/Cable_loader"), NodePath("Pole_holder/Pole_light_22/Cable_loader"), NodePath("Pole_holder/Pole_light_19/Cable_loader"), NodePath("Pole_holder/Just_poles/Pole12/Cable_loader"), NodePath("Pole_holder/Just_poles/Pole13/Cable_loader"), NodePath("Pole_holder/Just_poles/Pole14/Cable_loader"), NodePath("Pole_holder/Just_poles/Pole15/Cable_loader"), NodePath("Pole_holder/Just_poles/Pole15/Cable_loader2"), NodePath("Pole_holder/Just_poles/Pole15/Cable_loader3"), NodePath("Pole_holder/Just_poles/Pole14/Cable_loader2"), NodePath("Pole_holder/Just_poles/Pole14/Cable_loader3"), NodePath("Pole_holder/Just_poles/Pole12/Cable_loader2"), NodePath("Pole_holder/Just_poles/Pole12/Cable_loader3"), NodePath("Pole_holder/Just_poles/Pole13/Cable_loader2"), NodePath("Pole_holder/Just_poles/Pole13/Cable_loader3"), NodePath("Pole_holder/Just_poles/Pole16/Cable_loader"), NodePath("Pole_holder/Just_poles/Pole17/Cable_loader"), NodePath("Pole_holder/Pole_light_02/Cable_loader")]
 story_plots = Array[String](["res://Map_manager/Plots/Watcher's plot.tscn", "res://Map_manager/Plots/battle_plot.tscn"])
+amb = Array[String](["", "uid://bon3v3e24vx5a", "uid://d2exntiar1a06", "uid://dctorgwwasxh4", "uid://b0uvhact0ldx4"])
+ambients = Dictionary[String, float]({
+"uid://b0uvhact0ldx4": -24.0,
+"uid://bon3v3e24vx5a": -36.0,
+"uid://d2exntiar1a06": -30.0,
+"uid://dctorgwwasxh4": -24.0
+})
 
 [node name="Managers" type="Node" parent="." unique_id=763085953]
 
@@ -448,7 +455,7 @@ sun_color = Array[Color]([Color(0.85490197, 0.61960787, 0.40784314, 1), Color(1,
 sun_power = Array[float]([1.0, 1.0, 0.0])
 sky_color = Array[Color]([Color(0.38431373, 0.45490196, 0.54901963, 1), Color(0.5921971, 0.3929307, 0.3163151, 1), Color(0, 0, 0, 1)])
 horizon_color = Array[Color]([Color(0.64705884, 0.654902, 0.67058825, 1), Color(0.8743246, 0.55023575, 0.5774265, 1), Color(0, 0, 0, 1)])
-ambient_power = Array[float]([1.0, 1.0, 0.9])
+ambient_power = Array[float]([1.0, 1.0, 0.85])
 snow_amount = Array[int]([5000, 100, 5000, 50000, 500000])
 player_cold = Array[int]([0, 0, 1, 2, 3])
 cable_sway = Array[String](["small", "disabled", "small", "medium", "strong"])
@@ -806,10 +813,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140, -0.5, -15)
 [node name="Emtpty_plot" parent="map_holder/Plots_holder_04/(5, 7)" unique_id=1231507748 instance=ExtResource("25_vbp46")]
 
 [node name="Player" parent="." unique_id=1427418035 instance=ExtResource("1_2ckh6")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
 walk_speed = 4.0
-sprint_speed = 20.0
+sprint_speed = 30.0
 crouch_speed = 2.0
-jump_height = 5.0
 
 [node name="Snow" type="GPUParticles3D" parent="Player" unique_id=869849748]
 unique_name_in_owner = true
@@ -1993,5 +2000,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 172)
 [node name="Node3D10" type="Node3D" parent="Patrol_nodes" unique_id=778935359]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 183, 0, 172)
 
-[node name="Dog_body2" parent="." unique_id=1825636428 instance=ExtResource("35_sqa8t")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.979458, 4.7683716e-07, -149.97415)
+[node name="Bell" type="AudioStreamPlayer" parent="." unique_id=672094729]
+stream = ExtResource("35_sqa8t")
+volume_db = -18.0
+
+[node name="Ambient" type="AudioStreamPlayer" parent="." unique_id=184516884]
+volume_db = -24.0
+bus = &"Music"
+
+[connection signal="stage_change" from="Managers/Weather_manager" to="." method="_on_weather_manager_stage_change"]

@@ -8,6 +8,8 @@
 [ext_resource type="BehaviorTree" uid="uid://cmwgxixujifdq" path="res://Enemies/Chase_bt.tres" id="7_lqyr5"]
 [ext_resource type="Script" uid="uid://bi67wxv55p71x" path="res://Enemies/chase_bt.gd" id="8_33drb"]
 [ext_resource type="PackedScene" uid="uid://bpblyi8xrk5u" path="res://Blender/my stuff/Ded/Ded.glb" id="8_refg7"]
+[ext_resource type="AudioStream" uid="uid://byy2b2g6jvpkr" path="res://Sound/Horror Sound Library/Horror Sound Library/Wav/Monster_03.wav" id="9_d5h06"]
+[ext_resource type="AudioStream" uid="uid://b6vxj6pjxkv8a" path="res://Sound/Horror Sound Library/Horror Sound Library/Wav/Stab_Knife_00.wav" id="10_adwtk"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vwy4y"]
 radius = 0.3935547
@@ -95,8 +97,11 @@ radius = 60.0
 
 [node name="Ded" type="CharacterBody3D" unique_id=1825636428]
 script = ExtResource("1_refg7")
+walk_speed = 5.0
 attack_distance = 2.5
+detect_distance = 50.0
 damage = 40.0
+dies_on_hit = false
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=681834080]
 transform = Transform3D(-4.371139e-08, 0, 1, -8.742278e-08, -1, -1.9106855e-15, 1, -8.742278e-08, 4.371139e-08, 5.293956e-23, 0.91287434, 0.0033034058)
@@ -137,27 +142,27 @@ parameters/OneShot/request = 0
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
 [node name="Skeleton3D" parent="Ded/Armature" parent_id_path=PackedInt32Array(1650315908, 86262851) index="0" unique_id=624384358]
-bones/0/position = Vector3(0.7749672, -0.14503741, -1.0516667)
+bones/0/position = Vector3(0.77661526, -0.14359534, -1.0507396)
 bones/0/rotation = Quaternion(-0.5057127, 0.49422133, -0.49422133, 0.5057126)
-bones/1/position = Vector3(-0.7749672, -0.14503741, -1.0516667)
+bones/1/position = Vector3(-0.77661526, -0.14359534, -1.0507396)
 bones/1/rotation = Quaternion(-0.5057127, -0.49422133, 0.49422133, 0.5057126)
-bones/2/position = Vector3(0, -0.36166668, -0.90545756)
-bones/2/rotation = Quaternion(0.021653453, 0, 0, 0.99976563)
+bones/2/position = Vector3(0, -0.36063662, -0.90556055)
+bones/2/rotation = Quaternion(0.021350717, 0, 0, 0.9997721)
 bones/3/rotation = Quaternion(7.2561456e-08, -1.4041031e-08, 0.0026454756, 0.9999965)
 bones/5/rotation = Quaternion(-0.04085292, -0.00027601665, 0.0071258955, 0.9991397)
-bones/6/rotation = Quaternion(-0.026713487, 0.027440023, -0.98389506, 0.17459677)
-bones/7/rotation = Quaternion(-0.004695923, 0.0014962688, -0.1155351, 0.9932912)
+bones/6/rotation = Quaternion(-0.026364416, 0.027106065, -0.9837091, 0.17574583)
+bones/7/rotation = Quaternion(-0.0046424926, 0.0015000104, -0.11672762, 0.993152)
 bones/8/rotation = Quaternion(0.014380158, -0.00046931798, -0.02826961, 0.9994968)
-bones/25/rotation = Quaternion(-0.026858252, -0.027298294, 0.9829575, 0.17980054)
-bones/26/rotation = Quaternion(-0.0046959617, -0.0014962719, 0.11553612, 0.9932911)
+bones/25/rotation = Quaternion(-0.02650741, -0.02696619, 0.9827654, 0.18094891)
+bones/26/rotation = Quaternion(-0.004642564, -0.001500017, 0.11672952, 0.99315184)
 bones/27/rotation = Quaternion(0.014380158, 0.00046931786, 0.0282696, 0.9994968)
-bones/45/rotation = Quaternion(0.98114014, 0.020788595, 0.007541472, 0.19202872)
+bones/45/rotation = Quaternion(0.98139936, 0.020883787, 0.0075128353, 0.19069031)
 bones/45/scale = Vector3(1.0000345, 0.99999905, 1.0000421)
-bones/46/rotation = Quaternion(0.3098568, 0.0065949485, -0.029678535, 0.95029706)
+bones/46/rotation = Quaternion(0.3081553, 0.006598821, -0.029515548, 0.9508552)
 bones/46/scale = Vector3(1.0000012, 1.000001, 0.99999905)
-bones/47/rotation = Quaternion(0.98114014, -0.02078861, -0.0075414586, 0.19202872)
+bones/47/rotation = Quaternion(0.98139936, -0.020883799, -0.007512823, 0.19069031)
 bones/47/scale = Vector3(1.0000345, 0.99999905, 1.0000421)
-bones/48/rotation = Quaternion(0.3098568, -0.0065949485, 0.029678531, 0.95029706)
+bones/48/rotation = Quaternion(0.3081553, -0.006598821, 0.02951555, 0.9508552)
 bones/48/scale = Vector3(1.0000012, 1.000001, 0.99999905)
 bones/49/position = Vector3(0.37081864, -2.1805, -1.0402814)
 bones/49/rotation = Quaternion(-0.70702475, 0.010771897, -0.010771897, 0.7070247)
@@ -182,6 +187,18 @@ shape = SubResource("CylinderShape3D_h0aqh")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Hunger_2" unique_id=1377441008]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10, 0)
 shape = SubResource("CylinderShape3D_refg7")
+
+[node name="Detection" type="AudioStreamPlayer3D" parent="." unique_id=2020089505]
+unique_name_in_owner = true
+stream = ExtResource("9_d5h06")
+volume_db = -6.0
+bus = &"Sfx"
+
+[node name="Attack" type="AudioStreamPlayer3D" parent="." unique_id=833866760]
+unique_name_in_owner = true
+stream = ExtResource("10_adwtk")
+volume_db = -6.0
+bus = &"Sfx"
 
 [connection signal="body_entered" from="Hunger_3" to="." method="_on_hunger_3_body_entered"]
 [connection signal="body_exited" from="Hunger_3" to="." method="_on_hunger_3_body_exited"]

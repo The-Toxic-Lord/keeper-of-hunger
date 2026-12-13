@@ -8,6 +8,7 @@
 [ext_resource type="Material" uid="uid://bav1c75f5mtw7" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/CorrugatedSteel007A.tres" id="6_ugikf"]
 [ext_resource type="Material" uid="uid://btlq4vvndhi2l" path="res://Trenchbroom/textures/screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Floor/Horror_Floor_14-128x128.tres" id="7_tivsn"]
 [ext_resource type="PackedScene" uid="uid://c8qfnfvd4wjjg" path="res://Map_manager/power_connector.tscn" id="8_oqihk"]
+[ext_resource type="PackedScene" uid="uid://ce25wk42lexvr" path="res://Map_manager/plot_number.tscn" id="9_w5tfi"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_khcua"]
 _surfaces = [{
@@ -88,14 +89,15 @@ _surfaces = [{
 points = PackedVector3Array(13.5, 0, 21.5, 13.5, -1, 21.5, -16.5, 0, 21.5, -16.5, -1, 21.5, 13.5, 0, -18.5, 13.5, -1, -18.5, -16.5, 0, -18.5, -16.5, -1, -18.5)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_63ttl"]
-size = Vector3(8.32135, 8.141113, 17.000275)
+size = Vector3(8.32135, 8.141113, 17.060196)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_u8yqk"]
 size = Vector3(9.02298, 8.141113, 7.1104603)
 
-[node name="House_4" type="Node3D" unique_id=400617723 node_paths=PackedStringArray("power_connector")]
+[node name="House_4" type="Node3D" unique_id=400617723 node_paths=PackedStringArray("power_connector", "plot_num")]
 script = ExtResource("1_khcua")
 power_connector = NodePath("Power_connector")
+plot_num = NodePath("Plot_number")
 metadata/_custom_type_script = "uid://bcb75kwrseau0"
 
 [node name="Power_connector" parent="." unique_id=1368253104 instance=ExtResource("8_oqihk")]
@@ -112,9 +114,12 @@ collision_mask = 0
 shape = SubResource("ConvexPolygonShape3D_t54va")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=1513592844]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.6080017, 3.5705566, -1.2480621)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.6080027, 3.5705566, -1.2780226)
 shape = SubResource("BoxShape3D_63ttl")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=2086832937]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.0411835, 3.5705566, -1.9680052)
 shape = SubResource("BoxShape3D_u8yqk")
+
+[node name="Plot_number" parent="." unique_id=129782704 instance=ExtResource("9_w5tfi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.7658253, 5.5184107, 11.301415)

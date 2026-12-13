@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://cbxphf57t8ei"
+path="res://.godot/imported/safe_door.map-74484d01b971935586509ebb3e01c20a.tres"
+
+[deps]
+
+source_file="res://Trenchbroom/models/safe_door.map"
+dest_files=["res://.godot/imported/safe_door.map-74484d01b971935586509ebb3e01c20a.tres"]
+
+[params]
+

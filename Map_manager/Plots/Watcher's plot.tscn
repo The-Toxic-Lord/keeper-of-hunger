@@ -43,6 +43,7 @@
 [ext_resource type="Texture2D" uid="uid://jnis3x3jnu42" path="res://Blender/male_victim/male_victim_male_victim_clothes_gore.png" id="38_15xsm"]
 [ext_resource type="Texture2D" uid="uid://j4deuqdhunk0" path="res://Blender/male_victim/male_victim_male_victim_skin_gore.png" id="39_aeymr"]
 [ext_resource type="PackedScene" uid="uid://dl8fnoco1olhl" path="res://Map_manager/Door/door_2.tscn" id="40_15xsm"]
+[ext_resource type="PackedScene" uid="uid://ce25wk42lexvr" path="res://Map_manager/plot_number.tscn" id="44_xpqe6"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_qsvqa"]
 size = Vector3(0.88916016, 1.8692017, 1)
@@ -1773,7 +1774,7 @@ points = PackedVector3Array(-8.25, 0.75, 9.5, -8.25, 0, 9.5, -8.5, 0.75, 9.5, -8
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ppsat"]
 points = PackedVector3Array(-7.25, 1, 9.5, -7.25, 0.75, 9.5, -8.5, 1, 9.5, -8.5, 0.75, 9.5, -7.25, 1, 6.5, -7.25, 0.75, 6.5, -8.5, 1, 6.5, -8.5, 0.75, 6.5)
 
-[node name="Watcher\'s plot" type="Node3D" unique_id=1756335565 node_paths=PackedStringArray("power_connector", "doors")]
+[node name="Watcher\'s plot" type="Node3D" unique_id=1756335565 node_paths=PackedStringArray("power_connector", "doors", "plot_num")]
 script = ExtResource("1_6vph6")
 power_connector = NodePath("Power_connector")
 item_chances = Dictionary[ExtResource("32_5ujkt"), float]({
@@ -1784,6 +1785,7 @@ ExtResource("6_pxcx8"): 0.2
 })
 fence = ExtResource("7_u6avs")
 doors = [NodePath("Door_node")]
+plot_num = NodePath("Plot_number")
 
 [node name="Gate" parent="." unique_id=1482814314 instance=ExtResource("13_4tt6r")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 16.25)
@@ -2376,7 +2378,7 @@ skeleton = NodePath("..")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="male_victim_001" unique_id=1094263463]
 libraries/ = SubResource("AnimationLibrary_tbv6r")
 
-[node name="Door_node" parent="." unique_id=1382304924 groups=["Transformator_switch_1"] instance=ExtResource("40_15xsm")]
+[node name="Door_node" parent="." unique_id=1382304924 instance=ExtResource("40_15xsm")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -1, 0, 17.75)
 rot_y = -77.0
 
@@ -3003,3 +3005,6 @@ shape = SubResource("ConvexPolygonShape3D_w266i")
 
 [node name="entity_0_brush_204_collision_shape" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=423120298]
 shape = SubResource("ConvexPolygonShape3D_ppsat")
+
+[node name="Plot_number" parent="." unique_id=129782704 instance=ExtResource("44_xpqe6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.99001694, 5.533067, 16.003296)

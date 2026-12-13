@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b5i3l3np2x3q"
+path="res://.godot/imported/Stab_Knife_02.wav-5811c429039020fa7232daf845784522.sample"
+
+[deps]
+
+source_file="res://Sound/Horror Sound Library/Horror Sound Library/Wav/Stab_Knife_02.wav"
+dest_files=["res://.godot/imported/Stab_Knife_02.wav-5811c429039020fa7232daf845784522.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

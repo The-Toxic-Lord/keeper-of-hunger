@@ -7,6 +7,7 @@
 [ext_resource type="Material" uid="uid://cwwxfi4qjv7fw" path="res://Trenchbroom/textures/fcidade/PSX-Textures/A_classic/roofs-ceilings/RoofingTiles002.tres" id="4_rewfb"]
 [ext_resource type="Material" uid="uid://d0r6kry6uthrh" path="res://Trenchbroom/textures/PSX-Horror-Textures/64/wood_dark_64.tres" id="5_083d3"]
 [ext_resource type="PackedScene" uid="uid://c8qfnfvd4wjjg" path="res://Map_manager/power_connector.tscn" id="6_ict2h"]
+[ext_resource type="PackedScene" uid="uid://ce25wk42lexvr" path="res://Map_manager/plot_number.tscn" id="8_rewfb"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_rolwg"]
 _surfaces = [{
@@ -77,9 +78,10 @@ points = PackedVector3Array(15, 0, 20, 15, -1, 20, -15, 0, 20, -15, -1, 20, 15, 
 [sub_resource type="BoxShape3D" id="BoxShape3D_chquc"]
 size = Vector3(9.941895, 9.689392, 15.4331665)
 
-[node name="Home_1" type="Node3D" unique_id=1778242049 node_paths=PackedStringArray("power_connector")]
+[node name="Home_1" type="Node3D" unique_id=1778242049 node_paths=PackedStringArray("power_connector", "plot_num")]
 script = ExtResource("1_chquc")
 power_connector = NodePath("Power_connector")
+plot_num = NodePath("Plot_number")
 
 [node name="Home_1" type="StaticBody3D" parent="." unique_id=611773415]
 collision_mask = 0
@@ -96,3 +98,6 @@ shape = SubResource("BoxShape3D_chquc")
 
 [node name="Power_connector" parent="." unique_id=1368253104 instance=ExtResource("6_ict2h")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -6.9704566, 5.5424232, -0.19091067)
+
+[node name="Plot_number" parent="." unique_id=129782704 instance=ExtResource("8_rewfb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.4203205, 6.1351905, -0.48589993)
