@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bf65mfcacym6r"
+path="res://.godot/imported/Power_connector.map-aa24ffeaca00192346e341cd64cdd3cd.tres"
+
+[deps]
+
+source_file="res://Trenchbroom/models/Power_connector.map"
+dest_files=["res://.godot/imported/Power_connector.map-aa24ffeaca00192346e341cd64cdd3cd.tres"]
+
+[params]
+

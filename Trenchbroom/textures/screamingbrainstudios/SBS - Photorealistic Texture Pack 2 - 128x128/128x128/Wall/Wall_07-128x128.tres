@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dp05vhbu2yx4l"]
+
+[ext_resource type="Texture2D" uid="uid://c5kjwq65fhqhr" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Photorealistic Texture Pack 2 - 128x128/128x128/Wall/Wall_07-128x128.png" id="1_1rng2"]
+
+[resource]
+albedo_texture = ExtResource("1_1rng2")
+metallic_specular = 0.0
+texture_filter = 2

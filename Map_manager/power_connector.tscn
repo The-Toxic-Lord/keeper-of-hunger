@@ -1,0 +1,42 @@
+[gd_scene format=4 uid="uid://c8qfnfvd4wjjg"]
+
+[ext_resource type="Texture2D" uid="uid://bfx3lmeuqovg6" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C.png" id="1_xkesn"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hebe0"]
+albedo_texture = ExtResource("1_xkesn")
+metallic_specular = 0.0
+texture_filter = 2
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_g2lft"]
+_surfaces = [{
+"aabb": AABB(-0.25, -0.25, -0.25, 0.5, 0.5, 0.5),
+"attribute_data": PackedByteArray("AACAvgAAAAAAAAAAAAAAAAAAAAAAAIA+AACAvgAAgD4AAAA+AACAPgAAAAAAAIA+AAAAAAAAAAAAAAA+AAAAAAAAAL4AAAAAAAAAvgAAgL4AAAAAAACAvgAAAAAAAAAAAAAAPgAAAAAAAAAAAAAAAAAAAAAAAIC+AAAAPgAAgL4AAAC+AAAAAAAAAAAAAAAAAAAAAAAAgD4AAAC+AACAPgAAgD4AAIA+AAAAAAAAgD4AAAAAAAAAAAAAgD4AAAAAAACAvQAAgL0AAIA9AACAvQAAgD0AAIA9AACAvQAAgD0AAAAAAACAPQAAAL4AAIA9AAAAvgAAgL0AAAAAAACAvQAAAAAAAIA9AAAAAAAAgL0AAAA+AACAvQAAAD4AAIA9AAAAAAAAgD0AAAC+AACAPQAAAL4AAIC9AAAAAAAAgL0AAAAAAACAvQAAAD4AAIC9AAAAPgAAgD0AAAAAAACAPQAAgD0AAIA9AACAvQAAgD0AAIC9AACAvQAAgD0AAIC9"),
+"format": 34359742487,
+"index_count": 72,
+"index_data": PackedByteArray("AAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8AEAARABIAEAASABMAFAAVABYAFAAWABcAGAAZABoAGAAaABsAHAAdAB4AHAAeAB8AIAAhACIAIAAiACMAJAAlACYAJAAmACcAKAApACoAKAAqACsALAAtAC4ALAAuAC8A"),
+"material": SubResource("StandardMaterial3D_hebe0"),
+"name": "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 48,
+"vertex_data": PackedByteArray("AACAPgAAgD4AAAAAAACAvgAAgD4AAAAAAACAvgAAgL4AAAAAAACAPgAAgL4AAAAAAACAvgAAgL4AAIA+AACAvgAAgL4AAAAAAACAvgAAgD4AAAAAAACAvgAAgD4AAIA+AACAvgAAgL4AAIA+AACAPgAAgL4AAIA+AACAPgAAgL4AAAAAAACAvgAAgL4AAAAAAACAvgAAgD4AAIA+AACAvgAAgD4AAAAAAACAPgAAgD4AAAAAAACAPgAAgD4AAIA+AACAPgAAgD4AAIA+AACAPgAAgD4AAAAAAACAPgAAgL4AAAAAAACAPgAAgL4AAIA+AACAPgAAgL4AAIA+AACAvgAAgL4AAIA+AACAvgAAgD4AAIA+AACAPgAAgD4AAIA+AAAAPgAAAD4AAIC+AAAAvgAAAD4AAIC+AAAAvgAAAL4AAIC+AAAAPgAAAL4AAIC+AAAAvgAAAL4AAAAAAAAAvgAAAL4AAIC+AAAAvgAAAD4AAIC+AAAAvgAAAD4AAAAAAAAAvgAAAL4AAAAAAAAAPgAAAL4AAAAAAAAAPgAAAL4AAIC+AAAAvgAAAL4AAIC+AAAAvgAAAD4AAAAAAAAAvgAAAD4AAIC+AAAAPgAAAD4AAIC+AAAAPgAAAD4AAAAAAAAAPgAAAD4AAAAAAAAAPgAAAD4AAIC+AAAAPgAAAL4AAIC+AAAAPgAAAL4AAAAAAAAAPgAAAL4AAAAAAAAAvgAAAL4AAAAAAAAAvgAAAD4AAAAAAAAAPgAAAD4AAAAA/////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+/")
+}]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_3ljb4"]
+points = PackedVector3Array(0.25, 0.25, 0.25, 0.25, -0.25, 0.25, -0.25, 0.25, 0.25, -0.25, -0.25, 0.25, 0.25, 0.25, 0, 0.25, -0.25, 0, -0.25, 0.25, 0, -0.25, -0.25, 0)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_xuvhd"]
+points = PackedVector3Array(0.125, 0.125, 0, 0.125, -0.125, 0, -0.125, 0.125, 0, -0.125, -0.125, 0, 0.125, 0.125, -0.25, 0.125, -0.125, -0.25, -0.125, 0.125, -0.25, -0.125, -0.125, -0.25)
+
+[node name="Power_connector" type="StaticBody3D" unique_id=1368253104]
+collision_layer = 8
+collision_mask = 8
+
+[node name="entity_0_mesh_instance" type="MeshInstance3D" parent="." unique_id=1600090185]
+mesh = SubResource("ArrayMesh_g2lft")
+
+[node name="entity_0_brush_0_collision_shape" type="CollisionShape3D" parent="." unique_id=912390426]
+shape = SubResource("ConvexPolygonShape3D_3ljb4")
+
+[node name="entity_0_brush_1_collision_shape" type="CollisionShape3D" parent="." unique_id=1064505083]
+shape = SubResource("ConvexPolygonShape3D_xuvhd")

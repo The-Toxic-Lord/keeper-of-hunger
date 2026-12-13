@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://btlq4vvndhi2l"]
+
+[ext_resource type="Texture2D" uid="uid://b5f6nddxyo5lj" path="res://Trenchbroom/textures/screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Floor/Horror_Floor_14-128x128.png" id="1_efte4"]
+
+[resource]
+albedo_texture = ExtResource("1_efte4")
+metallic_specular = 0.0
+texture_filter = 2

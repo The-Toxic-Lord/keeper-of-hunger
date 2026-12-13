@@ -34,8 +34,13 @@ var chasing := false
 
 
 func _ready() -> void:
+	set_physics_process(false)
 	await _init_state_machine()
-	start()
+	match initial_state:
+		"play_dead":
+			animation_tree.set("parameters/play_dead/blend_amount", 1.0)
+		_:
+			start()
 
 func _init_state_machine():
 	enemy_hsm.add_transition(idle, patrol_bt, &"patrol_start")
@@ -45,8 +50,13 @@ func _init_state_machine():
 	enemy_hsm.add_transition(idle, chase_bt, &"idle_chase")
 
 func start():
+	if initial_state == "play_dead":
+		animation_tree.set("parameters/play_dead/blend_amount", 0.0)
+	rise = true
+	patrol_targets = ObjectLink.map_manager.patrol_nodes
 	enemy_hsm.initialize(self)
 	enemy_hsm.set_active(true)
+	set_physics_process(true)
 
 func _physics_process(delta: float) -> void:
 	if idling:
@@ -83,10 +93,25 @@ func set_target(target_pos : Vector3):
 
 func detect_player():
 	#return false
-	if (global_position - ObjectLink.player.global_position).length() < detect_distance:
+	if (global_position - ObjectLink.player.global_position).length_squared() > detect_distance * detect_distance:
+		player_detected = false
+		return
+	
+	if (global_position - ObjectLink.player.global_position).length_squared() < 25.0:
 		player_detected = true
 		return
-	player_detected = false
+	
+	var query := PhysicsRayQueryParameters3D.create(ObjectLink.player.camera.global_position, global_position + Vector3(0, 1, 0))
+	query.collision_mask = 0x0001
+	var space_state = ObjectLink.map_manager.get_world_3d().direct_space_state
+	var result = space_state.intersect_ray(query)
+	if result.has("collider"):
+		if result.collider is Player:
+			player_detected = true
+			print("got them!")
+			return
+	
+	player_detected = true
 
 func set_new_patrol_target():
 	if target and (target.global_position - global_position).length() > 1.0 and target != ObjectLink.player:
@@ -111,8 +136,41 @@ func do_attack():
 func stun(time : float = 5.0):
 	print("stunned")
 
-func hit(damage := 0.0):
+
+func hit(value := 0.0):
 	print("Ouch!")
+
+
+
+func _on_hunger_3_body_entered(body: Node3D) -> void:
+	if body is Player:
+		body.set_hunger(3)
+
+func _on_hunger_3_body_exited(body: Node3D) -> void:
+	if body is Player:
+		body.set_hunger(2)
+
+func _on_hunger_2_body_entered(body: Node3D) -> void:
+	if body is Player:
+		body.set_hunger(2)
+
+func _on_hunger_2_body_exited(body: Node3D) -> void:
+	if body is Player:
+		body.set_hunger(1)
+
+@export var initial_state : String = ""
+var rise := false
+func play_dead_stop(body: Node3D) -> void:
+	if rise:
+		return
+	if body is not Player:
+		return
+	start()
+
+
+
+
+
 
 
 

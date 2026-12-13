@@ -1,0 +1,359 @@
+// Game: Keeper_Of_Hunger
+// Format: Valve
+// entity 0
+{
+"mapversion" "220"
+"wad" ""
+"classname" "worldspawn"
+"_tb_mod" "Trenchbroom"
+// brush 0
+{
+( 32 -288 0 ) ( 32 192 0 ) ( 32 -288 512 ) PSX-Horror-Textures/128/brick_red_128 [ 0 -1 0 -64 ] [ 0 0 -1 -16 ] 180 1 1
+( 32 -288 512 ) ( 48 -288 512 ) ( 32 -288 0 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 -64 ] [ 0 0 -1 -16 ] 270 1 1
+( 32 -288 0 ) ( 48 -288 0 ) ( 32 192 0 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 64 ] [ 0 -1 0 -64 ] 0 1 1
+( 32 192 512 ) ( 48 192 512 ) ( 32 -288 512 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 -64 ] [ 0 -1 0 -64 ] 0 1 1
+( 32 192 0 ) ( 48 192 0 ) ( 32 192 512 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 64 ] [ 0 0 -1 -16 ] 270 1 1
+( 48 -288 0 ) ( 48 -288 512 ) ( 48 192 0 ) PSX-Horror-Textures/128/brick_red_128 [ 0 -1 0 -64 ] [ 0 0 -1 -16 ] 90 1 1
+}
+// brush 1
+{
+( 48 -288 0 ) ( 48 -272 0 ) ( 48 -288 512 ) PSX-Horror-Textures/128/brick_red_128 [ 0 -1 0 -64 ] [ 0 0 -1 -16 ] 90 1 1
+( 496 -288 0 ) ( 48 -288 0 ) ( 496 -288 512 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 -64 ] [ 0 0 -1 -16 ] 270 1 1
+( 496 -288 0 ) ( 496 -272 0 ) ( 48 -288 0 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 64 ] [ 0 -1 0 -64 ] 0 1 1
+( 48 -288 512 ) ( 48 -272 512 ) ( 496 -288 512 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 -64 ] [ 0 -1 0 -64 ] 0 1 1
+( 48 -272 0 ) ( 496 -272 0 ) ( 48 -272 512 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 -64 ] [ 0 0 -1 -16 ] 180 1 1
+( 496 -288 512 ) ( 496 -272 512 ) ( 496 -288 0 ) PSX-Horror-Textures/128/brick_red_128 [ 0 1 0 64 ] [ 0 0 -1 -16 ] 270 1 1
+}
+// brush 2
+{
+( 48 -272 512 ) ( 48 -272 496 ) ( 48 176 512 ) PSX-Horror-Textures/128/brick_red_128 [ 0 -1 0 -64 ] [ 0 0 -1 -16 ] 90 1 1
+( 496 -272 512 ) ( 496 -272 496 ) ( 48 -272 512 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 -64 ] [ 0 0 -1 -16 ] 180 1 1
+( 496 176 496 ) ( 48 176 496 ) ( 496 -272 496 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 -64 ] [ 0 -1 0 -64 ] 270 1 1
+( 496 176 512 ) ( 496 -272 512 ) ( 48 176 512 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 -64 ] [ 0 -1 0 -64 ] 0 1 1
+( 48 176 512 ) ( 48 176 496 ) ( 496 176 512 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 64 ] [ 0 0 -1 -16 ] 180 1 1
+( 496 176 512 ) ( 496 176 496 ) ( 496 -272 512 ) PSX-Horror-Textures/128/brick_red_128 [ 0 1 0 64 ] [ 0 0 -1 -16 ] 270 1 1
+}
+// brush 3
+{
+( 496 192 512 ) ( 496 64 512 ) ( 496 192 0 ) PSX-Horror-Textures/128/brick_red_128 [ 0 1 0 64 ] [ 0 0 -1 -16 ] 270 1 1
+( 512 64 0 ) ( 496 64 0 ) ( 512 64 512 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 -32 ] [ 0 0 -1 0 ] 270 1 1
+( 496 192 0 ) ( 496 64 0 ) ( 512 192 0 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 270 1 1
+( 512 192 512 ) ( 512 64 512 ) ( 496 192 512 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 -64 ] [ 0 -1 0 -64 ] 0 1 1
+( 496 192 0 ) ( 512 192 0 ) ( 496 192 512 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 64 ] [ 0 0 -1 -16 ] 270 1 1
+( 512 192 0 ) ( 512 64 0 ) ( 512 192 512 ) PSX-Horror-Textures/128/brick_red_128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 4
+{
+( 496 -288 0 ) ( 496 -64 0 ) ( 496 -288 512 ) PSX-Horror-Textures/128/brick_red_128 [ 0 1 0 64 ] [ 0 0 -1 -16 ] 270 1 1
+( 496 -288 512 ) ( 512 -288 512 ) ( 496 -288 0 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 -64 ] [ 0 0 -1 -16 ] 270 1 1
+( 512 -288 0 ) ( 512 -64 0 ) ( 496 -288 0 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 270 1 1
+( 496 -288 512 ) ( 496 -64 512 ) ( 512 -288 512 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 -64 ] [ 0 -1 0 -64 ] 0 1 1
+( 496 -64 512 ) ( 496 -64 0 ) ( 512 -64 512 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 32 ] [ 0 0 -1 0 ] 180 1 1
+( 512 -288 512 ) ( 512 -64 512 ) ( 512 -288 0 ) PSX-Horror-Textures/128/brick_red_128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 5
+{
+( 496 -64 512 ) ( 496 -64 96 ) ( 496 64 512 ) PSX-Horror-Textures/128/brick_red_128 [ 0 1 0 64 ] [ 0 0 -1 -16 ] 270 1 1
+( 512 -64 512 ) ( 512 -64 96 ) ( 496 -64 512 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 32 ] [ 0 0 -1 0 ] 180 1 1
+( 496 64 96 ) ( 496 -64 96 ) ( 512 64 96 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 32 ] [ 0 -1 0 0 ] 180 1 1
+( 512 64 512 ) ( 512 -64 512 ) ( 496 64 512 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 -64 ] [ 0 -1 0 -64 ] 0 1 1
+( 496 64 512 ) ( 496 64 96 ) ( 512 64 512 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 -32 ] [ 0 0 -1 0 ] 270 1 1
+( 512 64 512 ) ( 512 64 96 ) ( 512 -64 512 ) PSX-Horror-Textures/128/brick_red_128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 6
+{
+( 48 -272 -16 ) ( 48 176 -16 ) ( 48 -272 0 ) fcidade/PSX-Textures/A_classic/concrete-stone/Concrete030 [ 0 -1 0 -64 ] [ 0 0 -1 -32 ] 0 1 1
+( 48 -272 0 ) ( 480 -272 0 ) ( 48 -272 -16 ) fcidade/PSX-Textures/A_classic/concrete-stone/Concrete030 [ 1 0 0 -64 ] [ 0 0 -1 -32 ] 90 1 1
+( 48 -272 -16 ) ( 480 -272 -16 ) ( 48 176 -16 ) fcidade/PSX-Textures/A_classic/concrete-stone/Concrete030 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 48 176 0 ) ( 480 176 0 ) ( 48 -272 0 ) fcidade/PSX-Textures/A_classic/concrete-stone/Concrete030 [ -1 0 0 39.925583 ] [ 0 -1 0 -5.866287 ] 0 2.006221 1.2718227
+( 48 176 -16 ) ( 480 176 -16 ) ( 48 176 0 ) fcidade/PSX-Textures/A_classic/concrete-stone/Concrete030 [ -1 0 0 64 ] [ 0 0 -1 -32 ] 90 1 1
+( 496 176 0 ) ( 496 176 -16 ) ( 496 -272 0 ) fcidade/PSX-Textures/A_classic/concrete-stone/Concrete030 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
+}
+// brush 7
+{
+( -640 -480 -32 ) ( -640 480 -32 ) ( -640 -480 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -1.3113417024479546e-07 -0.9999999999999915 -16 ] [ 0 0.9999999999999915 -1.3113417024479546e-07 0 ] 0 1 1
+( -640 -480 0 ) ( 48 -480 0 ) ( -640 -480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.3113417024479546e-07 0 -0.9999999999999915 -16 ] [ -0.9999999999999915 0 -1.3113417024479546e-07 -32.000004 ] 90 1 1
+( -640 -480 -32 ) ( 48 -480 -32 ) ( -640 480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.3113417024479546e-07 -0.9999999999999915 0 0 ] [ 0.9999999999999915 -1.3113417024479546e-07 0 32 ] 270 1 1
+( -640 480 0 ) ( 48 480 0 ) ( -640 -480 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 64 ] [ 0 -1 0 -64 ] 0 1 1
+( -640 480 -32 ) ( 48 480 -32 ) ( -640 480 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.3113417024479546e-07 0 -0.9999999999999915 -16 ] [ 0.9999999999999915 0 -1.3113417024479546e-07 31.999998 ] 270 1 1
+( 48 -480 -32 ) ( 48 -480 0 ) ( 48 480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -1 0 -64 ] [ 0 0 -1 -32 ] 0 1 1
+}
+// brush 8
+{
+( 48 480 0 ) ( 48 176 0 ) ( 48 480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -1 0 -64 ] [ 0 0 -1 -32 ] 0 1 1
+( 480 176 0 ) ( 480 176 -32 ) ( 48 176 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 64 ] [ 0 0 -1 -32 ] 90 1 1
+( 48 480 -32 ) ( 48 176 -32 ) ( 480 480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.3113417024479546e-07 -0.9999999999999915 0 0 ] [ 0.9999999999999915 -1.3113417024479546e-07 0 32 ] 270 1 1
+( 480 480 0 ) ( 480 176 0 ) ( 48 480 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 64 ] [ 0 -1 0 -64 ] 0 1 1
+( 480 480 0 ) ( 48 480 0 ) ( 480 480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.3113417024479546e-07 0 -0.9999999999999915 -16 ] [ 0.9999999999999915 0 -1.3113417024479546e-07 31.999998 ] 270 1 1
+( 480 480 -32 ) ( 480 176 -32 ) ( 480 480 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 0 1 1
+}
+// brush 9
+{
+( 48 -480 -32 ) ( 48 -272 -32 ) ( 48 -480 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -1 0 -64 ] [ 0 0 -1 -32 ] 0 1 1
+( 480 -480 -32 ) ( 48 -480 -32 ) ( 480 -480 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.3113417024479546e-07 0 -0.9999999999999915 -16 ] [ -0.9999999999999915 0 -1.3113417024479546e-07 -32.000004 ] 90 1 1
+( 480 -480 -32 ) ( 480 -272 -32 ) ( 48 -480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.3113417024479546e-07 -0.9999999999999915 0 0 ] [ 0.9999999999999915 -1.3113417024479546e-07 0 32 ] 270 1 1
+( 48 -480 0 ) ( 48 -272 0 ) ( 480 -480 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 64 ] [ 0 -1 0 -64 ] 0 1 1
+( 48 -272 -32 ) ( 480 -272 -32 ) ( 48 -272 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -64 ] [ 0 0 -1 -32 ] 90 1 1
+( 480 -480 0 ) ( 480 -272 0 ) ( 480 -480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 0 1 1
+}
+// brush 10
+{
+( 48 176 -32 ) ( 48 176 -16 ) ( 48 -272 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -1 0 -64 ] [ 0 0 -1 -32 ] 0 1 1
+( 48 -272 -32 ) ( 48 -272 -16 ) ( 480 -272 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -64 ] [ 0 0 -1 -32 ] 90 1 1
+( 48 176 -32 ) ( 48 -272 -32 ) ( 480 176 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.3113417024479546e-07 -0.9999999999999915 0 0 ] [ 0.9999999999999915 -1.3113417024479546e-07 0 32 ] 270 1 1
+( 480 176 -16 ) ( 480 -272 -16 ) ( 48 176 -16 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 480 176 -32 ) ( 480 176 -16 ) ( 48 176 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 64 ] [ 0 0 -1 -32 ] 90 1 1
+( 480 -272 -32 ) ( 480 -272 -16 ) ( 480 176 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 0 1 1
+}
+// brush 11
+{
+( 512 480 0 ) ( 512 -480 0 ) ( 512 480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
+( 640 -480 -32 ) ( 512 -480 -32 ) ( 640 -480 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.3113417024479546e-07 0 -0.9999999999999915 -16 ] [ -0.9999999999999915 0 -1.3113417024479546e-07 -32.000004 ] 90 1 1
+( 640 480 -32 ) ( 512 480 -32 ) ( 640 -480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.3113417024479546e-07 -0.9999999999999915 0 0 ] [ 0.9999999999999915 -1.3113417024479546e-07 0 32 ] 270 1 1
+( 640 -480 0 ) ( 512 -480 0 ) ( 640 480 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 640 480 0 ) ( 512 480 0 ) ( 640 480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.3113417024479546e-07 0 -0.9999999999999915 -16 ] [ 0.9999999999999915 0 -1.3113417024479546e-07 31.999998 ] 270 1 1
+( 640 -480 0 ) ( 640 480 0 ) ( 640 -480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 1.3113417024479546e-07 -0.9999999999999915 -16 ] [ 0 -0.9999999999999915 -1.3113417024479546e-07 0 ] 270 1 1
+}
+// brush 12
+{
+( 480 64 -32 ) ( 480 64 -16 ) ( 480 -64 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
+( 480 -64 -32 ) ( 480 -64 -16 ) ( 512 -64 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 0 ] [ 0 0 -1 -16 ] 90 1 1
+( 480 64 -32 ) ( 480 -64 -32 ) ( 512 64 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.3113417024479546e-07 -0.9999999999999915 0 0 ] [ 0.9999999999999915 -1.3113417024479546e-07 0 32 ] 270 1 1
+( 480 64 -16 ) ( 512 64 -16 ) ( 480 -64 -16 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 512 64 -32 ) ( 512 64 -16 ) ( 480 64 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 0 ] [ 0 0 -1 -16 ] 90 1 1
+( 512 -64 -32 ) ( 512 -64 -16 ) ( 512 64 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
+}
+// brush 13
+{
+( 496 -64 0 ) ( 496 -480 0 ) ( 496 -64 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 1 0 64 ] [ 0 0 -1 -32 ] 0 1 1
+( 512 -480 -32 ) ( 496 -480 -32 ) ( 512 -480 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.3113417024479546e-07 0 -0.9999999999999915 -16 ] [ -0.9999999999999915 0 -1.3113417024479546e-07 -32.000004 ] 90 1 1
+( 512 -64 -32 ) ( 496 -64 -32 ) ( 512 -480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.3113417024479546e-07 -0.9999999999999915 0 0 ] [ 0.9999999999999915 -1.3113417024479546e-07 0 32 ] 270 1 1
+( 512 -480 0 ) ( 496 -480 0 ) ( 512 -64 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 64 ] [ 0 -1 0 -64 ] 180 1 1
+( 512 -64 0 ) ( 496 -64 0 ) ( 512 -64 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 32 ] [ 0 0 -1 -16 ] 90 1 1
+( 512 -480 0 ) ( 512 -64 0 ) ( 512 -480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
+}
+// brush 14
+{
+( 480 -480 -32 ) ( 480 -272 -32 ) ( 480 -480 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 0 1 1
+( 480 -480 0 ) ( 496 -480 0 ) ( 480 -480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1.3113417024479546e-07 0 -0.9999999999999915 -16 ] [ -0.9999999999999915 0 -1.3113417024479546e-07 -32.000004 ] 90 1 1
+( 496 -480 -32 ) ( 496 -272 -32 ) ( 480 -480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.3113417024479546e-07 -0.9999999999999915 0 0 ] [ 0.9999999999999915 -1.3113417024479546e-07 0 32 ] 270 1 1
+( 480 -480 0 ) ( 480 -272 0 ) ( 496 -480 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 64 ] [ 0 -1 0 -64 ] 180 1 1
+( 480 -272 0 ) ( 480 -272 -32 ) ( 496 -272 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -64 ] [ 0 0 -1 -32 ] 270 1 1
+( 496 -480 0 ) ( 496 -272 0 ) ( 496 -480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 1 0 64 ] [ 0 0 -1 -32 ] 0 1 1
+}
+// brush 15
+{
+( 480 -64 -32 ) ( 480 -64 -16 ) ( 480 -272 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 0 1 1
+( 480 -272 -32 ) ( 480 -272 -16 ) ( 496 -272 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 -64 ] [ 0 0 -1 -32 ] 270 1 1
+( 480 -64 -32 ) ( 480 -272 -32 ) ( 496 -64 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.3113417024479546e-07 -0.9999999999999915 0 0 ] [ 0.9999999999999915 -1.3113417024479546e-07 0 32 ] 270 1 1
+( 496 -272 -16 ) ( 480 -272 -16 ) ( 496 -64 -16 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 -32 ] [ 0 -1 0 0 ] 0 1 1
+( 496 -64 -32 ) ( 496 -64 -16 ) ( 480 -64 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 32 ] [ 0 0 -1 -16 ] 90 1 1
+( 496 -272 -32 ) ( 496 -272 -16 ) ( 496 -64 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 1 0 64 ] [ 0 0 -1 -32 ] 0 1 1
+}
+// brush 16
+{
+( 496 480 0 ) ( 496 64 0 ) ( 496 480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 1 0 64 ] [ 0 0 -1 -32 ] 0 1 1
+( 512 64 -32 ) ( 496 64 -32 ) ( 512 64 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 512 480 -32 ) ( 496 480 -32 ) ( 512 64 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.3113417024479546e-07 -0.9999999999999915 0 0 ] [ 0.9999999999999915 -1.3113417024479546e-07 0 32 ] 270 1 1
+( 512 64 0 ) ( 496 64 0 ) ( 512 480 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 64 ] [ 0 -1 0 -64 ] 180 1 1
+( 512 480 0 ) ( 496 480 0 ) ( 512 480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.3113417024479546e-07 0 -0.9999999999999915 -16 ] [ 0.9999999999999915 0 -1.3113417024479546e-07 31.999998 ] 270 1 1
+( 512 64 0 ) ( 512 480 0 ) ( 512 64 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
+}
+// brush 17
+{
+( 480 480 0 ) ( 480 176 0 ) ( 480 480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 0 1 1
+( 480 176 0 ) ( 496 176 0 ) ( 480 176 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 64 ] [ 0 0 -1 -32 ] 270 1 1
+( 480 480 -32 ) ( 480 176 -32 ) ( 496 480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.3113417024479546e-07 -0.9999999999999915 0 0 ] [ 0.9999999999999915 -1.3113417024479546e-07 0 32 ] 270 1 1
+( 496 480 0 ) ( 496 176 0 ) ( 480 480 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 64 ] [ 0 -1 0 -64 ] 180 1 1
+( 480 480 -32 ) ( 496 480 -32 ) ( 480 480 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.3113417024479546e-07 0 -0.9999999999999915 -16 ] [ 0.9999999999999915 0 -1.3113417024479546e-07 31.999998 ] 270 1 1
+( 496 480 -32 ) ( 496 176 -32 ) ( 496 480 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 1 0 64 ] [ 0 0 -1 -32 ] 0 1 1
+}
+// brush 18
+{
+( 480 176 -32 ) ( 480 176 -16 ) ( 480 64 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 0 1 1
+( 480 64 -32 ) ( 480 64 -16 ) ( 496 64 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 496 64 -32 ) ( 496 176 -32 ) ( 480 64 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1.3113417024479546e-07 -0.9999999999999915 0 0 ] [ 0.9999999999999915 -1.3113417024479546e-07 0 32 ] 270 1 1
+( 496 64 -16 ) ( 480 64 -16 ) ( 496 176 -16 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 -32 ] [ 0 -1 0 0 ] 0 1 1
+( 496 176 -32 ) ( 496 176 -16 ) ( 480 176 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 64 ] [ 0 0 -1 -32 ] 270 1 1
+( 496 64 -32 ) ( 496 64 -16 ) ( 496 176 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 1 0 64 ] [ 0 0 -1 -32 ] 0 1 1
+}
+// brush 19
+{
+( 496 80 0 ) ( 496 -64 0 ) ( 496 80 -16 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 1 0 64 ] [ 0 0 -1 -32 ] 0 1 1
+( 512 -64 -16 ) ( 496 -64 -16 ) ( 512 -64 0 ) fcidade/PSX-Textures/A_classic/concrete-stone/Concrete030 [ -4.371139006309477e-08 0 -0.999999999999999 0 ] [ -0.999999999999999 0 4.371139006309477e-08 0 ] 90 1 1
+( 512 80 -16 ) ( 496 80 -16 ) ( 512 -64 -16 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 -32 ] [ 0 -1 0 0 ] 0 1 1
+( 512 -64 0 ) ( 496 -64 0 ) ( 512 80 0 ) fcidade/PSX-Textures/A_classic/concrete-stone/Concrete030 [ 0.9999999999999961 -8.742278000372473e-08 0 39.925583 ] [ 8.742278000372473e-08 0.9999999999999961 -0 -5.866287 ] 0 2.006221 1.2718227
+( 512 64 0 ) ( 496 64 0 ) ( 512 64 -16 ) fcidade/PSX-Textures/A_classic/concrete-stone/Concrete030 [ 4.371139006309477e-08 0 -0.999999999999999 0 ] [ 0.999999999999999 0 4.371139006309477e-08 0 ] 0 1 1
+( 512 -64 0 ) ( 512 80 0 ) ( 512 -64 -16 ) fcidade/PSX-Textures/A_classic/concrete-stone/Concrete030 [ 0 -4.371139006309477e-08 -0.999999999999999 0 ] [ 0 -0.999999999999999 4.371139006309477e-08 0 ] 90 1 1
+}
+// brush 20
+{
+( 48 -272 88 ) ( 48 -271 88 ) ( 48 -272 89 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/wood-extra/WoodSiding006" [ 0 -1 0 0 ] [ 0 0 -1 -8 ] 180 1 1
+( 448 -272 88 ) ( 448 -272 89 ) ( 449 -272 88 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/wood-extra/WoodSiding006" [ 1 0 0 0 ] [ 0 0 -1 -8 ] 0 1 1
+( 448 -272 88 ) ( 449 -272 88 ) ( 448 -271 88 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/wood-extra/WoodSiding006" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 496 -8 96 ) ( 496 0 96 ) ( 624 0 96 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/wood-extra/WoodSiding006" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 496 176 104 ) ( 497 176 104 ) ( 496 176 105 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/wood-extra/WoodSiding006" [ -1 0 0 0 ] [ 0 0 -1 -8 ] 180 1 1
+( 496 -240 104 ) ( 496 -240 105 ) ( 496 -239 104 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/wood-extra/WoodSiding006" [ 0 1 0 0 ] [ 0 0 -1 -8 ] 0 1 1
+}
+// brush 21
+{
+( 48 -272 88 ) ( 48 -271 88 ) ( 48 -272 89 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks004" [ 0 -1 0 0 ] [ 0 0 -1 -8 ] 180 1 1
+( 448 -272 88 ) ( 448 -272 89 ) ( 449 -272 88 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks004" [ 1 0 0 0 ] [ 0 0 -1 -8 ] 0 1 1
+( 496 -8 96 ) ( 624 0 96 ) ( 496 0 96 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks004" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 496 -240 104 ) ( 496 -239 104 ) ( 497 -240 104 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks004" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 496 176 104 ) ( 497 176 104 ) ( 496 176 105 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks004" [ -1 0 0 0 ] [ 0 0 -1 -8 ] 180 1 1
+( 496 -240 104 ) ( 496 -240 105 ) ( 496 -239 104 ) "fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks004" [ 0 1 0 0 ] [ 0 0 -1 -8 ] 0 1 1
+}
+// brush 22
+{
+( 512 -68 0 ) ( 512 -67 0 ) ( 512 -68 1 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 512 -76 0 ) ( 512 -76 1 ) ( 513 -76 0 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 512 -68 0 ) ( 513 -68 0 ) ( 512 -67 0 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 516 76 104 ) ( 516 77 104 ) ( 517 76 104 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 516 76 4 ) ( 517 76 4 ) ( 516 76 5 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 516 76 4 ) ( 516 76 5 ) ( 516 77 4 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 23
+{
+( 516 -56 92 ) ( 516 -55 92 ) ( 516 -56 93 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 516 -56 92 ) ( 516 -56 93 ) ( 517 -56 92 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 516 -56 92 ) ( 517 -56 92 ) ( 516 -55 92 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 528 -40 96 ) ( 528 -39 96 ) ( 529 -40 96 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 528 -40 96 ) ( 529 -40 96 ) ( 528 -40 97 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 524 -40 96 ) ( 524 -40 97 ) ( 524 -39 96 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 24
+{
+( 516 40 92 ) ( 516 41 92 ) ( 516 40 93 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 0 -1 0 96 ] [ 0 0 -1 0 ] 0 1 1
+( 516 40 92 ) ( 516 40 93 ) ( 517 40 92 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 516 40 92 ) ( 517 40 92 ) ( 516 41 92 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ -1 0 0 0 ] [ 0 -1 0 96 ] 0 1 1
+( 528 56 96 ) ( 528 57 96 ) ( 529 56 96 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 1 0 0 0 ] [ 0 -1 0 96 ] 0 1 1
+( 528 56 96 ) ( 529 56 96 ) ( 528 56 97 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 524 56 96 ) ( 524 56 97 ) ( 524 57 96 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 0 1 0 -96 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 25
+{
+( 520 -52 88 ) ( 520 -51 88 ) ( 520 -52 89 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 520 -52 88 ) ( 520 -52 89 ) ( 521 -52 88 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 524 -50 84 ) ( 524 -52 86 ) ( 652 -52 86 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ -1 0 0 0 ] [ 0 -0.7071067811865476 0.7071067811865476 0 ] 0 1 1
+( 524 -52 90 ) ( 524 -50 92 ) ( 652 -50 92 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 1 0 0 0 ] [ 0 -0.7071067811865476 -0.7071067811865476 0 ] 0 1 1
+( 520 -52 84 ) ( 521 -52 84 ) ( 520 -51 84 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 524 -44 92 ) ( 524 -43 92 ) ( 525 -44 92 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 524 -44 86 ) ( 524 -46 84 ) ( 652 -46 84 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ -1 0 0 0 ] [ 0 -0.7071067811865476 -0.7071067811865476 0 ] 270 1 1
+( 524 -46 92 ) ( 524 -44 90 ) ( 652 -44 90 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 1 0 0 0 ] [ 0 -0.7071067811865476 0.7071067811865476 0 ] 0 1 1
+( 524 -44 92 ) ( 525 -44 92 ) ( 524 -44 93 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 524 -44 92 ) ( 524 -44 93 ) ( 524 -43 92 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 26
+{
+( 520 44 88 ) ( 520 45 88 ) ( 520 44 89 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 0 -1 0 96 ] [ 0 0 -1 0 ] 0 1 1
+( 520 44 88 ) ( 520 44 89 ) ( 521 44 88 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 524 46 84 ) ( 524 44 86 ) ( 652 44 86 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ -1 0 0 0 ] [ 0 -0.7071067811865476 0.7071067811865476 67.88225 ] 0 1 1
+( 524 44 90 ) ( 524 46 92 ) ( 652 46 92 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 1 0 0 0 ] [ 0 -0.7071067811865476 -0.7071067811865476 67.88225 ] 0 1 1
+( 520 44 84 ) ( 521 44 84 ) ( 520 45 84 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ -1 0 0 0 ] [ 0 -1 0 96 ] 270 1 1
+( 524 52 92 ) ( 524 53 92 ) ( 525 52 92 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 1 0 0 0 ] [ 0 -1 0 96 ] 0 1 1
+( 524 52 86 ) ( 524 50 84 ) ( 652 50 84 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ -1 0 0 0 ] [ 0 -0.7071067811865476 -0.7071067811865476 67.88225 ] 270 1 1
+( 524 50 92 ) ( 524 52 90 ) ( 652 52 90 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 1 0 0 0 ] [ 0 -0.7071067811865476 0.7071067811865476 67.88225 ] 0 1 1
+( 524 52 92 ) ( 525 52 92 ) ( 524 52 93 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 524 52 92 ) ( 524 52 93 ) ( 524 53 92 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 0 1 0 -96 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 27
+{
+( 524 47 92 ) ( 524 48 92 ) ( 524 47 93 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 0 -1 0 1 ] [ 0 0 -1 0 ] 270 1 1
+( 524 47 92 ) ( 524 47 93 ) ( 525 47 92 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 524 47 87 ) ( 525 47 87 ) ( 524 48 87 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ -1 0 0 0 ] [ 0 -1 0 1 ] 180 1 1
+( 526 49 94 ) ( 526 50 94 ) ( 527 49 94 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 1 0 0 0 ] [ 0 -1 0 1 ] 270 1 1
+( 526 49 94 ) ( 527 49 94 ) ( 526 49 95 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 526 49 94 ) ( 526 49 95 ) ( 526 50 94 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 0 1 0 -1 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 28
+{
+( 524 -49 92 ) ( 524 -48 92 ) ( 524 -49 93 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 0 -1 0 -95 ] [ 0 0 -1 0 ] 270 1 1
+( 524 -49 92 ) ( 524 -49 93 ) ( 525 -49 92 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 524 -49 87 ) ( 525 -49 87 ) ( 524 -48 87 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ -1 0 0 0 ] [ 0 -1 0 -95 ] 180 1 1
+( 526 -47 94 ) ( 526 -46 94 ) ( 527 -47 94 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 1 0 0 0 ] [ 0 -1 0 -95 ] 270 1 1
+( 526 -47 94 ) ( 527 -47 94 ) ( 526 -47 95 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 526 -47 94 ) ( 526 -47 95 ) ( 526 -46 94 ) fcidade/PSX-Textures/C_soft/metal/Metal011 [ 0 1 0 95 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 29
+{
+( 528 64 112 ) ( 528 65 112 ) ( 528 64 113 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ -1.0718754395722282e-15 0 1 32 ] [ 0 -1 0 0 ] 0 1 1
+( 532 -240 96 ) ( 531 -240 96 ) ( 532 -240 97 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ -1.0718754395722282e-15 0 1 32 ] [ 1 0 1.0718754395722282e-15 -4 ] 0 1 1
+( 532 -16 80 ) ( 532 -15 80 ) ( 531 -16 80 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ 0 -1 0 0 ] [ 1 0 1.0718754395722282e-15 -4 ] 270 1 1
+( 528 64 88 ) ( 527 64 88 ) ( 528 65 88 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ 0 1 0 0 ] [ 1 0 1.0718754395722282e-15 -4 ] 270 1 1
+( 528 88 112 ) ( 528 88 113 ) ( 527 88 112 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ 1.0718754395722282e-15 0 -1 -32 ] [ 1 0 1.0718754395722282e-15 -4 ] 270 1 1
+( 532 -16 96 ) ( 532 -16 97 ) ( 532 -15 96 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ 1.0718754395722282e-15 0 -1 -32 ] [ 0 -1 0 0 ] 0 1 1
+}
+// brush 30
+{
+( 516 72 80 ) ( 516 73 80 ) ( 516 72 81 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 516 -240 80 ) ( 516 -240 81 ) ( 517 -240 80 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 516 72 80 ) ( 517 72 80 ) ( 516 73 80 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 528 80 84 ) ( 528 81 84 ) ( 529 80 84 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 528 88 84 ) ( 529 88 84 ) ( 528 88 85 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 528 80 84 ) ( 528 80 85 ) ( 528 81 84 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 31
+{
+( 512 76 80 ) ( 512 77 80 ) ( 512 76 81 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 512 76 80 ) ( 512 76 81 ) ( 513 76 80 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 512 76 80 ) ( 513 76 80 ) ( 512 77 80 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 516 88 84 ) ( 516 89 84 ) ( 517 88 84 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 516 88 84 ) ( 517 88 84 ) ( 516 88 85 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 516 88 84 ) ( 516 88 85 ) ( 516 89 84 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 32
+{
+( 512 -240 80 ) ( 512 -239 80 ) ( 512 -240 81 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 512 -240 80 ) ( 512 -240 81 ) ( 513 -240 80 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 512 -240 80 ) ( 513 -240 80 ) ( 512 -239 80 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 516 -228 84 ) ( 516 -227 84 ) ( 517 -228 84 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 516 -228 84 ) ( 517 -228 84 ) ( 516 -228 85 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 516 -228 84 ) ( 516 -228 85 ) ( 516 -227 84 ) fcidade/PSX-Textures/C_soft/metal/Metal038 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 33
+{
+( 160 192 512 ) ( 160 176 512 ) ( 160 192 0 ) PSX-Horror-Textures/128/brick_red_128 [ 0 1 0 -24 ] [ 0 0 -1 0 ] 90 1 1
+( 496 176 0 ) ( 160 176 0 ) ( 496 176 512 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 64 ] [ 0 0 -1 -16 ] 180 1 1
+( 496 192 0 ) ( 160 192 0 ) ( 496 176 0 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 64 ] [ 0 -1 0 -64 ] 0 1 1
+( 496 176 512 ) ( 160 176 512 ) ( 496 192 512 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 -64 ] [ 0 -1 0 -64 ] 0 1 1
+( 496 192 512 ) ( 160 192 512 ) ( 496 192 0 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 64 ] [ 0 0 -1 -16 ] 270 1 1
+( 496 176 512 ) ( 496 192 512 ) ( 496 176 0 ) PSX-Horror-Textures/128/brick_red_128 [ 0 1 0 64 ] [ 0 0 -1 -16 ] 270 1 1
+}
+// brush 34
+{
+( 48 176 0 ) ( 48 192 0 ) ( 48 176 512 ) PSX-Horror-Textures/128/brick_red_128 [ 0 -1 0 -64 ] [ 0 0 -1 -16 ] 90 1 1
+( 48 176 512 ) ( 112 176 512 ) ( 48 176 0 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 64 ] [ 0 0 -1 -16 ] 180 1 1
+( 48 176 0 ) ( 112 176 0 ) ( 48 192 0 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 64 ] [ 0 -1 0 -64 ] 0 1 1
+( 48 192 512 ) ( 112 192 512 ) ( 48 176 512 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 -64 ] [ 0 -1 0 -64 ] 0 1 1
+( 48 192 0 ) ( 112 192 0 ) ( 48 192 512 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 64 ] [ 0 0 -1 -16 ] 270 1 1
+( 112 176 0 ) ( 112 176 512 ) ( 112 192 0 ) PSX-Horror-Textures/128/brick_red_128 [ 0 -1 0 24 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 35
+{
+( 112 176 512 ) ( 112 176 168 ) ( 112 192 512 ) PSX-Horror-Textures/128/brick_red_128 [ 0 -1 0 24 ] [ 0 0 -1 0 ] 90 1 1
+( 160 176 512 ) ( 160 176 168 ) ( 112 176 512 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 64 ] [ 0 0 -1 -16 ] 180 1 1
+( 160 176 168 ) ( 160 192 168 ) ( 112 176 168 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 0 ] [ 0 -1 0 24 ] 0 1 1
+( 160 176 512 ) ( 112 176 512 ) ( 160 192 512 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 -64 ] [ 0 -1 0 -64 ] 0 1 1
+( 112 192 512 ) ( 112 192 168 ) ( 160 192 512 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 64 ] [ 0 0 -1 -16 ] 270 1 1
+( 160 192 512 ) ( 160 192 168 ) ( 160 176 512 ) PSX-Horror-Textures/128/brick_red_128 [ 0 1 0 -24 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 36
+{
+( 112 192 0 ) ( 112 192 104 ) ( 112 176 0 ) PSX-Horror-Textures/128/brick_red_128 [ 0 -1 0 24 ] [ 0 0 -1 0 ] 90 1 1
+( 112 176 0 ) ( 112 176 104 ) ( 160 176 0 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 64 ] [ 0 0 -1 -16 ] 180 1 1
+( 160 192 0 ) ( 112 192 0 ) ( 160 176 0 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 64 ] [ 0 -1 0 -64 ] 0 1 1
+( 112 192 104 ) ( 160 192 104 ) ( 112 176 104 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 0 ] [ 0 -1 0 24 ] 90 1 1
+( 160 192 0 ) ( 160 192 104 ) ( 112 192 0 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 64 ] [ 0 0 -1 -16 ] 270 1 1
+( 160 176 0 ) ( 160 176 104 ) ( 160 192 0 ) PSX-Horror-Textures/128/brick_red_128 [ 0 1 0 -24 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 37
+{
+( 152 184 104 ) ( 152 185 104 ) ( 152 184 105 ) PSX-Horror-Textures/128/brick_red_128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 152 184 104 ) ( 152 184 105 ) ( 153 184 104 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 152 184 104 ) ( 153 184 104 ) ( 152 185 104 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 160 192 168 ) ( 160 193 168 ) ( 161 192 168 ) PSX-Horror-Textures/128/brick_red_128 [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 160 192 168 ) ( 161 192 168 ) ( 160 192 169 ) PSX-Horror-Textures/128/brick_red_128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 160 192 168 ) ( 160 192 169 ) ( 160 193 168 ) PSX-Horror-Textures/128/brick_red_128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+}

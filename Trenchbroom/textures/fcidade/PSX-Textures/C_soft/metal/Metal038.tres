@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d2k0l37hfx3es"]
+
+[ext_resource type="Texture2D" uid="uid://nq7qaq6rbfn7" path="res://Trenchbroom/textures/fcidade/PSX-Textures/C_soft/metal/Metal038.png" id="1_j1blx"]
+
+[resource]
+albedo_texture = ExtResource("1_j1blx")
+metallic_specular = 0.0
+texture_filter = 2

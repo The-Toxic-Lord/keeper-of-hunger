@@ -15,6 +15,22 @@ enum Size { MICRO, SMALL, MEDIUM, BIG }
 var item_node : Item_scene
 var item_slot : Item_slot
 
-var charge : float
-var rate : float
+var charge : float = -1.0
+var rate : float = -1.0
 var loaded := false
+
+func get_description() -> String:
+	var st : String = ""
+	match name:
+		"Flashlight":
+			st = "Charge left : " + str(snappedi(charge, 1)) + "%"
+		"Camera":
+			st = "Charges left : " + str(snappedi(charge, 1))
+		"Hunter's rifle":
+			st = "Bullets left : " + str(snappedi(charge, 1))
+	return st
+
+
+
+
+#

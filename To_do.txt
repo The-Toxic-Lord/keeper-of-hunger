@@ -2,27 +2,24 @@
 крось на трупы можно добавить шейдером с зависимьстью от положения вертекса
 
 Critical:
-	Time/weather change
-	
-	Pickup models:
-		Heat packs
-		Food
 	
 	Houses:
-		+- Guard house
-		+- Hunter's house
+		+- Hunter's house:
+			note with hint to safe
+			safe and bullets
 		+- Ded house
-		- Watcher house
-		+- Transformer (connectors)
+		+- Watcher house:
+			keypad sfx
+			note with password to safe
 	
-	Item spawn locations
+	enemy light detect
+	
+	footsteps sfx
+	drone ambient
 	
 	\\\\
 	
 	labirynth
-	
-	Map generator:
-		generation algorithm
 	
 	Coprpses models
 	Sfx:
@@ -33,7 +30,10 @@ Critical:
 		- switch flicked
 		- enemy attack
 	Enemy model animations
+	battle plot
 
+Pickup models:
+	Food
 
 Char model
 

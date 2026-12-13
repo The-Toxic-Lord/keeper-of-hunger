@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Fence_data" format=3 uid="uid://c76vw2f1120lk"]
+
+[ext_resource type="ArrayMesh" uid="uid://c23358r32uba3" path="res://Trenchbroom/models/fence_watcher.tres" id="1_ukx72"]
+[ext_resource type="Script" uid="uid://deb4ic046yony" path="res://Map_manager/Fence_generator/Fence_data.gd" id="2_6eisj"]
+
+[resource]
+script = ExtResource("2_6eisj")
+mesh = ExtResource("1_ukx72")
+mesh_collision = Vector3(2, 4, 0.25)
+plot_size = Vector2(30, 38)
+plot_offset = Vector2(0, -1)
+gates_pos = Array[Vector3]([Vector3(0, 0, 17.776316)])
+gates_size = Array[Vector3]([Vector3(1, 1, 1)])
+gates_q = Array[Quaternion]([Quaternion(-0.37602395, -0.10878498, -0.044505093, 0.9191252)])

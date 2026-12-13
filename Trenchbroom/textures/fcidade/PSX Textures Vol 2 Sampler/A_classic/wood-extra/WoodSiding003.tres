@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://hgtdbfskq8ge"]
+
+[ext_resource type="Texture2D" uid="uid://bwwavpr714lea" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/A_classic/wood-extra/WoodSiding003.png" id="1_e1x6c"]
+
+[resource]
+albedo_texture = ExtResource("1_e1x6c")
+metallic_specular = 0.0
+texture_filter = 2

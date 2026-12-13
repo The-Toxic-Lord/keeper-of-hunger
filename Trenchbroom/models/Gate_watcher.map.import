@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://b4it2h7tr4msf"
+path="res://.godot/imported/Gate_watcher.map-885e14949fdd7bd0f367b3c4f37a286d.tres"
+
+[deps]
+
+source_file="res://Trenchbroom/models/Gate_watcher.map"
+dest_files=["res://.godot/imported/Gate_watcher.map-885e14949fdd7bd0f367b3c4f37a286d.tres"]
+
+[params]
+

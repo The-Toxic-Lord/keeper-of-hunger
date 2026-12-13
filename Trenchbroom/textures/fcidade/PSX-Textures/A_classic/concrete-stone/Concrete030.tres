@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://qbt3pacuof4h"]
+
+[ext_resource type="Texture2D" uid="uid://c2bgykt1l35s4" path="res://Trenchbroom/textures/fcidade/PSX-Textures/A_classic/concrete-stone/Concrete030.png" id="1_8uuc2"]
+
+[resource]
+albedo_texture = ExtResource("1_8uuc2")
+metallic_specular = 0.0
+texture_filter = 2

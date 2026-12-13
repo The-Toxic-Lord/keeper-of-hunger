@@ -7,8 +7,3 @@
 script = ExtResource("2_v66a3")
 mesh = ExtResource("1_2r666")
 mesh_collision = Vector3(2, 2, 0.03)
-plot_size = Vector2(30, 38)
-plot_offset = Vector2(0, -1)
-gates_pos = Array[Vector3]([Vector3(0, 0, 18), Vector3(15, 0, -3)])
-gates_size = Array[Vector3]([Vector3(1.8, 1, 0.5), Vector3(1.8, 1, 0.5)])
-gates_q = Array[Quaternion]([Quaternion(0, 0, 0, 1), Quaternion(0, 0.70710677, 0, 0.70710677)])

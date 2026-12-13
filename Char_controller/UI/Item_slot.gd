@@ -111,7 +111,13 @@ func cycle_through():
 	texture_rect.texture = item_data.back().icon
 
 
+func _on_mouse_entered() -> void:
+	if item_data.is_empty():
+		return
+	ObjectLink.info_panel.update(item_data.back())
 
+func _on_mouse_exited() -> void:
+	ObjectLink.info_panel.hide()
 
 
 #

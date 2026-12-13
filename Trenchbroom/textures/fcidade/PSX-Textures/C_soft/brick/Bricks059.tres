@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cggr6f5vat3rp"]
+
+[ext_resource type="Texture2D" uid="uid://b2f4h3amwkfx8" path="res://Trenchbroom/textures/fcidade/PSX-Textures/C_soft/brick/Bricks059.png" id="1_1vau0"]
+
+[resource]
+albedo_texture = ExtResource("1_1vau0")
+metallic_specular = 0.0
+texture_filter = 2

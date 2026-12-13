@@ -1,0 +1,18 @@
+[gd_resource type="ArrayMesh" format=4 uid="uid://c23358r32uba3"]
+
+[ext_resource type="Material" uid="uid://w4prbcelxx6" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Tiny Texture Pack 2 - 128x128/128x128/Wood/Wood_11-128x128.tres" id="1_7r6oa"]
+
+[resource]
+_surfaces = [{
+"aabb": AABB(-1, 0, -0.25, 2, 4, 0.25),
+"attribute_data": PackedByteArray("AACAvgAAkL8AAIA+AACQvwAAgD4AAAC+AACAvgAAAL4yMY0jAAAAvgAAgL0AAAC+AACAvQAAkL8yMY0jAACQvwAAgD4yMY0jAACAvjIxjaMAAIC+AACAvQAAgD4AAIC9AACAvjIxjSMAAIC+AACAvQAAgD4AAIC9AACAPjIxjaMyMY0jAACQvwAAgD0AAJC/AACAPQAAAL4yMY0jAAAAvgAAgD4AAAC+AACAvgAAAL4AAIC+AACQvwAAgD4AAJC/"),
+"format": 34359742487,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8AEAARABIAEAASABMAFAAVABYAFAAWABcA"),
+"material": ExtResource("1_7r6oa"),
+"name": "screamingbrainstudios/SBS - Tiny Texture Pack 2 - 128x128/128x128/Wood/Wood_11-128x128",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AACAPwAAgEAAAIC+AACAvwAAgEAAAIC+AACAvwAAAAAAAIC+AACAPwAAAAAAAIC+AACAvwAAAAAAAAAAAACAvwAAAAAAAIC+AACAvwAAgEAAAIC+AACAvwAAgEAAAAAAAACAvwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAIC+AACAvwAAAAAAAIC+AACAvwAAgEAAAAAAAACAvwAAgEAAAIC+AACAPwAAgEAAAIC+AACAPwAAgEAAAAAAAACAPwAAgEAAAAAAAACAPwAAgEAAAIC+AACAPwAAAAAAAIC+AACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAgEAAAAAAAACAPwAAgEAAAAAA/////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//3///////7//f///////v/9///////+//3///////7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+/")
+}]

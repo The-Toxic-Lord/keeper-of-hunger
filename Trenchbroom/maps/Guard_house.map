@@ -8,630 +8,630 @@
 "_tb_mod" "Trenchbroom"
 // brush 0
 {
-( -608 352 -16 ) ( -608 353 -16 ) ( -608 352 -15 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
-( 544 -480 -16 ) ( 544 -480 -15 ) ( 545 -480 -16 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( 544 352 -16 ) ( 545 352 -16 ) ( 544 353 -16 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
-( 672 480 16 ) ( 672 481 16 ) ( 673 480 16 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
-( 672 480 16 ) ( 673 480 16 ) ( 672 480 17 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
-( 672 480 16 ) ( 672 480 17 ) ( 672 481 16 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( -640 352 -32 ) ( -640 353 -32 ) ( -640 352 -31 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 0 1 1
+( 512 -480 -32 ) ( 512 -480 -31 ) ( 513 -480 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 32 ] [ 0 0 -1 -16 ] 90 1 1
+( 512 352 -32 ) ( 513 352 -32 ) ( 512 353 -32 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 -32 ] [ 0 -1 0 0 ] 270 1 1
+( 640 480 0 ) ( 640 481 0 ) ( 641 480 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 1 0 0 32 ] [ 0 -1 0 0 ] 270 1 1
+( 640 480 0 ) ( 641 480 0 ) ( 640 480 1 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 270 1 1
+( 640 480 0 ) ( 640 480 1 ) ( 640 481 0 ) "screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128" [ 0 1 0 0 ] [ 0 0 -1 -16 ] 270 1 1
 }
 // brush 1
 {
-( -64 -320 16 ) ( -64 -319 16 ) ( -64 -320 17 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 3 - 128x128/128x128/Concrete/PTP-Concrete_05-128x128" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( -64 -264 16 ) ( -64 -264 17 ) ( -63 -264 16 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 3 - 128x128/128x128/Concrete/PTP-Concrete_05-128x128" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
-( -64 -320 16 ) ( -63 -320 16 ) ( -64 -319 16 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 3 - 128x128/128x128/Concrete/PTP-Concrete_05-128x128" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 448 -64 48 ) ( 448 -63 48 ) ( 449 -64 48 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 3 - 128x128/128x128/Concrete/PTP-Concrete_05-128x128" [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
-( 448 -64 32 ) ( 449 -64 32 ) ( 448 -64 33 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 3 - 128x128/128x128/Concrete/PTP-Concrete_05-128x128" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 448 -64 32 ) ( 448 -64 33 ) ( 448 -63 32 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 3 - 128x128/128x128/Concrete/PTP-Concrete_05-128x128" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -96 -320 0 ) ( -96 -319 0 ) ( -96 -320 1 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 3 - 128x128/128x128/Concrete/PTP-Concrete_05-128x128" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( -96 -264 0 ) ( -96 -264 1 ) ( -95 -264 0 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 3 - 128x128/128x128/Concrete/PTP-Concrete_05-128x128" [ 1 0 0 32 ] [ 0 0 -1 -16 ] 0 1 1
+( -96 -320 0 ) ( -95 -320 0 ) ( -96 -319 0 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 3 - 128x128/128x128/Concrete/PTP-Concrete_05-128x128" [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 416 -64 32 ) ( 416 -63 32 ) ( 417 -64 32 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 3 - 128x128/128x128/Concrete/PTP-Concrete_05-128x128" [ 1 0 0 32 ] [ 0 -1 0 0 ] 90 1 1
+( 416 -64 16 ) ( 417 -64 16 ) ( 416 -64 17 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 3 - 128x128/128x128/Concrete/PTP-Concrete_05-128x128" [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 416 -64 16 ) ( 416 -64 17 ) ( 416 -63 16 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 3 - 128x128/128x128/Concrete/PTP-Concrete_05-128x128" [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 2
 {
-( 440 80 16 ) ( 440 81 16 ) ( 440 80 17 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 -1 0 48 ] [ 0 0 -1 0 ] 180 1 1
-( 304 184 16 ) ( 304 184 17 ) ( 305 184 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 -16 ] [ 0 0 -1 0 ] 180 1 1
-( 304 80 16 ) ( 305 80 16 ) ( 304 81 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 16 ] [ 0 -1 0 48 ] 0 1 1
-( 448 192 112 ) ( 448 193 112 ) ( 449 192 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 -16 ] [ 0 -1 0 48 ] 180 1 1
-( 448 192 32 ) ( 449 192 32 ) ( 448 192 33 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 16 ] [ 0 0 -1 0 ] 0 1 1
-( 448 192 32 ) ( 448 192 33 ) ( 448 193 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 1 0 -48 ] [ 0 0 -1 0 ] 0 1 1
+( 408 80 0 ) ( 408 81 0 ) ( 408 80 1 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 -1 0 48 ] [ 0 0 -1 -16 ] 0 1 1
+( 272 184 0 ) ( 272 184 1 ) ( 273 184 0 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 16 ] [ 0 0 -1 -16 ] 0 1 1
+( 272 80 0 ) ( 273 80 0 ) ( 272 81 0 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 -16 ] [ 0 -1 0 48 ] 180 1 1
+( 416 192 96 ) ( 416 193 96 ) ( 417 192 96 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 16 ] [ 0 -1 0 48 ] 0 1 1
+( 416 192 16 ) ( 417 192 16 ) ( 416 192 17 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 -16 ] [ 0 0 -1 -16 ] 180 1 1
+( 416 192 16 ) ( 416 192 17 ) ( 416 193 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 1 0 -48 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 3
 {
-( -64 80 16 ) ( -64 81 16 ) ( -64 80 17 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 -1 0 48 ] [ 0 0 -1 0 ] 180 1 1
-( -192 184 16 ) ( -192 184 17 ) ( -191 184 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 96 ] [ 0 0 -1 0 ] 90 1 1
-( -192 80 16 ) ( -191 80 16 ) ( -192 81 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 -96 ] [ 0 -1 0 48 ] 270 1 1
-( -48 192 112 ) ( -48 193 112 ) ( -47 192 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 96 ] [ 0 -1 0 48 ] 90 1 1
-( -48 192 32 ) ( -47 192 32 ) ( -48 192 33 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 -96 ] [ 0 0 -1 0 ] 270 1 1
-( -56 192 32 ) ( -56 192 33 ) ( -56 193 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 1 0 -48 ] [ 0 0 -1 0 ] 180 1 1
+( -96 80 0 ) ( -96 81 0 ) ( -96 80 1 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 -1 0 48 ] [ 0 0 -1 -16 ] 0 1 1
+( -224 184 0 ) ( -224 184 1 ) ( -223 184 0 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 0 ] [ 0 0 -1 -16 ] 270 1 1
+( -224 80 0 ) ( -223 80 0 ) ( -224 81 0 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 0 ] [ 0 -1 0 48 ] 90 1 1
+( -80 192 96 ) ( -80 193 96 ) ( -79 192 96 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 0 ] [ 0 -1 0 48 ] 270 1 1
+( -80 192 16 ) ( -79 192 16 ) ( -80 192 17 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 0 ] [ 0 0 -1 -16 ] 90 1 1
+( -88 192 16 ) ( -88 192 17 ) ( -88 193 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 1 0 -48 ] [ 0 0 -1 -16 ] 0 1 1
 }
 // brush 4
 {
-( -56 184 32 ) ( -56 185 32 ) ( -56 184 33 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( -56 184 32 ) ( -56 184 33 ) ( -55 184 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( -56 184 32 ) ( -55 184 32 ) ( -56 185 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 88 192 40 ) ( 88 193 40 ) ( 89 192 40 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 88 192 40 ) ( 89 192 40 ) ( 88 192 41 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 440 192 40 ) ( 440 192 41 ) ( 440 193 40 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( -88 184 16 ) ( -88 185 16 ) ( -88 184 17 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( -88 184 16 ) ( -88 184 17 ) ( -87 184 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( -88 184 16 ) ( -87 184 16 ) ( -88 185 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 56 192 24 ) ( 56 193 24 ) ( 57 192 24 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 32 ] [ 0 -1 0 0 ] 180 1 1
+( 56 192 24 ) ( 57 192 24 ) ( 56 192 25 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 408 192 24 ) ( 408 192 25 ) ( 408 193 24 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 0 1 1
 }
 // brush 5
 {
-( 0 160 40 ) ( 0 161 40 ) ( 0 160 41 ) "screamingbrainstudios/SBS - Base Materials Pack 128x128/Base Materials 128x128/Wood/Mat_Wood_Brown_03-128x128" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( -56 160 40 ) ( -56 160 41 ) ( -55 160 40 ) "screamingbrainstudios/SBS - Base Materials Pack 128x128/Base Materials 128x128/Wood/Mat_Wood_Brown_03-128x128" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( -56 160 40 ) ( -55 160 40 ) ( -56 161 40 ) "screamingbrainstudios/SBS - Base Materials Pack 128x128/Base Materials 128x128/Wood/Mat_Wood_Brown_03-128x128" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( -24 192 48 ) ( -24 193 48 ) ( -23 192 48 ) "screamingbrainstudios/SBS - Base Materials Pack 128x128/Base Materials 128x128/Wood/Mat_Wood_Brown_03-128x128" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( -24 192 48 ) ( -23 192 48 ) ( -24 192 49 ) "screamingbrainstudios/SBS - Base Materials Pack 128x128/Base Materials 128x128/Wood/Mat_Wood_Brown_03-128x128" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 384 192 48 ) ( 384 192 49 ) ( 384 193 48 ) "screamingbrainstudios/SBS - Base Materials Pack 128x128/Base Materials 128x128/Wood/Mat_Wood_Brown_03-128x128" [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( -32 160 24 ) ( -32 161 24 ) ( -32 160 25 ) "screamingbrainstudios/SBS - Base Materials Pack 128x128/Base Materials 128x128/Wood/Mat_Wood_Brown_03-128x128" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
+( -88 160 24 ) ( -88 160 25 ) ( -87 160 24 ) "screamingbrainstudios/SBS - Base Materials Pack 128x128/Base Materials 128x128/Wood/Mat_Wood_Brown_03-128x128" [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( -88 160 24 ) ( -87 160 24 ) ( -88 161 24 ) "screamingbrainstudios/SBS - Base Materials Pack 128x128/Base Materials 128x128/Wood/Mat_Wood_Brown_03-128x128" [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( -56 192 32 ) ( -56 193 32 ) ( -55 192 32 ) "screamingbrainstudios/SBS - Base Materials Pack 128x128/Base Materials 128x128/Wood/Mat_Wood_Brown_03-128x128" [ 1 0 0 32 ] [ 0 -1 0 0 ] 180 1 1
+( -56 192 32 ) ( -55 192 32 ) ( -56 192 33 ) "screamingbrainstudios/SBS - Base Materials Pack 128x128/Base Materials 128x128/Wood/Mat_Wood_Brown_03-128x128" [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 352 192 32 ) ( 352 192 33 ) ( 352 193 32 ) "screamingbrainstudios/SBS - Base Materials Pack 128x128/Base Materials 128x128/Wood/Mat_Wood_Brown_03-128x128" [ 0 1 0 0 ] [ 0 0 -1 -16 ] 0 1 1
 }
 // brush 6
 {
-( 376 160 16 ) ( 376 161 16 ) ( 376 160 17 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 376 160 16 ) ( 376 160 17 ) ( 377 160 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 376 160 16 ) ( 377 160 16 ) ( 376 161 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 384 168 40 ) ( 384 169 40 ) ( 385 168 40 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 384 168 40 ) ( 385 168 40 ) ( 384 168 41 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 384 168 40 ) ( 384 168 41 ) ( 384 169 40 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 344 160 0 ) ( 344 161 0 ) ( 344 160 1 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( 344 160 0 ) ( 344 160 1 ) ( 345 160 0 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( 344 160 0 ) ( 345 160 0 ) ( 344 161 0 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 352 168 24 ) ( 352 169 24 ) ( 353 168 24 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 32 ] [ 0 -1 0 0 ] 180 1 1
+( 352 168 24 ) ( 353 168 24 ) ( 352 168 25 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 352 168 24 ) ( 352 168 25 ) ( 352 169 24 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 7
 {
-( 0 160 16 ) ( 0 161 16 ) ( 0 160 17 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( 0 160 16 ) ( 0 160 17 ) ( 1 160 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 -8 ] [ 0 0 -1 0 ] 270 1 1
-( 0 160 16 ) ( 1 160 16 ) ( 0 161 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 8 ] [ 0 -1 0 0 ] 270 1 1
-( 8 168 40 ) ( 8 169 40 ) ( 9 168 40 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 -8 ] [ 0 -1 0 0 ] 270 1 1
-( 8 168 40 ) ( 9 168 40 ) ( 8 168 41 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 8 ] [ 0 0 -1 0 ] 270 1 1
-( 8 168 40 ) ( 8 168 41 ) ( 8 169 40 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( -32 160 0 ) ( -32 161 0 ) ( -32 160 1 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
+( -32 160 0 ) ( -32 160 1 ) ( -31 160 0 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 24 ] [ 0 0 -1 -16 ] 90 1 1
+( -32 160 0 ) ( -31 160 0 ) ( -32 161 0 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 -24 ] [ 0 -1 0 0 ] 90 1 1
+( -24 168 24 ) ( -24 169 24 ) ( -23 168 24 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 24 ] [ 0 -1 0 0 ] 90 1 1
+( -24 168 24 ) ( -23 168 24 ) ( -24 168 25 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 -24 ] [ 0 0 -1 -16 ] 90 1 1
+( -24 168 24 ) ( -24 168 25 ) ( -24 169 24 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
 }
 // brush 8
 {
-( -56 184 104 ) ( -56 185 104 ) ( -56 184 105 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( -56 184 104 ) ( -56 184 105 ) ( -55 184 104 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( -56 184 104 ) ( -55 184 104 ) ( -56 185 104 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 24 192 112 ) ( 24 193 112 ) ( 25 192 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 24 192 112 ) ( 25 192 112 ) ( 24 192 113 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 440 192 112 ) ( 440 192 113 ) ( 440 193 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( -88 184 88 ) ( -88 185 88 ) ( -88 184 89 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( -88 184 88 ) ( -88 184 89 ) ( -87 184 88 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( -88 184 88 ) ( -87 184 88 ) ( -88 185 88 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( -8 192 96 ) ( -8 193 96 ) ( -7 192 96 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 1 0 0 32 ] [ 0 -1 0 0 ] 180 1 1
+( -8 192 96 ) ( -7 192 96 ) ( -8 192 97 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 408 192 96 ) ( 408 192 97 ) ( 408 193 96 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_10-128x128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
 }
 // brush 9
 {
-( -56 -264 48 ) ( -56 -263 48 ) ( -56 -264 49 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 56 ] [ 0 0 -1 0 ] 90 1 1
-( -56 -264 48 ) ( -56 -264 49 ) ( -55 -264 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
-( -56 -264 48 ) ( -55 -264 48 ) ( -56 -263 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 0 ] [ 0 -1 0 56 ] 90 1 1
-( 440 -256 128 ) ( 440 -255 128 ) ( 441 -256 128 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 -1 0 56 ] 270 1 1
-( 440 -256 56 ) ( 441 -256 56 ) ( 440 -256 57 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
-( 440 -256 56 ) ( 440 -256 57 ) ( 440 -255 56 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 -56 ] [ 0 0 -1 0 ] 90 1 1
+( -88 -264 32 ) ( -88 -263 32 ) ( -88 -264 33 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 56 ] [ 0 0 -1 -16 ] 270 1 1
+( -88 -264 32 ) ( -88 -264 33 ) ( -87 -264 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 270 1 1
+( -88 -264 32 ) ( -87 -264 32 ) ( -88 -263 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -32 ] [ 0 -1 0 56 ] 270 1 1
+( 408 -256 112 ) ( 408 -255 112 ) ( 409 -256 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 -1 0 56 ] 90 1 1
+( 408 -256 40 ) ( 409 -256 40 ) ( 408 -256 41 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 270 1 1
+( 408 -256 40 ) ( 408 -256 41 ) ( 408 -255 40 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 -56 ] [ 0 0 -1 -16 ] 270 1 1
 }
 // brush 10
 {
-( -56 -320 48 ) ( -56 -319 48 ) ( -56 -320 49 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( -56 -264 48 ) ( -56 -264 49 ) ( -55 -264 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 112 ] [ 0 0 -1 0 ] 270 1 1
-( -48 -267.61990950226243 126.47963800904981 ) ( -48 -171.61990950226243 150.4796380090498 ) ( 80 -171.61990950226243 150.4796380090498 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 112 ] [ 0 -0.970142500145332 -0.242535625036333 0 ] 0 1 1
-( -56 -320 48 ) ( -55 -320 48 ) ( -56 -319 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -112 ] [ 0 -1 0 0 ] 0 1 1
-( -56 -164.62921348314615 150.60674157303328 ) ( -56 -60.62921348314616 126.60674157303329 ) ( 72 -60.62921348314616 126.60674157303329 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 112 ] [ 0 -0.9743911956946198 0.22485950669875843 0 ] 90 1 1
-( -48 -64 56 ) ( -47 -64 56 ) ( -48 -64 57 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -112 ] [ 0 0 -1 0 ] 0 1 1
-( -48 -64 56 ) ( -48 -64 57 ) ( -48 -63 56 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -88 -320 32 ) ( -88 -319 32 ) ( -88 -320 33 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( -88 -264 32 ) ( -88 -264 33 ) ( -87 -264 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 16 ] [ 0 0 -1 -16 ] 90 1 1
+( -80 -267.61990950226243 110.47963800904981 ) ( -80 -171.61990950226243 134.4796380090498 ) ( 48 -171.61990950226243 134.4796380090498 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 16 ] [ 0 -0.970142500145332 -0.242535625036333 -3.8805695 ] 180 1 1
+( -88 -320 32 ) ( -87 -320 32 ) ( -88 -319 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -16 ] [ 0 -1 0 0 ] 180 1 1
+( -88 -164.62921348314615 134.60674157303328 ) ( -88 -60.62921348314616 110.60674157303329 ) ( 40 -60.62921348314616 110.60674157303329 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 16 ] [ 0 -0.9743911956946198 0.22485950669875843 3.597763 ] 270 1 1
+( -80 -64 40 ) ( -79 -64 40 ) ( -80 -64 41 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -16 ] [ 0 0 -1 -16 ] 180 1 1
+( -80 -64 40 ) ( -80 -64 41 ) ( -80 -63 40 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 11
 {
-( -72 -264 136 ) ( -72 -264 128 ) ( -72 -168 160 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 0 0.2425357093154492 -0.9701424790755492 360.3782 ] [ 0 0.9701424790755492 0.2425357093154492 1021.7799 ] -165.96375 0.825 0.9313452
-( -64 -288 136 ) ( -56 -288 136 ) ( -64 -288 128 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 1 0 0 -87.27272 ] [ 0 0 -1 157.61568 ] 0 0.825 0.48317644
-( -64 -168 160 ) ( -56 -168 160 ) ( -64 -264 136 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 1 -1.1102230246251565e-16 -2.7755575615628914e-17 -8 ] [ -1.249000902703301e-16 -0.9701425001453319 -0.24253562503633297 75.78874 ] 270 1 1
-( -56 -168 152 ) ( -64 -168 152 ) ( -56 -264 128 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 1 0 0 -87.27272 ] [ 0 -0.970142500145332 -0.242535625036333 157.61568 ] 0 0.825 0.48317644
-( -64 -168 160 ) ( -64 -168 152 ) ( -56 -168 160 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 4.371139006309477e-08 0 0.999999999999999 -87.27272 ] [ -0.999999999999999 0 4.371139006309477e-08 157.61568 ] 0 0.825 0.48317644
-( 456 -168 160 ) ( 456 -168 152 ) ( 456 -264 136 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 0 0.2425357952476625 -0.9701424575924843 -211.2331 ] [ 0 -0.9701424575924843 -0.2425357952476625 -304.29834 ] 75.963745 0.825 1.0078921
+( -104 -264 120 ) ( -104 -264 112 ) ( -104 -168 144 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 0 0.2425357093154492 -0.9701424790755492 85.56331 ] [ 0 0.9701424790755492 0.2425357093154492 1.9465332 ] 14.036255 0.825 0.9313452
+( -96 -288 120 ) ( -88 -288 120 ) ( -96 -288 112 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 1 0 0 -48.484833 ] [ 0 0 -1 -3.4985046 ] 180 0.825 0.48317644
+( -96 -168 144 ) ( -88 -168 144 ) ( -96 -264 120 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 1 -1.1102230246251565e-16 -2.7755575615628914e-17 24 ] [ -1.249000902703301e-16 -0.9701425001453319 -0.24253562503633297 71.90817 ] 90 1 1
+( -88 -168 136 ) ( -96 -168 136 ) ( -88 -264 112 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 1 0 0 -48.484833 ] [ 0 -0.970142500145332 -0.242535625036333 21.58432 ] 180 0.825 0.48317644
+( -96 -168 144 ) ( -96 -168 136 ) ( -88 -168 144 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 4.371139006309477e-08 0 0.999999999999999 -67.87877 ] [ -0.999999999999999 0 4.371139006309477e-08 91.38728 ] 180 0.825 0.48317644
+( 424 -168 144 ) ( 424 -168 136 ) ( 424 -264 120 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 0 0.2425357952476625 -0.9701424575924843 -102.04796 ] [ 0 -0.9701424575924843 -0.2425357952476625 -52.14853 ] 255.96375 0.825 1.0078921
 }
 // brush 12
 {
-( -72 -168 160 ) ( -72 -168 152 ) ( -72 -72 136 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ -5.111050580310283e-09 -0.24253535962726794 -0.9701425664975588 460.15173 ] [ 2.0444226091821227e-08 0.9701425664975593 -0.24253535962726794 1293.2384 ] -284.03622 0.825 0.9906446
-( 448 -168 160 ) ( 448 -168 152 ) ( 440 -168 160 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 0.9999999999999998 -2.107342446134461e-08 0 8 ] [ 0 0 -1 24 ] 90 1 1
-( 440 -168 152 ) ( 448 -168 152 ) ( 440 -72 128 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ -0.9999999999999998 2.107342446134461e-08 0 -87.27272 ] [ 2.0444224693552655e-08 0.9701425001453318 -0.242535625036333 157.61568 ] 0 0.825 0.48317644
-( 448 -168 160 ) ( 440 -168 160 ) ( 448 -72 136 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ -0.9999999999999998 2.107342446134461e-08 0 -8 ] [ 2.0444224693552655e-08 0.9701425001453318 -0.242535625036333 75.78874 ] 270 1 1
-( 448 -48 136 ) ( 440 -48 136 ) ( 448 -48 128 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ -0.9999999999999998 2.107342446134461e-08 0 -8 ] [ 0 0 -1 16 ] 0 1 1
-( 456 -72 136 ) ( 456 -72 128 ) ( 456 -168 160 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 5.111054415248151e-09 0.2425355416070817 0.970142521002642 -568.3685 ] [ 2.0444225133087577e-08 0.9701425210026418 -0.24253554160708196 -503.3692 ] 14.03624 0.825 1.0078921
+( -104 -168 144 ) ( -104 -168 136 ) ( -104 -72 120 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ -5.111050580310283e-09 -0.24253535962726794 -0.9701425664975588 57.336845 ] [ 2.0444226091821227e-08 0.9701425664975593 -0.24253535962726794 9.3211975 ] 255.96375 0.825 0.9906446
+( 416 -168 144 ) ( 416 -168 136 ) ( 408 -168 144 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 0.9999999999999998 -2.107342446134461e-08 0 40 ] [ 0 0 -1 8 ] 270 1 1
+( 408 -168 136 ) ( 416 -168 136 ) ( 408 -72 112 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ -0.9999999999999998 2.107342446134461e-08 0 -126.06061 ] [ 2.0444224693552655e-08 0.9701425001453318 -0.242535625036333 21.58432 ] 180 0.825 0.48317644
+( 416 -168 144 ) ( 408 -168 144 ) ( 416 -72 120 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ -0.9999999999999998 2.107342446134461e-08 0 -40 ] [ 2.0444224693552655e-08 0.9701425001453318 -0.242535625036333 71.90817 ] 90 1 1
+( 416 -48 120 ) ( 408 -48 120 ) ( 416 -48 112 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ -0.9999999999999998 2.107342446134461e-08 0 -40 ] [ 0 0 -1 0 ] 180 1 1
+( 424 -72 120 ) ( 424 -72 112 ) ( 424 -168 144 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 5.111054415248151e-09 0.2425355416070817 0.970142521002642 -37.553642 ] [ 2.0444225133087577e-08 0.9701425210026418 -0.24253554160708196 -123.21939 ] 194.03625 0.825 1.0078921
 }
 // brush 13
 {
-( 432 -64 112 ) ( 432 -120 124.92307692307692 ) ( 432 -64 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( 432 -120 124.92307692307692 ) ( 440 -120 124.92307692307692 ) ( 432 -120 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -8 ] [ 0 0 -1 0 ] 270 1 1
-( 432 -64 48 ) ( 432 -120 48 ) ( 440 -64 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 120 ] [ 0 -1 0 0 ] 0 1 1
-( 440 -60.69662921348315 126.31460674157304 ) ( 440 -116.69662921348315 139.23768366464998 ) ( 432 -60.69662921348315 126.31460674157304 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 -120 ] [ 0 -0.9743911956946198 0.22485950669875843 0 ] 90 1 1
-( 432 -64 48 ) ( 440 -64 48 ) ( 432 -64 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 120 ] [ 0 0 -1 0 ] 0 1 1
-( 440 -64 48 ) ( 440 -120 48 ) ( 440 -64 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 400 -64 96 ) ( 400 -120 108.92307692307692 ) ( 400 -64 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
+( 400 -120 108.92307692307692 ) ( 408 -120 108.92307692307692 ) ( 400 -120 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -40 ] [ 0 0 -1 -16 ] 90 1 1
+( 400 -64 32 ) ( 400 -120 32 ) ( 408 -64 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 88 ] [ 0 -1 0 0 ] 180 1 1
+( 408 -60.69662921348315 110.31460674157304 ) ( 408 -116.69662921348315 123.23768366464998 ) ( 400 -60.69662921348315 110.31460674157304 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 -88 ] [ 0 -0.9743911956946198 0.22485950669875843 3.5977478 ] 270 1 1
+( 400 -64 32 ) ( 408 -64 32 ) ( 400 -64 96 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 88 ] [ 0 0 -1 -16 ] 180 1 1
+( 408 -64 32 ) ( 408 -120 32 ) ( 408 -64 96 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
 }
 // brush 14
 {
-( 432 -264 48 ) ( 432 -160 48 ) ( 432 -264 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( 432 -264 112 ) ( 440 -264 112 ) ( 432 -264 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 -120 ] [ 0 0 -1 0 ] 270 1 1
-( 432 -171.61990950226243 150.47963800904975 ) ( 440 -171.61990950226243 150.47963800904975 ) ( 432 -267.61990950226243 126.47963800904975 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 -120 ] [ 0 -0.970142500145332 -0.242535625036333 0 ] 90 1 1
-( 440 -264 48 ) ( 440 -160 48 ) ( 432 -264 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 120 ] [ 0 -1 0 0 ] 0 1 1
-( 432 -164.62921348314617 150.60674157303328 ) ( 432 -156.62921348314617 148.76058772687944 ) ( 440 -164.62921348314617 150.60674157303328 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 -0.9743911956946198 0.22485950669875843 0 ] 0 1 1
-( 440 -160 48 ) ( 440 -160 134.15384615384616 ) ( 432 -160 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 8 ] [ 0 0 -1 0 ] 270 1 1
-( 440 -168 136 ) ( 440 -160 134.15384615384616 ) ( 440 -264 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 400 -264 32 ) ( 400 -160 32 ) ( 400 -264 96 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
+( 400 -264 96 ) ( 408 -264 96 ) ( 400 -264 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 -88 ] [ 0 0 -1 -16 ] 90 1 1
+( 400 -171.61990950226243 134.47963800904975 ) ( 408 -171.61990950226243 134.47963800904975 ) ( 400 -267.61990950226243 110.47963800904975 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 -88 ] [ 0 -0.970142500145332 -0.242535625036333 -3.8805695 ] 270 1 1
+( 408 -264 32 ) ( 408 -160 32 ) ( 400 -264 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 88 ] [ 0 -1 0 0 ] 180 1 1
+( 400 -164.62921348314617 134.60674157303328 ) ( 400 -156.62921348314617 132.76058772687944 ) ( 408 -164.62921348314617 134.60674157303328 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 -0.9743911956946198 0.22485950669875843 3.5977478 ] 180 1 1
+( 408 -160 32 ) ( 408 -160 118.15384615384616 ) ( 400 -160 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 40 ] [ 0 0 -1 -16 ] 90 1 1
+( 408 -168 120 ) ( 408 -160 118.15384615384616 ) ( 408 -264 96 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
 }
 // brush 15
 {
-( 432 -160 134.15384615384616 ) ( 432 -160 112 ) ( 432 -120 124.92307692307692 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( 440 -160 134.15384615384616 ) ( 440 -160 112 ) ( 432 -160 134.15384615384616 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 8 ] [ 0 0 -1 0 ] 270 1 1
-( 440 -120 112 ) ( 432 -120 112 ) ( 440 -160 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 8 ] [ 0 -1 0 0 ] 270 1 1
-( 440 -116.52808988764045 139.96802074330162 ) ( 440 -156.52808988764045 149.19878997407088 ) ( 432 -116.52808988764045 139.96802074330162 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 -120 ] [ 0 -0.9743911956946198 0.22485950669875843 0 ] 270 1 1
-( 432 -120 124.92307692307692 ) ( 432 -120 112 ) ( 440 -120 124.92307692307692 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -8 ] [ 0 0 -1 0 ] 270 1 1
-( 440 -120 124.92307692307692 ) ( 440 -120 112 ) ( 440 -160 134.15384615384616 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 400 -160 118.15384615384616 ) ( 400 -160 96 ) ( 400 -120 108.92307692307692 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
+( 408 -160 118.15384615384616 ) ( 408 -160 96 ) ( 400 -160 118.15384615384616 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 40 ] [ 0 0 -1 -16 ] 90 1 1
+( 408 -120 96 ) ( 400 -120 96 ) ( 408 -160 96 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 40 ] [ 0 -1 0 0 ] 90 1 1
+( 408 -116.52808988764045 123.96802074330162 ) ( 408 -156.52808988764045 133.19878997407088 ) ( 400 -116.52808988764045 123.96802074330162 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 -88 ] [ 0 -0.9743911956946198 0.22485950669875843 3.5977478 ] 90 1 1
+( 400 -120 108.92307692307692 ) ( 400 -120 96 ) ( 408 -120 108.92307692307692 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -40 ] [ 0 0 -1 -16 ] 90 1 1
+( 408 -120 108.92307692307692 ) ( 408 -120 96 ) ( 408 -160 118.15384615384616 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
 }
 // brush 16
 {
-( 432 -120 48 ) ( 432 -120 72 ) ( 432 -160 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( 432 -160 48 ) ( 432 -160 72 ) ( 440 -160 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 8 ] [ 0 0 -1 0 ] 270 1 1
-( 432 -120 48 ) ( 432 -160 48 ) ( 440 -120 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 120 ] [ 0 -1 0 0 ] 0 1 1
-( 432 -160 72 ) ( 432 -120 72 ) ( 440 -160 72 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -8 ] [ 0 -1 0 0 ] 270 1 1
-( 440 -120 48 ) ( 440 -120 72 ) ( 432 -120 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -8 ] [ 0 0 -1 0 ] 270 1 1
-( 440 -160 48 ) ( 440 -160 72 ) ( 440 -120 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 400 -120 32 ) ( 400 -120 56 ) ( 400 -160 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
+( 400 -160 32 ) ( 400 -160 56 ) ( 408 -160 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 40 ] [ 0 0 -1 -16 ] 90 1 1
+( 400 -120 32 ) ( 400 -160 32 ) ( 408 -120 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 88 ] [ 0 -1 0 0 ] 180 1 1
+( 400 -160 56 ) ( 400 -120 56 ) ( 408 -160 56 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -40 ] [ 0 -1 0 0 ] 90 1 1
+( 408 -120 32 ) ( 408 -120 56 ) ( 400 -120 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -40 ] [ 0 0 -1 -16 ] 90 1 1
+( 408 -160 32 ) ( 408 -160 56 ) ( 408 -120 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
 }
 // brush 17
 {
-( 40 -64 112 ) ( 40 -72 112 ) ( 40 -64 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 440 -72 48 ) ( 40 -72 48 ) ( 440 -72 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 440 -64 48 ) ( 40 -64 48 ) ( 440 -72 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 440 -72 128 ) ( 40 -72 128 ) ( 440 -64 128 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
-( 440 -64 112 ) ( 40 -64 112 ) ( 440 -64 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 440 -72 112 ) ( 440 -64 112 ) ( 440 -72 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 8 -64 96 ) ( 8 -72 96 ) ( 8 -64 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( 408 -72 32 ) ( 8 -72 32 ) ( 408 -72 96 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( 408 -64 32 ) ( 8 -64 32 ) ( 408 -72 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 408 -72 112 ) ( 8 -72 112 ) ( 408 -64 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 -1 0 0 ] 0 1 1
+( 408 -64 96 ) ( 8 -64 96 ) ( 408 -64 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 408 -72 96 ) ( 408 -64 96 ) ( 408 -72 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 18
 {
-( -56 -72 48 ) ( -56 -64 48 ) ( -56 -72 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( -56 -72 112 ) ( 8 -72 112 ) ( -56 -72 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( -56 -72 48 ) ( 8 -72 48 ) ( -56 -64 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( -56 -64 128 ) ( 8 -64 128 ) ( -56 -72 128 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
-( -56 -64 48 ) ( 8 -64 48 ) ( -56 -64 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 8 -72 48 ) ( 8 -72 112 ) ( 8 -64 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -88 -72 32 ) ( -88 -64 32 ) ( -88 -72 96 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( -88 -72 96 ) ( -24 -72 96 ) ( -88 -72 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( -88 -72 32 ) ( -24 -72 32 ) ( -88 -64 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( -88 -64 112 ) ( -24 -64 112 ) ( -88 -72 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 -1 0 0 ] 270 1 1
+( -88 -64 32 ) ( -24 -64 32 ) ( -88 -64 96 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( -24 -72 32 ) ( -24 -72 96 ) ( -24 -64 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 19
 {
-( 8 -72 120 ) ( 8 -72 112 ) ( 8 -64 120 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 8 ] 90 1 1
-( 40 -72 120 ) ( 40 -72 112 ) ( 8 -72 120 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 0 -1 8 ] 90 1 1
-( 40 -72 112 ) ( 40 -64 112 ) ( 8 -72 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
-( 40 -72 128 ) ( 8 -72 128 ) ( 40 -64 128 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
-( 8 -64 120 ) ( 8 -64 112 ) ( 40 -64 120 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 0 ] [ 0 0 -1 8 ] 90 1 1
-( 40 -64 120 ) ( 40 -64 112 ) ( 40 -72 120 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 8 ] 90 1 1
+( -24 -72 104 ) ( -24 -72 96 ) ( -24 -64 104 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -8 ] 270 1 1
+( 8 -72 104 ) ( 8 -72 96 ) ( -24 -72 104 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 0 -1 -8 ] 270 1 1
+( 8 -72 96 ) ( 8 -64 96 ) ( -24 -72 96 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 -1 0 0 ] 90 1 1
+( 8 -72 112 ) ( -24 -72 112 ) ( 8 -64 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 -1 0 0 ] 90 1 1
+( -24 -64 104 ) ( -24 -64 96 ) ( 8 -64 104 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -32 ] [ 0 0 -1 -8 ] 270 1 1
+( 8 -64 104 ) ( 8 -64 96 ) ( 8 -72 104 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 -8 ] 270 1 1
 }
 // brush 20
 {
-( -64 192 120 ) ( -64 -48 130 ) ( -64 -48 123 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -0.04578500106537604 -0.9989513169706733 -71.32669 ] [ 0 0.9970436085929496 -0.08740797260582073 -293.6427 ] 263.31714 1 1
-( -64 -48 123 ) ( 448 -48 122 ) ( -64 192 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -0.9999961896820695 -8.129264983759433e-05 -0.0019510168906075676 0.23241511 ] [ -4.883542575492013e-05 -0.9982325862364352 0.04158868307132563 -4.967106 ] 90.59531 1 1
-( -64 -48 130 ) ( 448 -48 129 ) ( 448 -48 122 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ -0.0022321428571428614 0 -1.1428571428571426 28.42857 ] 194.58301 1 1
-( 448 -48 122 ) ( 448 192 112 ) ( -64 192 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -0.9999961895511027 -8.126421356248142e-05 -0.0019503411254995604 0.23233397 ] [ -6.503166118934699e-05 -0.9982669030317349 0.04159432723837676 -4.962186 ] 90.59439 1 1
-( -64 192 120 ) ( 448 192 120 ) ( -64 -48 130 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0.9999999999999998 -2.973719933622118e-19 -4.1096212042059975e-18 0 ] [ -2.0877668083923995e-17 -0.9985957247620537 0.03744733967856868 -4.763302 ] 179.94409 1 1
-( 448 192 112 ) ( 448 192 120 ) ( -64 192 120 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0.9999999999999747 0 -2.2178607046730026e-07 -831.99994 ] [ 2.2178607046730026e-07 0 0.9999999999999747 -239.99998 ] -180 1.0000001 1
-( -64 -48 130 ) ( 448 192 120 ) ( 448 -48 129 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0.9999999999999998 -2.973719933622118e-19 -4.1096212042059975e-18 0 ] [ -2.0877668083923995e-17 -0.9985957247620537 0.03744733967856868 -4.763302 ] 179.94409 1 1
-( 448 -48 129 ) ( 448 192 120 ) ( 448 192 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -0.037473695034456904 -0.9992976144174792 66.116264 ] [ 0 -0.9978923508536865 0.07494735557511245 -169.96747 ] 266.66174 1 1
+( -96 192 104 ) ( -96 -48 114 ) ( -96 -48 107 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -0.04578500106537604 -0.9989513169706733 -87.30991 ] [ 0 0.9970436085929496 -0.08740797260582073 -39.04123 ] 88.08908 1 1
+( -96 -48 107 ) ( 416 -48 106 ) ( -96 192 96 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -0.9999961896820695 -8.129264983759433e-05 -0.0019510168906075676 -31.798676 ] [ -4.883542575492013e-05 -0.9982325862364352 0.04158868307132563 -4.3032513 ] 270.60092 1 1
+( -96 -48 114 ) ( 416 -48 113 ) ( 416 -48 106 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ -0.0022321428571428614 0 -1.1428571428571426 10.071426 ] 14.359192 1 1
+( 416 -48 106 ) ( 416 192 96 ) ( -96 192 96 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -0.9999961895511027 -8.126421356248142e-05 -0.0019503411254995604 -31.798752 ] [ -6.503166118934699e-05 -0.9982669030317349 0.04159432723837676 -4.2987595 ] 270.60184 1 1
+( -96 192 104 ) ( 416 192 104 ) ( -96 -48 114 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0.9999999999999998 -2.973719933622118e-19 -4.1096212042059975e-18 32 ] [ -2.0877668083923995e-17 -0.9985957247620537 0.03744733967856868 -4.1641464 ] 359.9441 1 1
+( 416 192 96 ) ( 416 192 104 ) ( -96 192 104 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0.9999999999999747 0 -2.2178607046730026e-07 -31.999939 ] [ 2.2178607046730026e-07 0 0.9999999999999747 -95.99997 ] 0 1.0000001 1
+( -96 -48 114 ) ( 416 192 104 ) ( 416 -48 113 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0.9999999999999998 -2.973719933622118e-19 -4.1096212042059975e-18 32.000015 ] [ -2.0877668083923995e-17 -0.9985957247620537 0.03744733967856868 -4.1641445 ] 359.9441 1 1
+( 416 -48 113 ) ( 416 192 104 ) ( 416 192 96 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -0.037473695034456904 -0.9992976144174792 50.127502 ] [ 0 -0.9978923508536865 0.07494735557511245 -40.76831 ] 82.36658 1 1
 }
 // brush 21
 {
-( 8 -64 40 ) ( 8 -63 40 ) ( 8 -64 41 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 8 -64 40 ) ( 8 -64 41 ) ( 9 -64 40 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 8 -64 40 ) ( 9 -64 40 ) ( 8 -63 40 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 40 -56 48 ) ( 40 -55 48 ) ( 41 -56 48 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 40 -24 48 ) ( 41 -24 48 ) ( 40 -24 49 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( 40 -56 48 ) ( 40 -56 49 ) ( 40 -55 48 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -24 -64 24 ) ( -24 -63 24 ) ( -24 -64 25 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( -24 -64 24 ) ( -24 -64 25 ) ( -23 -64 24 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( -24 -64 24 ) ( -23 -64 24 ) ( -24 -63 24 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 8 -56 32 ) ( 8 -55 32 ) ( 9 -56 32 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 32 ] [ 0 -1 0 0 ] 180 1 1
+( 8 -24 32 ) ( 9 -24 32 ) ( 8 -24 33 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 90 1 1
+( 8 -56 32 ) ( 8 -56 33 ) ( 8 -55 32 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 22
 {
-( 40 -64 32 ) ( 40 -63 32 ) ( 40 -64 33 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 8 ] [ 0 0 -1 0 ] 270 1 1
-( 40 -64 32 ) ( 40 -64 33 ) ( 41 -64 32 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( 40 -64 32 ) ( 41 -64 32 ) ( 40 -63 32 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 0 ] [ 0 -1 0 8 ] 270 1 1
-( 56 -56 40 ) ( 56 -55 40 ) ( 57 -56 40 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 0 ] [ 0 -1 0 8 ] 270 1 1
-( 56 -24 40 ) ( 57 -24 40 ) ( 56 -24 41 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
-( 56 -56 40 ) ( 56 -56 41 ) ( 56 -55 40 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 -8 ] [ 0 0 -1 0 ] 270 1 1
+( 8 -64 16 ) ( 8 -63 16 ) ( 8 -64 17 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 8 ] [ 0 0 -1 -16 ] 90 1 1
+( 8 -64 16 ) ( 8 -64 17 ) ( 9 -64 16 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 90 1 1
+( 8 -64 16 ) ( 9 -64 16 ) ( 8 -63 16 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -32 ] [ 0 -1 0 8 ] 90 1 1
+( 24 -56 24 ) ( 24 -55 24 ) ( 25 -56 24 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 32 ] [ 0 -1 0 8 ] 90 1 1
+( 24 -24 24 ) ( 25 -24 24 ) ( 24 -24 25 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 0 1 1
+( 24 -56 24 ) ( 24 -56 25 ) ( 24 -55 24 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 -8 ] [ 0 0 -1 -16 ] 90 1 1
 }
 // brush 23
 {
-( 56 -64 24 ) ( 56 -63 24 ) ( 56 -64 25 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 56 -64 24 ) ( 56 -64 25 ) ( 57 -64 24 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 56 -64 24 ) ( 57 -64 24 ) ( 56 -63 24 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 72 -56 32 ) ( 72 -55 32 ) ( 73 -56 32 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 72 -24 32 ) ( 73 -24 32 ) ( 72 -24 33 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( 72 -56 32 ) ( 72 -56 33 ) ( 72 -55 32 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 24 -64 8 ) ( 24 -63 8 ) ( 24 -64 9 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( 24 -64 8 ) ( 24 -64 9 ) ( 25 -64 8 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( 24 -64 8 ) ( 25 -64 8 ) ( 24 -63 8 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 40 -56 16 ) ( 40 -55 16 ) ( 41 -56 16 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 32 ] [ 0 -1 0 0 ] 180 1 1
+( 40 -24 16 ) ( 41 -24 16 ) ( 40 -24 17 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 90 1 1
+( 40 -56 16 ) ( 40 -56 17 ) ( 40 -55 16 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 24
 {
-( -64 -64 16 ) ( -64 -63 16 ) ( -64 -64 17 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( -64 -64 16 ) ( -64 -64 17 ) ( -63 -64 16 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( -64 -64 16 ) ( -63 -64 16 ) ( -64 -63 16 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 0 40 24 ) ( 0 41 24 ) ( 1 40 24 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 1 0 0 200.00002 ] [ 0 -1 0 -80 ] 0 0.24242425 0.44444445
-( 0 192 24 ) ( 1 192 24 ) ( 0 192 25 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ -1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
-( 448 40 24 ) ( 448 40 25 ) ( 448 41 24 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( -96 -64 0 ) ( -96 -63 0 ) ( -96 -64 1 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( -96 -64 0 ) ( -96 -64 1 ) ( -95 -64 0 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( -96 -64 0 ) ( -95 -64 0 ) ( -96 -63 0 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( -32 40 8 ) ( -32 41 8 ) ( -31 40 8 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 1 0 0 76 ] [ 0 -1 0 -80 ] 180 0.24242425 0.44444445
+( -32 192 8 ) ( -31 192 8 ) ( -32 192 9 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 0 1 1
+( 416 40 8 ) ( 416 40 9 ) ( 416 41 8 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 0 1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
 }
 // brush 25
 {
-( 80 -24 28 ) ( 81 -24 28 ) ( 80 -24 29 ) clip [ -1 0 0 0 ] [ 0 0 -1 -4 ] 90 1 1
-( 72 -64 24 ) ( 72 -63 24 ) ( 72 -64 25 ) clip [ 0 -1 0 4 ] [ 0 0 -1 -4 ] 180 1 1
-( 72 -64 24 ) ( 72 -64 25 ) ( 73 -64 24 ) clip [ 1 0 0 0 ] [ 0 0 -1 -4 ] 180 1 1
-( 72 -64 24 ) ( 73 -64 24 ) ( 72 -63 24 ) clip [ -1 0 0 0 ] [ 0 -1 0 4 ] 180 1 1
-( 80 -24 24 ) ( 72 -24 32 ) ( 72 104 32 ) clip [ 0.7071067811865476 0 -0.7071067811865476 0 ] [ 0 -1 0 4 ] 90 1 1
+( 40 -64 8 ) ( 40 -63 8 ) ( 40 -64 9 ) clip [ 0 -1 0 4 ] [ 0 0 -1 -20 ] 0 1 1
+( 40 -64 8 ) ( 40 -64 9 ) ( 41 -64 8 ) clip [ 1 0 0 31.999996 ] [ 0 0 -1 -20 ] 0 1 1
+( 40 -64 8 ) ( 41 -64 8 ) ( 40 -63 8 ) clip [ -1 0 0 -32 ] [ 0 -1 0 4 ] 0 1 1
+( 48 -24 12 ) ( 49 -24 12 ) ( 48 -24 13 ) clip [ -1 0 0 -31.999996 ] [ 0 0 -1 -20 ] 270 1 1
+( 48 -24 8 ) ( 40 -24 16 ) ( 40 104 16 ) clip [ 0.7071067811865476 0 -0.7071067811865476 11.313707 ] [ 0 -1 0 4 ] 270 1 1
 }
 // brush 26
 {
-( 56 -64 32 ) ( 56 -63 32 ) ( 56 -64 33 ) clip [ 0 -1 0 4 ] [ 0 0 -1 4 ] 270 1 1
-( 56 -64 32 ) ( 56 -64 33 ) ( 57 -64 32 ) clip [ 1 0 0 15.999996 ] [ 0 0 -1 4.000002 ] 270 1 1
-( 56 -64 32 ) ( 57 -64 32 ) ( 56 -63 32 ) clip [ -1 0 0 -16 ] [ 0 -1 0 4 ] 270 1 1
-( 64 -24 36 ) ( 65 -24 36 ) ( 64 -24 37 ) clip [ -1 0 0 -15.999996 ] [ 0 0 -1 4.000002 ] 180 1 1
-( 64 -24 32 ) ( 56 -24 40 ) ( 56 104 40 ) clip [ 0.7071067811865476 0 -0.7071067811865476 16.970562 ] [ 0 -1 0 4 ] 180 1 1
+( 24 -64 16 ) ( 24 -63 16 ) ( 24 -64 17 ) clip [ 0 -1 0 4 ] [ 0 0 -1 -12 ] 90 1 1
+( 24 -64 16 ) ( 24 -64 17 ) ( 25 -64 16 ) clip [ 1 0 0 48 ] [ 0 0 -1 -12 ] 90 1 1
+( 24 -64 16 ) ( 25 -64 16 ) ( 24 -63 16 ) clip [ -1 0 0 -48 ] [ 0 -1 0 4 ] 90 1 1
+( 32 -24 20 ) ( 33 -24 20 ) ( 32 -24 21 ) clip [ -1 0 0 -48 ] [ 0 0 -1 -12 ] 0 1 1
+( 32 -24 16 ) ( 24 -24 24 ) ( 24 104 24 ) clip [ 0.7071067811865476 0 -0.7071067811865476 28.28427 ] [ 0 -1 0 4 ] 0 1 1
 }
 // brush 27
 {
-( 40 -64 40 ) ( 40 -63 40 ) ( 40 -64 41 ) clip [ 0 -1 0 4 ] [ 0 0 -1 12 ] 270 1 1
-( 40 -64 40 ) ( 40 -64 41 ) ( 41 -64 40 ) clip [ 1 0 0 31.999996 ] [ 0 0 -1 12.000002 ] 270 1 1
-( 40 -64 40 ) ( 41 -64 40 ) ( 40 -63 40 ) clip [ -1 0 0 -32 ] [ 0 -1 0 4 ] 270 1 1
-( 48 -24 44 ) ( 49 -24 44 ) ( 48 -24 45 ) clip [ -1 0 0 -31.999996 ] [ 0 0 -1 12.000002 ] 180 1 1
-( 48 -24 40 ) ( 40 -24 48 ) ( 40 104 48 ) clip [ 0.7071067811865476 0 -0.7071067811865476 33.941124 ] [ 0 -1 0 4 ] 180 1 1
+( 8 -64 24 ) ( 8 -63 24 ) ( 8 -64 25 ) clip [ 0 -1 0 4 ] [ 0 0 -1 -4 ] 90 1 1
+( 8 -64 24 ) ( 8 -64 25 ) ( 9 -64 24 ) clip [ 1 0 0 63.999996 ] [ 0 0 -1 -4 ] 90 1 1
+( 8 -64 24 ) ( 9 -64 24 ) ( 8 -63 24 ) clip [ -1 0 0 0 ] [ 0 -1 0 4 ] 90 1 1
+( 16 -24 28 ) ( 17 -24 28 ) ( 16 -24 29 ) clip [ -1 0 0 -63.999996 ] [ 0 0 -1 -4 ] 0 1 1
+( 16 -24 24 ) ( 8 -24 32 ) ( 8 104 32 ) clip [ 0.7071067811865476 0 -0.7071067811865476 45.254833 ] [ 0 -1 0 4 ] 0 1 1
 }
 // brush 28
 {
-( 4 -64 48 ) ( 4 -63 48 ) ( 4 -64 49 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 4 -64 48 ) ( 4 -64 49 ) ( 5 -64 48 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 8 -56 72 ) ( 136 -36 72 ) ( 8 -36 72 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 8 -24 80 ) ( 8 -23 80 ) ( 9 -24 80 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
-( 4 -24 56 ) ( 132 -24 68 ) ( 4 -24 68 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( 8 -24 52 ) ( 8 -24 53 ) ( 8 -23 52 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -28 -64 32 ) ( -28 -63 32 ) ( -28 -64 33 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( -28 -64 32 ) ( -28 -64 33 ) ( -27 -64 32 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( -24 -56 56 ) ( 104 -36 56 ) ( -24 -36 56 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( -24 -24 64 ) ( -24 -23 64 ) ( -23 -24 64 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 32 ] [ 0 -1 0 0 ] 0 1 1
+( -28 -24 40 ) ( 100 -24 52 ) ( -28 -24 52 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 90 1 1
+( -24 -24 36 ) ( -24 -24 37 ) ( -24 -23 36 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 29
 {
-( 4 -64 48 ) ( 4 -63 48 ) ( 4 -64 49 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 4 -64 48 ) ( 4 -64 49 ) ( 5 -64 48 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 4 -64 24 ) ( 5 -64 24 ) ( 4 -63 24 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
-( 8 -56 72 ) ( 8 -36 72 ) ( 136 -36 72 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
-( 8 -56 72 ) ( 8 -56 64 ) ( 136 -56 64 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( 8 -24 52 ) ( 8 -24 53 ) ( 8 -23 52 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -28 -64 32 ) ( -28 -63 32 ) ( -28 -64 33 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( -28 -64 32 ) ( -28 -64 33 ) ( -27 -64 32 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( -28 -64 8 ) ( -27 -64 8 ) ( -28 -63 8 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 90 1 1
+( -24 -56 56 ) ( -24 -36 56 ) ( 104 -36 56 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 32 ] [ 0 -1 0 0 ] 0 1 1
+( -24 -56 56 ) ( -24 -56 48 ) ( 104 -56 48 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 90 1 1
+( -24 -24 36 ) ( -24 -24 37 ) ( -24 -23 36 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 30
 {
-( 4 -64 48 ) ( 4 -63 48 ) ( 4 -64 49 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 8 -32 68 ) ( 136 -32 60 ) ( 8 -32 60 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 4 -64 24 ) ( 5 -64 24 ) ( 4 -63 24 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
-( 8 -56 72 ) ( 8 -36 72 ) ( 136 -36 72 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
-( 4 -24 56 ) ( 132 -24 68 ) ( 4 -24 68 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( 8 -24 52 ) ( 8 -24 53 ) ( 8 -23 52 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -28 -64 32 ) ( -28 -63 32 ) ( -28 -64 33 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( -24 -32 52 ) ( 104 -32 44 ) ( -24 -32 44 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( -28 -64 8 ) ( -27 -64 8 ) ( -28 -63 8 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 90 1 1
+( -24 -56 56 ) ( -24 -36 56 ) ( 104 -36 56 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 32 ] [ 0 -1 0 0 ] 0 1 1
+( -28 -24 40 ) ( 100 -24 52 ) ( -28 -24 52 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 90 1 1
+( -24 -24 36 ) ( -24 -24 37 ) ( -24 -23 36 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 31
 {
-( 4 -64 48 ) ( 4 -63 48 ) ( 4 -64 49 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 8 -48 68 ) ( 136 -48 64 ) ( 8 -48 64 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 4 -64 24 ) ( 5 -64 24 ) ( 4 -63 24 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
-( 8 -56 72 ) ( 8 -36 72 ) ( 136 -36 72 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
-( 8 -40 60 ) ( 136 -40 68 ) ( 8 -40 68 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( 8 -24 52 ) ( 8 -24 53 ) ( 8 -23 52 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -28 -64 32 ) ( -28 -63 32 ) ( -28 -64 33 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( -24 -48 52 ) ( 104 -48 48 ) ( -24 -48 48 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( -28 -64 8 ) ( -27 -64 8 ) ( -28 -63 8 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 90 1 1
+( -24 -56 56 ) ( -24 -36 56 ) ( 104 -36 56 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 32 ] [ 0 -1 0 0 ] 0 1 1
+( -24 -40 44 ) ( 104 -40 52 ) ( -24 -40 52 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 90 1 1
+( -24 -24 36 ) ( -24 -24 37 ) ( -24 -23 36 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 32
 {
-( 4 -24 56 ) ( 4 104 68 ) ( 4 -24 68 ) PSX-Horror-Textures/128/wood_dark_128 [ 1.6081226496766364e-16 -1 0 -28 ] [ 0 0 -1 0 ] 90 1 1
-( 40 -24 48 ) ( 39 -24 48 ) ( 40 -24 49 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 1.6081226496766364e-16 0 24 ] [ 0 0 -1 0 ] 270 1 1
-( 32 -20 72 ) ( 12 108 72 ) ( 12 -20 72 ) PSX-Horror-Textures/128/wood_dark_128 [ 1.6081226496766364e-16 -1 0 -28 ] [ 1 1.6081226496766364e-16 0 24 ] 0 1 1
-( 0 -20 80 ) ( -1 -20 80 ) ( 0 -19 80 ) PSX-Horror-Textures/128/wood_dark_128 [ -1.6081226496766364e-16 1 0 28 ] [ 1 1.6081226496766364e-16 0 24 ] 0 1 1
-( 0 -20 52 ) ( 0 -20 53 ) ( -1 -20 52 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 -1.6081226496766364e-16 0 -24 ] [ 0 0 -1 0 ] 270 1 1
-( 44 -24 48 ) ( 44 -24 49 ) ( 44 -23 48 ) PSX-Horror-Textures/128/wood_dark_128 [ -1.6081226496766364e-16 1 0 28 ] [ 0 0 -1 0 ] 180 1 1
+( -28 -24 40 ) ( -28 104 52 ) ( -28 -24 52 ) PSX-Horror-Textures/128/wood_dark_128 [ 1.6081226496766364e-16 -1 0 -28 ] [ 0 0 -1 -16 ] 270 1 1
+( 8 -24 32 ) ( 7 -24 32 ) ( 8 -24 33 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 1.6081226496766364e-16 0 56 ] [ 0 0 -1 -16 ] 90 1 1
+( 0 -20 56 ) ( -20 108 56 ) ( -20 -20 56 ) PSX-Horror-Textures/128/wood_dark_128 [ 1.6081226496766364e-16 -1 0 -28 ] [ 1 1.6081226496766364e-16 0 56 ] 180 1 1
+( -32 -20 64 ) ( -33 -20 64 ) ( -32 -19 64 ) PSX-Horror-Textures/128/wood_dark_128 [ -1.6081226496766364e-16 1 0 28 ] [ 1 1.6081226496766364e-16 0 56 ] 180 1 1
+( -32 -20 36 ) ( -32 -20 37 ) ( -33 -20 36 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 -1.6081226496766364e-16 0 -56 ] [ 0 0 -1 -16 ] 90 1 1
+( 12 -24 32 ) ( 12 -24 33 ) ( 12 -23 32 ) PSX-Horror-Textures/128/wood_dark_128 [ -1.6081226496766364e-16 1 0 28 ] [ 0 0 -1 -16 ] 0 1 1
 }
 // brush 33
 {
-( 4 -24 68 ) ( 4 -152 60 ) ( 4 -24 60 ) PSX-Horror-Textures/128/wood_dark_128 [ -1.8369701987210297e-16 -1 0 -16 ] [ 0 0 -1 0 ] 90 1 1
-( 12 -24 52 ) ( 12 -24 53 ) ( 13 -24 52 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 -1.8369701987210297e-16 0 -36 ] [ 0 0 -1 0 ] 90 1 1
-( -28 -20 24 ) ( -28 -21 24 ) ( -27 -20 24 ) PSX-Horror-Textures/128/wood_dark_128 [ 1.8369701987210297e-16 1 0 16 ] [ -1 1.8369701987210297e-16 0 36 ] 270 1 1
-( -20 -24 72 ) ( 0 -24 72 ) ( 0 -152 72 ) PSX-Horror-Textures/128/wood_dark_128 [ -1.8369701987210297e-16 -1 0 -16 ] [ -1 1.8369701987210297e-16 0 36 ] 0 1 1
-( -28 -20 48 ) ( -27 -20 48 ) ( -28 -20 49 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 1.8369701987210297e-16 0 36 ] [ 0 0 -1 0 ] 90 1 1
-( 12 -20 56 ) ( 12 -148 68 ) ( 12 -20 68 ) PSX-Horror-Textures/128/wood_dark_128 [ 1.8369701987210297e-16 1 0 16 ] [ 0 0 -1 0 ] 0 1 1
+( -28 -24 52 ) ( -28 -152 44 ) ( -28 -24 44 ) PSX-Horror-Textures/128/wood_dark_128 [ -1.8369701987210297e-16 -1 0 -16 ] [ 0 0 -1 -16 ] 270 1 1
+( -20 -24 36 ) ( -20 -24 37 ) ( -19 -24 36 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 -1.8369701987210297e-16 0 -4 ] [ 0 0 -1 -16 ] 270 1 1
+( -60 -20 8 ) ( -60 -21 8 ) ( -59 -20 8 ) PSX-Horror-Textures/128/wood_dark_128 [ 1.8369701987210297e-16 1 0 16 ] [ -1 1.8369701987210297e-16 0 4 ] 90 1 1
+( -52 -24 56 ) ( -32 -24 56 ) ( -32 -152 56 ) PSX-Horror-Textures/128/wood_dark_128 [ -1.8369701987210297e-16 -1 0 -16 ] [ -1 1.8369701987210297e-16 0 4 ] 180 1 1
+( -60 -20 32 ) ( -59 -20 32 ) ( -60 -20 33 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 1.8369701987210297e-16 0 4 ] [ 0 0 -1 -16 ] 270 1 1
+( -20 -20 40 ) ( -20 -148 52 ) ( -20 -20 52 ) PSX-Horror-Textures/128/wood_dark_128 [ 1.8369701987210297e-16 1 0 16 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 34
 {
-( 20 -24 68 ) ( 20 -152 60 ) ( 20 -24 60 ) PSX-Horror-Textures/128/wood_dark_128 [ -1.8369701987210297e-16 -1 0 -16 ] [ 0 0 -1 0 ] 90 1 1
-( 28 -24 52 ) ( 28 -24 53 ) ( 29 -24 52 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 -1.8369701987210297e-16 0 -52 ] [ 0 0 -1 0 ] 90 1 1
-( -12 -20 24 ) ( -12 -21 24 ) ( -11 -20 24 ) PSX-Horror-Textures/128/wood_dark_128 [ 1.8369701987210297e-16 1 0 16 ] [ -1 1.8369701987210297e-16 0 52 ] 270 1 1
-( -4 -24 72 ) ( 16 -24 72 ) ( 16 -152 72 ) PSX-Horror-Textures/128/wood_dark_128 [ -1.8369701987210297e-16 -1 0 -16 ] [ -1 1.8369701987210297e-16 0 52 ] 0 1 1
-( -12 -20 48 ) ( -11 -20 48 ) ( -12 -20 49 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 1.8369701987210297e-16 0 52 ] [ 0 0 -1 0 ] 90 1 1
-( 28 -20 56 ) ( 28 -148 68 ) ( 28 -20 68 ) PSX-Horror-Textures/128/wood_dark_128 [ 1.8369701987210297e-16 1 0 16 ] [ 0 0 -1 0 ] 0 1 1
+( -12 -24 52 ) ( -12 -152 44 ) ( -12 -24 44 ) PSX-Horror-Textures/128/wood_dark_128 [ -1.8369701987210297e-16 -1 0 -16 ] [ 0 0 -1 -16 ] 270 1 1
+( -4 -24 36 ) ( -4 -24 37 ) ( -3 -24 36 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 -1.8369701987210297e-16 0 -20 ] [ 0 0 -1 -16 ] 270 1 1
+( -44 -20 8 ) ( -44 -21 8 ) ( -43 -20 8 ) PSX-Horror-Textures/128/wood_dark_128 [ 1.8369701987210297e-16 1 0 16 ] [ -1 1.8369701987210297e-16 0 20 ] 90 1 1
+( -36 -24 56 ) ( -16 -24 56 ) ( -16 -152 56 ) PSX-Horror-Textures/128/wood_dark_128 [ -1.8369701987210297e-16 -1 0 -16 ] [ -1 1.8369701987210297e-16 0 20 ] 180 1 1
+( -44 -20 32 ) ( -43 -20 32 ) ( -44 -20 33 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 1.8369701987210297e-16 0 20 ] [ 0 0 -1 -16 ] 270 1 1
+( -4 -20 40 ) ( -4 -148 52 ) ( -4 -20 52 ) PSX-Horror-Textures/128/wood_dark_128 [ 1.8369701987210297e-16 1 0 16 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 35
 {
-( 36 -24 68 ) ( 36 -152 60 ) ( 36 -24 60 ) PSX-Horror-Textures/128/wood_dark_128 [ -1.8369701987210297e-16 -1 0 -16 ] [ 0 0 -1 0 ] 90 1 1
-( 44 -24 52 ) ( 44 -24 53 ) ( 45 -24 52 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 -1.8369701987210297e-16 0 -68 ] [ 0 0 -1 0 ] 90 1 1
-( 4 -20 24 ) ( 4 -21 24 ) ( 5 -20 24 ) PSX-Horror-Textures/128/wood_dark_128 [ 1.8369701987210297e-16 1 0 16 ] [ -1 1.8369701987210297e-16 0 68 ] 270 1 1
-( 12 -24 72 ) ( 32 -24 72 ) ( 32 -152 72 ) PSX-Horror-Textures/128/wood_dark_128 [ -1.8369701987210297e-16 -1 0 -16 ] [ -1 1.8369701987210297e-16 0 68 ] 0 1 1
-( 4 -20 48 ) ( 5 -20 48 ) ( 4 -20 49 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 1.8369701987210297e-16 0 68 ] [ 0 0 -1 0 ] 90 1 1
-( 44 -20 56 ) ( 44 -148 68 ) ( 44 -20 68 ) PSX-Horror-Textures/128/wood_dark_128 [ 1.8369701987210297e-16 1 0 16 ] [ 0 0 -1 0 ] 0 1 1
+( 4 -24 52 ) ( 4 -152 44 ) ( 4 -24 44 ) PSX-Horror-Textures/128/wood_dark_128 [ -1.8369701987210297e-16 -1 0 -16 ] [ 0 0 -1 -16 ] 270 1 1
+( 12 -24 36 ) ( 12 -24 37 ) ( 13 -24 36 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 -1.8369701987210297e-16 0 -36 ] [ 0 0 -1 -16 ] 270 1 1
+( -28 -20 8 ) ( -28 -21 8 ) ( -27 -20 8 ) PSX-Horror-Textures/128/wood_dark_128 [ 1.8369701987210297e-16 1 0 16 ] [ -1 1.8369701987210297e-16 0 36 ] 90 1 1
+( -20 -24 56 ) ( 0 -24 56 ) ( 0 -152 56 ) PSX-Horror-Textures/128/wood_dark_128 [ -1.8369701987210297e-16 -1 0 -16 ] [ -1 1.8369701987210297e-16 0 36 ] 180 1 1
+( -28 -20 32 ) ( -27 -20 32 ) ( -28 -20 33 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 1.8369701987210297e-16 0 36 ] [ 0 0 -1 -16 ] 270 1 1
+( 12 -20 40 ) ( 12 -148 52 ) ( 12 -20 52 ) PSX-Horror-Textures/128/wood_dark_128 [ 1.8369701987210297e-16 1 0 16 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 36
 {
-( 44 -24 64 ) ( 44 104 76 ) ( 44 -24 76 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( 44 -20 72 ) ( 88 -20 48 ) ( 88 108 48 ) PSX-Horror-Textures/128/wood_dark_128 [ -0.8778955729143844 0 0.4788521306805733 4 ] [ 0 -1 0 0 ] 180 1 1
-( 8 -24 56 ) ( 8 -24 68 ) ( 136 -24 68 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 -4 ] [ 0 0 -1 0 ] 270 1 1
-( 12 -20 52 ) ( 13 -20 52 ) ( 12 -20 53 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 4 ] [ 0 0 -1 0 ] 180 1 1
-( 44 -20 80 ) ( 88 108 56 ) ( 88 -20 56 ) PSX-Horror-Textures/128/wood_dark_128 [ 0.8778955729143844 0 -0.4788521306805733 -4 ] [ 0 -1 0 0 ] 90 1 1
-( 88 -24 52 ) ( 88 -24 53 ) ( 88 -23 52 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 12 -24 48 ) ( 12 104 60 ) ( 12 -24 60 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
+( 12 -20 56 ) ( 56 -20 32 ) ( 56 108 32 ) PSX-Horror-Textures/128/wood_dark_128 [ -0.8778955729143844 0 0.4788521306805733 -16.431025 ] [ 0 -1 0 0 ] 0 1 1
+( -24 -24 40 ) ( -24 -24 52 ) ( 104 -24 52 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 28 ] [ 0 0 -1 -16 ] 90 1 1
+( -20 -20 36 ) ( -19 -20 36 ) ( -20 -20 37 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -28 ] [ 0 0 -1 -16 ] 0 1 1
+( 12 -20 64 ) ( 56 108 40 ) ( 56 -20 40 ) PSX-Horror-Textures/128/wood_dark_128 [ 0.8778955729143844 0 -0.4788521306805733 16.431025 ] [ 0 -1 0 0 ] 270 1 1
+( 56 -24 36 ) ( 56 -24 37 ) ( 56 -23 36 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 270 1 1
 }
 // brush 37
 {
-( 80 -20 48 ) ( 80 -20 40 ) ( 80 108 40 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( 8 -24 56 ) ( 8 -24 68 ) ( 136 -24 68 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 -4 ] [ 0 0 -1 0 ] 270 1 1
-( 8 -64 24 ) ( 9 -64 24 ) ( 8 -63 24 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 4 ] [ 0 -1 0 0 ] 180 1 1
-( 12 -20 52 ) ( 13 -20 52 ) ( 12 -20 53 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 4 ] [ 0 0 -1 0 ] 180 1 1
-( 44 -20 72 ) ( 88 108 48 ) ( 88 -20 48 ) PSX-Horror-Textures/128/wood_dark_128 [ 0.8778955729143844 0 -0.4788521306805733 -4 ] [ 0 -1 0 0 ] 90 1 1
-( 88 -24 52 ) ( 88 -24 53 ) ( 88 -23 52 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 48 -20 32 ) ( 48 -20 24 ) ( 48 108 24 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 -16.000002 ] 90 1 1
+( -24 -24 40 ) ( -24 -24 52 ) ( 104 -24 52 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 28 ] [ 0 0 -1 -15.999998 ] 90 1 1
+( -24 -64 8 ) ( -23 -64 8 ) ( -24 -63 8 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -28 ] [ 0 -1 0 0 ] 0 1 1
+( -20 -20 36 ) ( -19 -20 36 ) ( -20 -20 37 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -28 ] [ 0 0 -1 -15.999998 ] 0 1 1
+( 12 -20 56 ) ( 56 108 32 ) ( 56 -20 32 ) PSX-Horror-Textures/128/wood_dark_128 [ 0.8778955729143844 0 -0.4788521306805733 16.431025 ] [ 0 -1 0 0 ] 270 1 1
+( 56 -24 36 ) ( 56 -24 37 ) ( 56 -23 36 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 270 1 1
 }
 // brush 38
 {
-( 64 -20 56 ) ( 64 -20 52 ) ( 64 108 52 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 90 1 1
-( 8 -24 56 ) ( 8 -24 68 ) ( 136 -24 68 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 -4 ] [ 0 0 -1 0 ] 270 1 1
-( 8 -64 24 ) ( 9 -64 24 ) ( 8 -63 24 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 4 ] [ 0 -1 0 0 ] 180 1 1
-( 12 -20 52 ) ( 13 -20 52 ) ( 12 -20 53 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 4 ] [ 0 0 -1 0 ] 180 1 1
-( 44 -20 72 ) ( 88 108 48 ) ( 88 -20 48 ) PSX-Horror-Textures/128/wood_dark_128 [ 0.8778955729143844 0 -0.4788521306805733 -4 ] [ 0 -1 0 0 ] 90 1 1
-( 72 -20 52 ) ( 72 108 44 ) ( 72 -20 44 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 32 -20 40 ) ( 32 -20 36 ) ( 32 108 36 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 -16.000002 ] 270 1 1
+( -24 -24 40 ) ( -24 -24 52 ) ( 104 -24 52 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 28 ] [ 0 0 -1 -15.999998 ] 90 1 1
+( -24 -64 8 ) ( -23 -64 8 ) ( -24 -63 8 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -28 ] [ 0 -1 0 0 ] 0 1 1
+( -20 -20 36 ) ( -19 -20 36 ) ( -20 -20 37 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -28 ] [ 0 0 -1 -15.999998 ] 0 1 1
+( 12 -20 56 ) ( 56 108 32 ) ( 56 -20 32 ) PSX-Horror-Textures/128/wood_dark_128 [ 0.8778955729143844 0 -0.4788521306805733 16.431025 ] [ 0 -1 0 0 ] 270 1 1
+( 40 -20 36 ) ( 40 108 28 ) ( 40 -20 28 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 270 1 1
 }
 // brush 39
 {
-( 48 -24 64 ) ( 48 104 76 ) ( 48 -24 76 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
-( 8 -24 56 ) ( 8 -24 68 ) ( 136 -24 68 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 -4 ] [ 0 0 -1 0 ] 270 1 1
-( 8 -64 24 ) ( 9 -64 24 ) ( 8 -63 24 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 4 ] [ 0 -1 0 0 ] 180 1 1
-( 12 -20 52 ) ( 13 -20 52 ) ( 12 -20 53 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 4 ] [ 0 0 -1 0 ] 180 1 1
-( 44 -20 72 ) ( 88 108 48 ) ( 88 -20 48 ) PSX-Horror-Textures/128/wood_dark_128 [ 0.8778955729143844 0 -0.4788521306805733 -4 ] [ 0 -1 0 0 ] 90 1 1
-( 56 -20 60 ) ( 56 108 52 ) ( 56 -20 52 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 16 -24 48 ) ( 16 104 60 ) ( 16 -24 60 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 -1 0 0 ] [ 0 0 -1 -16.000002 ] 0 1 1
+( -24 -24 40 ) ( -24 -24 52 ) ( 104 -24 52 ) PSX-Horror-Textures/128/wood_dark_128 [ 1 0 0 28 ] [ 0 0 -1 -15.999998 ] 90 1 1
+( -24 -64 8 ) ( -23 -64 8 ) ( -24 -63 8 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -28 ] [ 0 -1 0 0 ] 0 1 1
+( -20 -20 36 ) ( -19 -20 36 ) ( -20 -20 37 ) PSX-Horror-Textures/128/wood_dark_128 [ -1 0 0 -28 ] [ 0 0 -1 -15.999998 ] 0 1 1
+( 12 -20 56 ) ( 56 108 32 ) ( 56 -20 32 ) PSX-Horror-Textures/128/wood_dark_128 [ 0.8778955729143844 0 -0.4788521306805733 16.431025 ] [ 0 -1 0 0 ] 270 1 1
+( 24 -20 44 ) ( 24 108 36 ) ( 24 -20 36 ) PSX-Horror-Textures/128/wood_dark_128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
 }
 // brush 40
 {
-( -288 -260 16 ) ( -288 -259 16 ) ( -288 -260 17 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
-( -288 -260 16 ) ( -288 -260 17 ) ( -287 -260 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 16 ] [ 0 0 -1 0 ] 180 1 1
-( -288 -260 16 ) ( -287 -260 16 ) ( -288 -259 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -16 ] [ 0 -1 0 0 ] 180 1 1
-( -80 -256 124 ) ( -80 -255 124 ) ( -79 -256 124 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 16 ] [ 0 -1 0 0 ] 0 1 1
-( -80 -256 20 ) ( -79 -256 20 ) ( -80 -256 21 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -16 ] [ 0 0 -1 0 ] 180 1 1
-( -80 -256 20 ) ( -80 -256 21 ) ( -80 -255 20 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( -320 -260 0 ) ( -320 -259 0 ) ( -320 -260 1 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 0 1 1
+( -320 -260 0 ) ( -320 -260 1 ) ( -319 -260 0 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 48 ] [ 0 0 -1 -16 ] 0 1 1
+( -320 -260 0 ) ( -319 -260 0 ) ( -320 -259 0 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -48 ] [ 0 -1 0 0 ] 0 1 1
+( -112 -256 108 ) ( -112 -255 108 ) ( -111 -256 108 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 48 ] [ 0 -1 0 0 ] 180 1 1
+( -112 -256 4 ) ( -111 -256 4 ) ( -112 -256 5 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -48 ] [ 0 0 -1 -16 ] 0 1 1
+( -112 -256 4 ) ( -112 -256 5 ) ( -112 -255 4 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 0 1 1
 }
 // brush 41
 {
-( -192 -132 16 ) ( -192 -131 16 ) ( -192 -132 17 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( -192 -132 16 ) ( -192 -132 17 ) ( -191 -132 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( -192 -132 16 ) ( -191 -132 16 ) ( -192 -131 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( -84 -128 116 ) ( -84 -127 116 ) ( -83 -128 116 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
-( -84 -128 20 ) ( -83 -128 20 ) ( -84 -128 21 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( -84 -128 20 ) ( -84 -128 21 ) ( -84 -127 20 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -224 -132 0 ) ( -224 -131 0 ) ( -224 -132 1 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( -224 -132 0 ) ( -224 -132 1 ) ( -223 -132 0 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( -224 -132 0 ) ( -223 -132 0 ) ( -224 -131 0 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( -116 -128 100 ) ( -116 -127 100 ) ( -115 -128 100 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 -1 0 0 ] 90 1 1
+( -116 -128 4 ) ( -115 -128 4 ) ( -116 -128 5 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( -116 -128 4 ) ( -116 -128 5 ) ( -116 -127 4 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 42
 {
-( -84 -256 16 ) ( -84 -255 16 ) ( -84 -256 17 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
-( -84 -256 16 ) ( -84 -256 17 ) ( -83 -256 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
-( -84 -256 16 ) ( -83 -256 16 ) ( -84 -255 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
-( -84 -128 116 ) ( 44 -256 124 ) ( -84 -256 124 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 -0.9980525784828886 0.06237828615518054 0 ] 0 1 1
-( -80 -128 20 ) ( -79 -128 20 ) ( -80 -128 21 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
-( -80 -128 20 ) ( -80 -128 21 ) ( -80 -127 20 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( -116 -256 0 ) ( -116 -255 0 ) ( -116 -256 1 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 0 1 1
+( -116 -256 0 ) ( -116 -256 1 ) ( -115 -256 0 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 0 1 1
+( -116 -256 0 ) ( -115 -256 0 ) ( -116 -255 0 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 0 1 1
+( -116 -128 100 ) ( 12 -256 108 ) ( -116 -256 108 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 -0.9980525784828886 0.06237828615518054 0.99806213 ] 180 1 1
+( -112 -128 4 ) ( -111 -128 4 ) ( -112 -128 5 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 0 1 1
+( -112 -128 4 ) ( -112 -128 5 ) ( -112 -127 4 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 0 1 1
 }
 // brush 43
 {
-( -288 -256 16 ) ( -288 -255 16 ) ( -288 -256 17 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 90 1 1
-( -288 -256 16 ) ( -288 -256 17 ) ( -287 -256 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 76 ] [ 0 0 -1 0 ] 90 1 1
-( -288 -256 16 ) ( -287 -256 16 ) ( -288 -255 16 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -76 ] [ 0 -1 0 0 ] 90 1 1
-( -288 -128 116 ) ( -160 -256 124 ) ( -288 -256 124 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 76 ] [ 0 -0.9980525784828886 0.06237828615518054 0 ] 270 1 1
-( -284 -128 20 ) ( -283 -128 20 ) ( -284 -128 21 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -76 ] [ 0 0 -1 0 ] 90 1 1
-( -284 -128 20 ) ( -284 -128 21 ) ( -284 -127 20 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( -320 -256 0 ) ( -320 -255 0 ) ( -320 -256 1 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 270 1 1
+( -320 -256 0 ) ( -320 -256 1 ) ( -319 -256 0 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 108 ] [ 0 0 -1 -16 ] 270 1 1
+( -320 -256 0 ) ( -319 -256 0 ) ( -320 -255 0 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -108 ] [ 0 -1 0 0 ] 270 1 1
+( -320 -128 100 ) ( -192 -256 108 ) ( -320 -256 108 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 108 ] [ 0 -0.9980525784828886 0.06237828615518054 0.99806213 ] 90 1 1
+( -316 -128 4 ) ( -315 -128 4 ) ( -316 -128 5 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -108 ] [ 0 0 -1 -16 ] 270 1 1
+( -316 -128 4 ) ( -316 -128 5 ) ( -316 -127 4 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 270 1 1
 }
 // brush 44
 {
-( -292 -260 124 ) ( -292 -259 124 ) ( -292 -260 125 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
-( -284 -276 124 ) ( -284 -276 125 ) ( -283 -276 124 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( -84 -256 124 ) ( 44 -128 116 ) ( -84 -128 116 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ -1 0 0 -263.11096 ] [ 0 -0.9980525784828886 0.06237828615518054 -6.9866114 ] 0 0.5625005 1
-( -284 -260 116 ) ( -283 -260 116 ) ( -284 -259 116 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ -1 0 0 -263.1111 ] [ 0 -1 0 -24 ] 0 0.5625 1
-( -288 -120 120 ) ( -160 -268 128 ) ( -288 -268 128 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 1 0 0 0 ] [ 0 -0.9985422732775083 0.05397525801500045 0 ] 180 1 1
-( -80 -108 128 ) ( -79 -108 128 ) ( -80 -108 129 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( -76 -124 128 ) ( -76 -124 129 ) ( -76 -123 128 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( -324 -260 108 ) ( -324 -259 108 ) ( -324 -260 109 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 0 1 1
+( -316 -276 108 ) ( -316 -276 109 ) ( -315 -276 108 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( -116 -256 108 ) ( 12 -128 100 ) ( -116 -128 100 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ -1 0 0 -63.999786 ] [ 0 -0.9980525784828886 0.06237828615518054 -5.988571 ] 180 0.5625005 1
+( -316 -260 100 ) ( -315 -260 100 ) ( -316 -259 100 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ -1 0 0 -64 ] [ 0 -1 0 -24 ] 180 0.5625 1
+( -320 -120 104 ) ( -192 -268 112 ) ( -320 -268 112 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 1 0 0 32 ] [ 0 -0.9985422732775083 0.05397525801500045 0.8636017 ] 0 1 1
+( -112 -108 112 ) ( -111 -108 112 ) ( -112 -108 113 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 90 1 1
+( -108 -124 112 ) ( -108 -124 113 ) ( -108 -123 112 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Roofs/Roofs_24-128x128" [ 0 1 0 0 ] [ 0 0 -1 -16 ] 270 1 1
 }
 // brush 45
 {
-( 8 -224 48 ) ( 8 -223 48 ) ( 8 -224 49 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_09-128x128" [ 0 -1 6.890185696795333e-16 16 ] [ 0 -6.890185696795333e-16 -1 0 ] 0 1 1
-( 0 -180 48 ) ( 0 -180 49 ) ( 1 -180 48 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_09-128x128" [ 1 0 0 -12 ] [ 0 -6.890185696795333e-16 -1 0 ] 0 1 1
-( 0 -224 48 ) ( 1 -224 48 ) ( 0 -223 48 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_09-128x128" [ -1 0 0 12 ] [ 0 -1 6.890185696795333e-16 16 ] 90 1 1
-( 44 -116 52 ) ( 44 -115 52 ) ( 45 -116 52 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_09-128x128" [ 1 0 0 -12 ] [ 0 -1 6.890185696795333e-16 16 ] 90 1 1
-( 44 -116 52 ) ( 45 -116 52 ) ( 44 -116 53 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_09-128x128" [ -1 0 0 12 ] [ 0 -6.890185696795333e-16 -1 0 ] 90 1 1
-( 40 -116 52 ) ( 40 -116 53 ) ( 40 -115 52 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_09-128x128" [ 0 1 -6.890185696795333e-16 -16 ] [ 0 -6.890185696795333e-16 -1 0 ] 0 1 1
+( -24 -224 32 ) ( -24 -223 32 ) ( -24 -224 33 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_09-128x128" [ 0 -1 6.890185696795333e-16 16 ] [ 0 -6.890185696795333e-16 -1 -16 ] 180 1 1
+( -32 -180 32 ) ( -32 -180 33 ) ( -31 -180 32 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_09-128x128" [ 1 0 0 20 ] [ 0 -6.890185696795333e-16 -1 -16 ] 180 1 1
+( -32 -224 32 ) ( -31 -224 32 ) ( -32 -223 32 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_09-128x128" [ -1 0 0 -20 ] [ 0 -1 6.890185696795333e-16 16 ] 270 1 1
+( 12 -116 36 ) ( 12 -115 36 ) ( 13 -116 36 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_09-128x128" [ 1 0 0 20 ] [ 0 -1 6.890185696795333e-16 16 ] 270 1 1
+( 12 -116 36 ) ( 13 -116 36 ) ( 12 -116 37 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_09-128x128" [ -1 0 0 -20 ] [ 0 -6.890185696795333e-16 -1 -16 ] 270 1 1
+( 8 -116 36 ) ( 8 -116 37 ) ( 8 -115 36 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_09-128x128" [ 0 1 -6.890185696795333e-16 -16 ] [ 0 -6.890185696795333e-16 -1 -16 ] 180 1 1
 }
 // brush 46
 {
-( 32 -144 52 ) ( 32 -143 52 ) ( 32 -144 53 ) PSX-Horror-Textures/128/metal_riveted_128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 32 -144 52 ) ( 32 -144 53 ) ( 33 -144 52 ) PSX-Horror-Textures/128/metal_riveted_128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 32 -144 52 ) ( 33 -144 52 ) ( 32 -143 52 ) PSX-Horror-Textures/128/metal_riveted_128 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 36 -140 56 ) ( 36 -139 56 ) ( 37 -140 56 ) PSX-Horror-Textures/128/metal_riveted_128 [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 36 -140 56 ) ( 37 -140 56 ) ( 36 -140 57 ) PSX-Horror-Textures/128/metal_riveted_128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 36 -140 56 ) ( 36 -140 57 ) ( 36 -139 56 ) PSX-Horror-Textures/128/metal_riveted_128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 0 -144 36 ) ( 0 -143 36 ) ( 0 -144 37 ) PSX-Horror-Textures/128/metal_riveted_128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( 0 -144 36 ) ( 0 -144 37 ) ( 1 -144 36 ) PSX-Horror-Textures/128/metal_riveted_128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( 0 -144 36 ) ( 1 -144 36 ) ( 0 -143 36 ) PSX-Horror-Textures/128/metal_riveted_128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 4 -140 40 ) ( 4 -139 40 ) ( 5 -140 40 ) PSX-Horror-Textures/128/metal_riveted_128 [ 1 0 0 32 ] [ 0 -1 0 0 ] 180 1 1
+( 4 -140 40 ) ( 5 -140 40 ) ( 4 -140 41 ) PSX-Horror-Textures/128/metal_riveted_128 [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 4 -140 40 ) ( 4 -140 41 ) ( 4 -139 40 ) PSX-Horror-Textures/128/metal_riveted_128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 47
 {
-( 8 -116 48 ) ( 8 -115 48 ) ( 8 -116 49 ) clip [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 8 -116 48 ) ( 8 -116 49 ) ( 9 -116 48 ) clip [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 8 -116 48 ) ( 9 -116 48 ) ( 8 -115 48 ) clip [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 8 -116 52 ) ( 8 -112 48 ) ( 136 -112 48 ) clip [ 1 0 0 0 ] [ 0 -0.7071067811865476 0.7071067811865476 0 ] 0 1 1
-( 40 -112 52 ) ( 40 -112 53 ) ( 40 -111 52 ) clip [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -24 -116 32 ) ( -24 -115 32 ) ( -24 -116 33 ) clip [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( -24 -116 32 ) ( -24 -116 33 ) ( -23 -116 32 ) clip [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( -24 -116 32 ) ( -23 -116 32 ) ( -24 -115 32 ) clip [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( -24 -116 36 ) ( -24 -112 32 ) ( 104 -112 32 ) clip [ 1 0 0 32 ] [ 0 -0.7071067811865476 0.7071067811865476 11.313713 ] 180 1 1
+( 8 -112 36 ) ( 8 -112 37 ) ( 8 -111 36 ) clip [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 48
 {
-( 8 -116 52 ) ( 4 -116 48 ) ( 4 12 48 ) clip [ 0.7071067811865476 0 0.7071067811865476 0 ] [ 0 -1 0 0 ] 0 1 1
-( 4 -180 48 ) ( 4 -180 49 ) ( 5 -180 48 ) clip [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 4 -180 48 ) ( 5 -180 48 ) ( 4 -179 48 ) clip [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 8 -116 52 ) ( 9 -116 52 ) ( 8 -116 53 ) clip [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 8 -116 52 ) ( 8 -116 53 ) ( 8 -115 52 ) clip [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -24 -116 36 ) ( -28 -116 32 ) ( -28 12 32 ) clip [ 0.7071067811865476 0 0.7071067811865476 33.941128 ] [ 0 -1 0 0 ] 180 1 1
+( -28 -180 32 ) ( -28 -180 33 ) ( -27 -180 32 ) clip [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( -28 -180 32 ) ( -27 -180 32 ) ( -28 -179 32 ) clip [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( -24 -116 36 ) ( -23 -116 36 ) ( -24 -116 37 ) clip [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( -24 -116 36 ) ( -24 -116 37 ) ( -24 -115 36 ) clip [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 49
 {
-( 8 -184 48 ) ( 8 -183 48 ) ( 8 -184 49 ) clip [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 8 -180 52 ) ( 136 -182 50 ) ( 8 -182 50 ) clip [ 1 0 0 0 ] [ 0 -0.7071067811865476 -0.7071067811865476 0 ] 0 1 1
-( 8 -184 48 ) ( 9 -184 48 ) ( 8 -183 48 ) clip [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 40 -180 52 ) ( 41 -180 52 ) ( 40 -180 53 ) clip [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 40 -180 52 ) ( 40 -180 53 ) ( 40 -179 52 ) clip [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -24 -184 32 ) ( -24 -183 32 ) ( -24 -184 33 ) clip [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( -24 -180 36 ) ( 104 -182 34 ) ( -24 -182 34 ) clip [ 1 0 0 32 ] [ 0 -0.7071067811865476 -0.7071067811865476 -11.313705 ] 180 1 1
+( -24 -184 32 ) ( -23 -184 32 ) ( -24 -183 32 ) clip [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 8 -180 36 ) ( 9 -180 36 ) ( 8 -180 37 ) clip [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 8 -180 36 ) ( 8 -180 37 ) ( 8 -179 36 ) clip [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 50
 {
-( 44 -116 52 ) ( 45 -116 52 ) ( 44 -116 53 ) clip [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 40 -180 48 ) ( 40 -179 48 ) ( 40 -180 49 ) clip [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 40 -180 48 ) ( 40 -180 49 ) ( 41 -180 48 ) clip [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 40 -180 48 ) ( 41 -180 48 ) ( 40 -179 48 ) clip [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 40 -180 52 ) ( 42 -52 50 ) ( 42 -180 50 ) clip [ 0.7071067811865476 0 -0.7071067811865476 0 ] [ 0 -1 0 0 ] 0 1 1
+( 8 -180 32 ) ( 8 -179 32 ) ( 8 -180 33 ) clip [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( 8 -180 32 ) ( 8 -180 33 ) ( 9 -180 32 ) clip [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( 8 -180 32 ) ( 9 -180 32 ) ( 8 -179 32 ) clip [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 12 -116 36 ) ( 13 -116 36 ) ( 12 -116 37 ) clip [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 8 -180 36 ) ( 10 -52 34 ) ( 10 -180 34 ) clip [ 0.7071067811865476 0 -0.7071067811865476 11.313707 ] [ 0 -1 0 0 ] 180 1 1
 }
 // brush 51
 {
-( 128 -256 48 ) ( 128 -255 48 ) ( 128 -256 49 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 128 -256 48 ) ( 128 -256 49 ) ( 129 -256 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 132 -168 152 ) ( 260 -256 130 ) ( 132 -256 130 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 -0.9701425001453319 -0.24253562503633297 0 ] 180 1 1
-( 128 -256 48 ) ( 129 -256 48 ) ( 128 -255 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 132 -168 128 ) ( 132 -168 116 ) ( 260 -168 116 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 132 -128 52 ) ( 132 -128 53 ) ( 132 -127 52 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 96 -256 32 ) ( 96 -255 32 ) ( 96 -256 33 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( 96 -256 32 ) ( 96 -256 33 ) ( 97 -256 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( 100 -168 136 ) ( 228 -256 114 ) ( 100 -256 114 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 -0.9701425001453319 -0.24253562503633297 -3.8805695 ] 0 1 1
+( 96 -256 32 ) ( 97 -256 32 ) ( 96 -255 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 100 -168 112 ) ( 100 -168 100 ) ( 228 -168 100 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 100 -128 36 ) ( 100 -128 37 ) ( 100 -127 36 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 52
 {
-( 128 -256 48 ) ( 128 -255 48 ) ( 128 -256 49 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 132 -168 128 ) ( 260 -168 116 ) ( 132 -168 116 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 128 -256 48 ) ( 129 -256 48 ) ( 128 -255 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 132 -151 128 ) ( 132 -146 128 ) ( 260 -146 128 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
-( 132 -128 52 ) ( 133 -128 52 ) ( 132 -128 53 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 132 -128 52 ) ( 132 -128 53 ) ( 132 -127 52 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 96 -256 32 ) ( 96 -255 32 ) ( 96 -256 33 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( 100 -168 112 ) ( 228 -168 100 ) ( 100 -168 100 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( 96 -256 32 ) ( 97 -256 32 ) ( 96 -255 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 100 -151 112 ) ( 100 -146 112 ) ( 228 -146 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 -1 0 0 ] 0 1 1
+( 100 -128 36 ) ( 101 -128 36 ) ( 100 -128 37 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 100 -128 36 ) ( 100 -128 37 ) ( 100 -127 36 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 53
 {
-( 128 -256 48 ) ( 128 -255 48 ) ( 128 -256 49 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 132 -168 128 ) ( 260 -168 116 ) ( 132 -168 116 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 132 -151 128 ) ( 260 -146 128 ) ( 132 -146 128 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 132 -168 152 ) ( 132 -128 142 ) ( 260 -128 142 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 -0.9701425001453319 0.24253562503633297 0 ] 180 1 1
-( 132 -128 52 ) ( 132 -128 53 ) ( 132 -127 52 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 96 -256 32 ) ( 96 -255 32 ) ( 96 -256 33 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( 100 -168 112 ) ( 228 -168 100 ) ( 100 -168 100 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( 100 -151 112 ) ( 228 -146 112 ) ( 100 -146 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 100 -168 136 ) ( 100 -128 126 ) ( 228 -128 126 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 -0.9701425001453319 0.24253562503633297 3.8805695 ] 0 1 1
+( 100 -128 36 ) ( 100 -128 37 ) ( 100 -127 36 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 54
 {
-( 128 -88 48 ) ( 128 -87 48 ) ( 128 -88 49 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 128 -88 48 ) ( 128 -88 49 ) ( 129 -88 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 128 -88 48 ) ( 129 -88 48 ) ( 128 -87 48 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 132 -72 128 ) ( 132 -71 128 ) ( 133 -72 128 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
-( 132 -72 52 ) ( 133 -72 52 ) ( 132 -72 53 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 132 -72 52 ) ( 132 -72 53 ) ( 132 -71 52 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 96 -88 32 ) ( 96 -87 32 ) ( 96 -88 33 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( 96 -88 32 ) ( 96 -88 33 ) ( 97 -88 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( 96 -88 32 ) ( 97 -88 32 ) ( 96 -87 32 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 100 -72 112 ) ( 100 -71 112 ) ( 101 -72 112 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 1 0 0 32 ] [ 0 -1 0 0 ] 90 1 1
+( 100 -72 36 ) ( 101 -72 36 ) ( 100 -72 37 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 100 -72 36 ) ( 100 -72 37 ) ( 100 -71 36 ) screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Metal/Horror_Metal_05-128x128 [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 55
 {
-( 396 -216 48 ) ( 396 -88 68 ) ( 396 -216 68 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 312 -256 48 ) ( 312 -256 49 ) ( 313 -256 48 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 312 -256 48 ) ( 313 -256 48 ) ( 312 -255 48 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 372 -216 68 ) ( 368 -216 68 ) ( 368 -88 68 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
-( 408 -216 52 ) ( 409 -216 52 ) ( 408 -216 53 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 408 -216 52 ) ( 408 -216 53 ) ( 408 -215 52 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 364 -216 32 ) ( 364 -88 52 ) ( 364 -216 52 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( 280 -256 32 ) ( 280 -256 33 ) ( 281 -256 32 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( 280 -256 32 ) ( 281 -256 32 ) ( 280 -255 32 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 340 -216 52 ) ( 336 -216 52 ) ( 336 -88 52 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 1 0 0 32 ] [ 0 -1 0 0 ] 0 1 1
+( 376 -216 36 ) ( 377 -216 36 ) ( 376 -216 37 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 376 -216 36 ) ( 376 -216 37 ) ( 376 -215 36 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 56
 {
-( 324 -216 68 ) ( 324 -216 64 ) ( 324 -88 64 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 312 -256 48 ) ( 312 -256 49 ) ( 313 -256 48 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 372 -216 68 ) ( 368 -88 68 ) ( 368 -216 68 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 408 -216 80 ) ( 408 -215 80 ) ( 409 -216 80 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -3.160419668329917e-08 -0.9999999999999991 0 -563.2003 ] [ -0.9999999999999991 3.160419668329917e-08 0 831.99927 ] 270 0.31249985 0.5625006
-( 408 -216 52 ) ( 409 -216 52 ) ( 408 -216 53 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1.1924880360947299e-08 -0 0.9999999999999999 -563.2003 ] [ -0.9999999999999999 0 -1.1924880360947299e-08 831.99927 ] 270 0.31249985 0.5625006
-( 396 -216 48 ) ( 396 -216 68 ) ( 396 -88 68 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 292 -216 52 ) ( 292 -216 48 ) ( 292 -88 48 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( 280 -256 32 ) ( 280 -256 33 ) ( 281 -256 32 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( 340 -216 52 ) ( 336 -88 52 ) ( 336 -216 52 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 376 -216 64 ) ( 376 -215 64 ) ( 377 -216 64 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -3.160419668329917e-08 -0.9999999999999991 0 -51.200317 ] [ -0.9999999999999991 3.160419668329917e-08 0 7.1104736 ] 90 0.31249985 0.5625006
+( 376 -216 36 ) ( 377 -216 36 ) ( 376 -216 37 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1.1924880360947299e-08 0 0.9999999999999999 0 ] [ -0.9999999999999999 0 -1.1924880360947299e-08 7.1104126 ] 90 0.31249985 0.5625006
+( 364 -216 32 ) ( 364 -216 52 ) ( 364 -88 52 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 57
 {
-( 396 -216 48 ) ( 396 -88 68 ) ( 396 -216 68 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 312 -256 48 ) ( 312 -256 49 ) ( 313 -256 48 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 372 -216 68 ) ( 368 -88 68 ) ( 368 -216 68 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 408 -216 80 ) ( 408 -215 80 ) ( 409 -216 80 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -4.371139006309477e-08 -0.999999999999999 0 -563.2003 ] [ -0.999999999999999 4.371139006309477e-08 0 831.99927 ] 270 0.31249985 0.5625006
-( 408 -216 52 ) ( 409 -216 52 ) ( 408 -216 53 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 408 -216 52 ) ( 408 -216 53 ) ( 408 -215 52 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 364 -216 32 ) ( 364 -88 52 ) ( 364 -216 52 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( 280 -256 32 ) ( 280 -256 33 ) ( 281 -256 32 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( 340 -216 52 ) ( 336 -88 52 ) ( 336 -216 52 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 376 -216 64 ) ( 376 -215 64 ) ( 377 -216 64 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -4.371139006309477e-08 -0.999999999999999 0 -51.200317 ] [ -0.999999999999999 4.371139006309477e-08 0 7.1104126 ] 90 0.31249985 0.5625006
+( 376 -216 36 ) ( 377 -216 36 ) ( 376 -216 37 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 376 -216 36 ) ( 376 -216 37 ) ( 376 -215 36 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 58
 {
-( 312 -256 48 ) ( 312 -255 48 ) ( 312 -256 49 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 312 -256 48 ) ( 312 -256 49 ) ( 313 -256 48 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 372 -216 68 ) ( 368 -88 68 ) ( 368 -216 68 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 408 -216 80 ) ( 408 -215 80 ) ( 409 -216 80 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -4.371139006309477e-08 -0.999999999999999 0 -563.2003 ] [ -0.999999999999999 4.371139006309477e-08 0 831.99927 ] 270 0.31249985 0.5625006
-( 408 -216 52 ) ( 409 -216 52 ) ( 408 -216 53 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 324 -216 68 ) ( 324 -88 64 ) ( 324 -216 64 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 280 -256 32 ) ( 280 -255 32 ) ( 280 -256 33 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( 280 -256 32 ) ( 280 -256 33 ) ( 281 -256 32 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( 340 -216 52 ) ( 336 -88 52 ) ( 336 -216 52 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 376 -216 64 ) ( 376 -215 64 ) ( 377 -216 64 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -4.371139006309477e-08 -0.999999999999999 0 -51.200317 ] [ -0.999999999999999 4.371139006309477e-08 0 7.1104736 ] 90 0.31249985 0.5625006
+( 376 -216 36 ) ( 377 -216 36 ) ( 376 -216 37 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 292 -216 52 ) ( 292 -88 48 ) ( 292 -216 48 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 59
 {
-( 312 -256 48 ) ( 312 -255 48 ) ( 312 -256 49 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 312 -256 48 ) ( 312 -256 49 ) ( 313 -256 48 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 312 -256 48 ) ( 313 -256 48 ) ( 312 -255 48 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 372 -216 68 ) ( 368 -216 68 ) ( 368 -88 68 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
-( 312 -244 64 ) ( 312 -244 56 ) ( 440 -244 56 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 324 -216 68 ) ( 324 -88 64 ) ( 324 -216 64 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 280 -256 32 ) ( 280 -255 32 ) ( 280 -256 33 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( 280 -256 32 ) ( 280 -256 33 ) ( 281 -256 32 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( 280 -256 32 ) ( 281 -256 32 ) ( 280 -255 32 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 340 -216 52 ) ( 336 -216 52 ) ( 336 -88 52 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 1 0 0 32 ] [ 0 -1 0 0 ] 0 1 1
+( 280 -244 48 ) ( 280 -244 40 ) ( 408 -244 40 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 292 -216 52 ) ( 292 -88 48 ) ( 292 -216 48 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 60
 {
-( 312 -256 48 ) ( 312 -255 48 ) ( 312 -256 49 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 312 -228 64 ) ( 440 -228 60 ) ( 312 -228 60 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 312 -256 48 ) ( 313 -256 48 ) ( 312 -255 48 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 372 -216 68 ) ( 368 -216 68 ) ( 368 -88 68 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
-( 408 -216 52 ) ( 409 -216 52 ) ( 408 -216 53 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 324 -216 68 ) ( 324 -88 64 ) ( 324 -216 64 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 280 -256 32 ) ( 280 -255 32 ) ( 280 -256 33 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( 280 -228 48 ) ( 408 -228 44 ) ( 280 -228 44 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( 280 -256 32 ) ( 281 -256 32 ) ( 280 -255 32 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 340 -216 52 ) ( 336 -216 52 ) ( 336 -88 52 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 1 0 0 32 ] [ 0 -1 0 0 ] 0 1 1
+( 376 -216 36 ) ( 377 -216 36 ) ( 376 -216 37 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 292 -216 52 ) ( 292 -88 48 ) ( 292 -216 48 ) "screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_10-128x128" [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 61
 {
-( 54 -72 112 ) ( 54 -72 113 ) ( 54 -73 112 ) tamal_PSX_Horror_Textures/Wood/wood_planks_rotten_128 [ -1.071875439572191e-15 -0.9999999999999654 2.6453776087037584e-07 7.0000076 ] [ -2.8355152871638706e-22 -2.6453776087037584e-07 -0.9999999999999654 67.69867 ] 270 1 2.5685463
-( 118 -74 96 ) ( 246 -74 92 ) ( 118 -74 92 ) tamal_PSX_Horror_Textures/Wood/wood_planks_rotten_128 [ 1 -1.0718754395722282e-15 0 -50 ] [ 0 0 -1 -39.083183 ] 270 1 2.5685463
-( 50 -72 70 ) ( 50 -73 70 ) ( 51 -72 70 ) tamal_PSX_Horror_Textures/Wood/wood_planks_rotten_128 [ 1.0718754395722282e-15 1 0 -60 ] [ -1 1.0718754395722282e-15 0 10 ] 90 1 1
-( 78 -92 116 ) ( 79 -92 116 ) ( 78 -93 116 ) tamal_PSX_Horror_Textures/Wood/wood_planks_rotten_128 [ -1.0718754395722282e-15 -1 0 60 ] [ -1 1.0718754395722282e-15 0 10 ] 270 1 1
-( 50 -72 112 ) ( 51 -72 112 ) ( 50 -72 113 ) tamal_PSX_Horror_Textures/Wood/wood_planks_rotten_128 [ -1 1.0718754395722282e-15 0 10 ] [ 0 0 -1 -4 ] 0 1 1
-( 114 -92 116 ) ( 114 -93 116 ) ( 114 -92 117 ) tamal_PSX_Horror_Textures/Wood/wood_planks_rotten_128 [ 1.0718754395722282e-15 1 0 -112 ] [ 0 0 -1 -39.083183 ] 180 1 2.5685463
+( 22 -72 96 ) ( 22 -72 97 ) ( 22 -73 96 ) tamal_PSX_Horror_Textures/Wood/wood_planks_rotten_128 [ -1.071875439572191e-15 -0.9999999999999654 2.6453776087037584e-07 7.0000076 ] [ -2.8355152871638706e-22 -2.6453776087037584e-07 -0.9999999999999654 61.469463 ] 90 1 2.5685463
+( 86 -74 80 ) ( 214 -74 76 ) ( 86 -74 76 ) tamal_PSX_Horror_Textures/Wood/wood_planks_rotten_128 [ 1 -1.0718754395722282e-15 0 -18 ] [ 0 0 -1 -45.31239 ] 90 1 2.5685463
+( 18 -72 54 ) ( 18 -73 54 ) ( 19 -72 54 ) tamal_PSX_Horror_Textures/Wood/wood_planks_rotten_128 [ 1.0718754395722282e-15 1 0 -60 ] [ -1 1.0718754395722282e-15 0 -22 ] 270 1 1
+( 46 -92 100 ) ( 47 -92 100 ) ( 46 -93 100 ) tamal_PSX_Horror_Textures/Wood/wood_planks_rotten_128 [ -1.0718754395722282e-15 -1 0 60 ] [ -1 1.0718754395722282e-15 0 -22 ] 90 1 1
+( 18 -72 96 ) ( 19 -72 96 ) ( 18 -72 97 ) tamal_PSX_Horror_Textures/Wood/wood_planks_rotten_128 [ -1 1.0718754395722282e-15 0 -22 ] [ 0 0 -1 -20 ] 180 1 1
+( 82 -92 100 ) ( 82 -93 100 ) ( 82 -92 101 ) tamal_PSX_Horror_Textures/Wood/wood_planks_rotten_128 [ 1.0718754395722282e-15 1 0 -112 ] [ 0 0 -1 -45.31239 ] 0 1 2.5685463
 }
 // brush 62
 {
-( 448 -64 16 ) ( 448 -63 16 ) ( 448 -64 17 ) clip [ 0 -1 0 0 ] [ 0 0 -1 -4 ] 270 1 1
-( 448 -64 16 ) ( 448 -64 17 ) ( 449 -64 16 ) clip [ 1 0 0 0 ] [ 0 0 -1 -4 ] 270 1 1
-( 448 -64 16 ) ( 449 -64 16 ) ( 448 -63 16 ) clip [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
-( 452 32 20 ) ( 448 32 152 ) ( 448 32 24 ) clip [ -1 0 0 0 ] [ 0 0 -1 -4 ] 270 1 1
-( 448 192 24 ) ( 456 320 16 ) ( 456 192 16 ) clip [ 0.7071067811865476 0 -0.7071067811865476 0 ] [ 0 -1 0 0 ] 180 1 1
+( 416 -64 0 ) ( 416 -63 0 ) ( 416 -64 1 ) clip [ 0 -1 0 0 ] [ 0 0 -1 -20 ] 90 1 1
+( 416 -64 0 ) ( 416 -64 1 ) ( 417 -64 0 ) clip [ 1 0 0 32 ] [ 0 0 -1 -20 ] 90 1 1
+( 416 -64 0 ) ( 417 -64 0 ) ( 416 -63 0 ) clip [ -1 0 0 -32 ] [ 0 -1 0 0 ] 90 1 1
+( 420 32 4 ) ( 416 32 136 ) ( 416 32 8 ) clip [ -1 0 0 -32 ] [ 0 0 -1 -20 ] 90 1 1
+( 416 192 8 ) ( 424 320 0 ) ( 424 192 0 ) clip [ 0.7071067811865476 0 -0.7071067811865476 11.31369 ] [ 0 -1 0 0 ] 0 1 1
 }
 // brush 63
 {
-( 448 -64 16 ) ( 448 -63 16 ) ( 448 -64 17 ) clip [ 0 -1 0 0 ] [ 0 0 -1 -4 ] 270 1 1
-( 452 64 20 ) ( 448 64 24 ) ( 448 64 152 ) clip [ 1 0 0 0 ] [ 0 0 -1 -4 ] 270 1 1
-( 448 -64 16 ) ( 449 -64 16 ) ( 448 -63 16 ) clip [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
-( 452 192 20 ) ( 453 192 20 ) ( 452 192 21 ) clip [ -1 0 0 0 ] [ 0 0 -1 -4 ] 270 1 1
-( 448 192 24 ) ( 456 320 16 ) ( 456 192 16 ) clip [ 0.7071067811865476 0 -0.7071067811865476 0 ] [ 0 -1 0 0 ] 180 1 1
+( 416 -64 0 ) ( 416 -63 0 ) ( 416 -64 1 ) clip [ 0 -1 0 0 ] [ 0 0 -1 -20 ] 90 1 1
+( 420 64 4 ) ( 416 64 8 ) ( 416 64 136 ) clip [ 1 0 0 32 ] [ 0 0 -1 -20 ] 90 1 1
+( 416 -64 0 ) ( 417 -64 0 ) ( 416 -63 0 ) clip [ -1 0 0 -32 ] [ 0 -1 0 0 ] 90 1 1
+( 420 192 4 ) ( 421 192 4 ) ( 420 192 5 ) clip [ -1 0 0 -32 ] [ 0 0 -1 -20 ] 90 1 1
+( 416 192 8 ) ( 424 320 0 ) ( 424 192 0 ) clip [ 0.7071067811865476 0 -0.7071067811865476 11.31369 ] [ 0 -1 0 0 ] 0 1 1
 }
 // brush 64
 {
-( -68 184 20 ) ( -64 312 24 ) ( -64 184 24 ) clip [ 0.7071067811865476 0 0.7071067811865476 0 ] [ 0 -1 0 0 ] 0 1 1
-( -72 -64 16 ) ( -72 -64 17 ) ( -71 -64 16 ) clip [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( -72 -56 16 ) ( -71 -56 16 ) ( -72 -55 16 ) clip [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( -64 184 24 ) ( -63 184 24 ) ( -64 184 25 ) clip [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( -64 184 24 ) ( -64 184 25 ) ( -64 185 24 ) clip [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -100 184 4 ) ( -96 312 8 ) ( -96 184 8 ) clip [ 0.7071067811865476 0 0.7071067811865476 33.941124 ] [ 0 -1 0 0 ] 180 1 1
+( -104 -64 0 ) ( -104 -64 1 ) ( -103 -64 0 ) clip [ 1 0 0 32 ] [ 0 0 -1 -15.999999 ] 90 1 1
+( -104 -56 0 ) ( -103 -56 0 ) ( -104 -55 0 ) clip [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( -96 184 8 ) ( -95 184 8 ) ( -96 184 9 ) clip [ -1 0 0 -32 ] [ 0 0 -1 -15.999999 ] 180 1 1
+( -96 184 8 ) ( -96 184 9 ) ( -96 185 8 ) clip [ 0 1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
 }
 // brush 65
 {
-( 448 32 16 ) ( 448 33 16 ) ( 448 32 17 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 448 32 16 ) ( 448 32 17 ) ( 449 32 16 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 448 32 16 ) ( 449 32 16 ) ( 448 33 16 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 456 64 24 ) ( 456 65 24 ) ( 457 64 24 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 1 0 0 -1152.0005 ] [ 0 -1 0 34.408882 ] 270 0.2692307 0.50629354
-( 456 64 20 ) ( 457 64 20 ) ( 456 64 21 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 640 60 24 ) ( 640 44 24 ) ( 640 44 152 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 416 32 0 ) ( 416 33 0 ) ( 416 32 1 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 180 1 1
+( 416 32 0 ) ( 416 32 1 ) ( 417 32 0 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 1 0 0 32 ] [ 0 0 -1 -16 ] 180 1 1
+( 416 32 0 ) ( 417 32 0 ) ( 416 33 0 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 424 64 8 ) ( 424 65 8 ) ( 425 64 8 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 1 0 0 -9.143311 ] [ 0 -1 0 34.408882 ] 90 0.2692307 0.50629354
+( 424 64 4 ) ( 425 64 4 ) ( 424 64 5 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 608 60 8 ) ( 608 44 8 ) ( 608 44 136 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 0 1 0 0 ] [ 0 0 -1 -16 ] 90 1 1
 }
 // brush 66
 {
-( 640 60 24 ) ( 640 44 152 ) ( 640 44 24 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
-( 448 32 16 ) ( 448 32 17 ) ( 449 32 16 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
-( 448 32 16 ) ( 449 32 16 ) ( 448 33 16 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ -1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
-( 456 64 20 ) ( 457 64 20 ) ( 456 64 21 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ -1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
-( 640 32 24 ) ( 672 160 16 ) ( 672 32 16 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 0.9701425001453319 0 -0.24253562503633297 -10.810059 ] [ 0 -1 0 34.408882 ] 90 0.2692307 0.50629354
+( 608 60 8 ) ( 608 44 136 ) ( 608 44 8 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 0 -1 0 0 ] [ 0 0 -1 -16 ] 0 1 1
+( 416 32 0 ) ( 416 32 1 ) ( 417 32 0 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 1 0 0 32 ] [ 0 0 -1 -15.999999 ] 0 1 1
+( 416 32 0 ) ( 417 32 0 ) ( 416 33 0 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ -1 0 0 -32 ] [ 0 -1 0 0 ] 0 1 1
+( 424 64 4 ) ( 425 64 4 ) ( 424 64 5 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ -1 0 0 -32 ] [ 0 0 -1 -15.999999 ] 0 1 1
+( 608 32 8 ) ( 640 160 0 ) ( 640 32 0 ) "screamingbrainstudios/SBS - Photorealistic Texture Pack 1 - 128x128/128x128/Stone/Photoreal_Stone_03-512x512" [ 0.9701425001453319 0 -0.24253562503633297 90.08472 ] [ 0 -1 0 34.408882 ] 270 0.2692307 0.50629354
 }
 // brush 67
 {
-( 456 24 16 ) ( 456 25 16 ) ( 456 24 17 ) clip [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 672 28 20 ) ( 672 32 24 ) ( 800 32 24 ) clip [ 1 0 0 0 ] [ 0 -0.7071067811865476 -0.7071067811865476 0 ] 0 1 1
-( 456 24 16 ) ( 457 24 16 ) ( 456 25 16 ) clip [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 672 32 24 ) ( 673 32 24 ) ( 672 32 25 ) clip [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 640 28 20 ) ( 640 24 16 ) ( 640 24 144 ) clip [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 424 24 0 ) ( 424 25 0 ) ( 424 24 1 ) clip [ 0 -1 0 0 ] [ 0 0 -1 -15.999999 ] 180 1 1
+( 640 28 4 ) ( 640 32 8 ) ( 768 32 8 ) clip [ 1 0 0 32 ] [ 0 -0.7071067811865476 -0.7071067811865476 -11.313707 ] 180 1 1
+( 424 24 0 ) ( 425 24 0 ) ( 424 25 0 ) clip [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 640 32 8 ) ( 641 32 8 ) ( 640 32 9 ) clip [ -1 0 0 -32 ] [ 0 0 -1 -16 ] 180 1 1
+( 608 28 4 ) ( 608 24 0 ) ( 608 24 128 ) clip [ 0 1 0 0 ] [ 0 0 -1 -15.999999 ] 180 1 1
 }
 // brush 68
 {
-( 640 32 16 ) ( 640 32 24 ) ( 640 24 16 ) clip [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 640 32 24 ) ( 672 24 16 ) ( 640 24 16 ) clip [ 1 0 0 0 ] [ 0 -0.7071067811865476 -0.7071067811865476 0 ] 0 1 1
-( 672 24 16 ) ( 672 32 16 ) ( 640 32 16 ) clip [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
-( 640 32 16 ) ( 672 32 16 ) ( 640 32 24 ) clip [ -0.8888888888888892 0 0 -7.1111083 ] [ 0 0 -1 0 ] 90 1 1
-( 640 32 24 ) ( 672 32 16 ) ( 672 24 16 ) clip [ 0.9411764705882338 -2.7755575615628914e-17 -0.23529411764706448 43.294117 ] [ 1.3877787807814457e-17 -1.4142135623730951 0 5.6568565 ] 183.06116 1 1
+( 608 32 0 ) ( 608 32 8 ) ( 608 24 0 ) clip [ 0 -1 0 0 ] [ 0 0 -1 -15.999999 ] 180 1 1
+( 608 32 8 ) ( 640 24 0 ) ( 608 24 0 ) clip [ 1 0 0 32 ] [ 0 -0.7071067811865476 -0.7071067811865476 -11.313709 ] 180 1 1
+( 640 24 0 ) ( 640 32 0 ) ( 608 32 0 ) clip [ -1 0 0 -32 ] [ 0 -1 0 0 ] 180 1 1
+( 608 32 0 ) ( 640 32 0 ) ( 608 32 8 ) clip [ -0.8888888888888892 0 0 -35.555542 ] [ 0 0 -1 -15.999999 ] 270 1 1
+( 608 32 8 ) ( 640 32 0 ) ( 640 24 0 ) clip [ 0.9411764705882338 -2.7755575615628914e-17 -0.23529411764706448 5.6470947 ] [ 1.3877787807814457e-17 -1.4142135623730951 0 5.6568565 ] 3.0611572 1 1
 }
 // brush 69
 {
-( 640 64 24 ) ( 640 64 16 ) ( 640 72 16 ) clip [ 0 -1 0 40 ] [ 0 0 -1 0 ] 270 1 1
-( 640 64 24 ) ( 672 64 16 ) ( 640 64 16 ) clip [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( 672 64 16 ) ( 672 72 16 ) ( 640 72 16 ) clip [ -1 0 0 0 ] [ 0 -1 0 40 ] 270 1 1
-( 640 72 16 ) ( 672 72 16 ) ( 640 64 24 ) clip [ 1 0 0 0 ] [ 0 -0.7071067811865476 0.7071067811865476 40 ] 270 1 1
-( 640 64 24 ) ( 672 72 16 ) ( 672 64 16 ) clip [ 0.9411764705882338 -6.938893903907228e-18 -0.23529411764706445 43.294117 ] [ -1.304512053934559e-15 -1.4142135623730954 -5.10702591327572e-15 38.225395 ] 86.9389 1 1
+( 608 64 8 ) ( 608 64 0 ) ( 608 72 0 ) clip [ 0 -1 0 40 ] [ 0 0 -1 -15.999999 ] 90 1 1
+( 608 64 8 ) ( 640 64 0 ) ( 608 64 0 ) clip [ 1 0 0 32 ] [ 0 0 -1 -15.999999 ] 90 1 1
+( 640 64 0 ) ( 640 72 0 ) ( 608 72 0 ) clip [ -1 0 0 -32 ] [ 0 -1 0 40 ] 90 1 1
+( 608 72 0 ) ( 640 72 0 ) ( 608 64 8 ) clip [ 1 0 0 32 ] [ 0 -0.7071067811865476 0.7071067811865476 51.31371 ] 90 1 1
+( 608 64 8 ) ( 640 72 0 ) ( 640 64 0 ) clip [ 0.9411764705882338 -6.938893903907228e-18 -0.23529411764706445 5.6470947 ] [ -1.304512053934559e-15 -1.4142135623730954 -5.10702591327572e-15 38.225395 ] 266.9389 1 1
 }
 // brush 70
 {
-( 456 64 16 ) ( 456 65 16 ) ( 456 64 17 ) clip [ 0 -1 0 40 ] [ 0 0 -1 0 ] 270 1 1
-( 456 64 16 ) ( 456 64 17 ) ( 457 64 16 ) clip [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
-( 456 64 16 ) ( 457 64 16 ) ( 456 65 16 ) clip [ -1 0 0 0 ] [ 0 -1 0 40 ] 270 1 1
-( 672 64 24 ) ( 672 68 20 ) ( 800 68 20 ) clip [ 1 0 0 0 ] [ 0 -0.7071067811865476 0.7071067811865476 40 ] 270 1 1
-( 640 68 20 ) ( 640 72 144 ) ( 640 72 16 ) clip [ 0 1 0 -40 ] [ 0 0 -1 0 ] 270 1 1
+( 424 64 0 ) ( 424 65 0 ) ( 424 64 1 ) clip [ 0 -1 0 40 ] [ 0 0 -1 -15.999999 ] 90 1 1
+( 424 64 0 ) ( 424 64 1 ) ( 425 64 0 ) clip [ 1 0 0 32 ] [ 0 0 -1 -16 ] 90 1 1
+( 424 64 0 ) ( 425 64 0 ) ( 424 65 0 ) clip [ -1 0 0 -32 ] [ 0 -1 0 40 ] 90 1 1
+( 640 64 8 ) ( 640 68 4 ) ( 768 68 4 ) clip [ 1 0 0 32 ] [ 0 -0.7071067811865476 0.7071067811865476 51.31371 ] 90 1 1
+( 608 68 4 ) ( 608 72 128 ) ( 608 72 0 ) clip [ 0 1 0 -40 ] [ 0 0 -1 -15.999999 ] 90 1 1
 }
 }

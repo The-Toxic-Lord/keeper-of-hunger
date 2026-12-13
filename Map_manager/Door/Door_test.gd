@@ -10,6 +10,7 @@ signal close
 		q_closed = value
 		quaternion = value
 @export var q_open : Quaternion
+@export var pos_open  : Vector3 = Vector3.ZERO
 @export var switch_time : float = 0.5
 
 @export var opened := false
@@ -20,13 +21,15 @@ signal close
 var tween : Tween
 
 func _ready() -> void:
+	position = Vector3.ZERO
 	quaternion = q_closed if !opened else q_open
+	set_collision_layer_value(3, true)
+	set_collision_mask_value(3, true)
 
-func switch(id : int = 0):
+func switch():
 	if !powered:
 		return
 	if locked:
-		check_lock_id(id)
 		return
 	var delta := switch_time
 	if tween and tween.is_running():
@@ -34,14 +37,16 @@ func switch(id : int = 0):
 		tween.kill()
 	tween = create_tween()
 	var targ_q : Quaternion = q_closed if opened else q_open
+	var pos : Vector3 = Vector3.ZERO if opened else pos_open
+	tween.set_parallel()
 	tween.tween_property(self, "quaternion", targ_q, delta)
+	tween.tween_property(self, "position", pos, delta)
 	opened = !opened
 	tween.tween_callback(send_signal)
 
-func check_lock_id(id : int = 0):
+func switch_lock_id(id : int = 0):
 	if lock_id == id:
-		locked = false
-		switch(id)
+		locked = !locked
 
 func send_signal():
 	if opened:

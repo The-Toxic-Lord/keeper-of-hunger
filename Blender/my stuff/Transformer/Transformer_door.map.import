@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://c1hbc2ot7dn6c"
+path="res://.godot/imported/Transformer_door.map-953c904ad474485144dbc5fa0743c9da.tres"
+
+[deps]
+
+source_file="res://Blender/my stuff/Transformer/Transformer_door.map"
+dest_files=["res://.godot/imported/Transformer_door.map-953c904ad474485144dbc5fa0743c9da.tres"]
+
+[params]
+

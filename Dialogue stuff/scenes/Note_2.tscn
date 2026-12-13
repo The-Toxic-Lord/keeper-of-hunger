@@ -1,0 +1,55 @@
+[gd_scene format=4 uid="uid://duhcd4066wegb"]
+
+[ext_resource type="Script" uid="uid://cpjks3fbqsnew" path="res://Dialogue stuff/scenes/Note.gd" id="1_5vddp"]
+[ext_resource type="Shader" uid="uid://ctdyb1myb0ibm" path="res://Dialogue stuff/scenes/Note_2.tres" id="2_gweqk"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vwy4y"]
+size = Vector3(0.5, 0.025360107, 0.42919922)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8mxhi"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_5vpbi"]
+_surfaces = [{
+"aabb": AABB(-1, 0, -1, 2, 0.025415698, 2),
+"format": 34896613377,
+"index_count": 18,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAAAAIABAACAAUABgAEAAUABgAFAAcA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAD//1VVAAD//wAAAAAAAP////9VVQAAAAAAAAAAAAAAAAAAqaoAAP//AACpqgAAAAB9nv//AAD//32e//8AAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_1u514"]
+resource_name = "Note_Plane"
+_surfaces = [{
+"aabb": AABB(-1, 0, -1, 2, 0.025415698, 2),
+"attribute_data": PackedByteArray("AABVVf//AAD//1RVAAAAAAAA/////6mq/////wAAqqoAAKqq//9UVf//qaoAAFVV"),
+"format": 34896613399,
+"index_count": 18,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkA"),
+"material": SubResource("StandardMaterial3D_8mxhi"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 12,
+"vertex_data": PackedByteArray("AAD//1VVjMH//wAAAACMwf////9VVYzBAAAAAAAAjMEAAH2e///1wP//AACpqvXA//99nv//9cAAAAAAqar1wAAAAACpqnG+/////1VVcb7//wAAqapxvgAA//9VVXG+////f////3////9/////f////3////9/////f////3////9/////f////3////9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_5vpbi")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5vddp"]
+render_priority = 0
+shader = ExtResource("2_gweqk")
+
+[node name="Area3D" type="Area3D" unique_id=1533759721]
+script = ExtResource("1_5vddp")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=4638815]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.010994583, 0.021240234)
+shape = SubResource("BoxShape3D_vwy4y")
+
+[node name="Plane" type="MeshInstance3D" parent="." unique_id=986254326]
+transform = Transform3D(-6.5567085e-09, 0, -0.2, 0, 1, 0, 0.15, 0, -8.742278e-09, -0.005870402, 0, 0.016186342)
+mesh = SubResource("ArrayMesh_1u514")
+surface_material_override/0 = SubResource("ShaderMaterial_5vddp")

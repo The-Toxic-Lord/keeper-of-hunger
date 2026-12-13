@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://krn1glidhvnw"]
 
-[ext_resource type="PackedScene" uid="uid://bxf0sgphepqkg" path="res://Blender/Dog/Dog.glb" id="1_w30k1"]
+[ext_resource type="PackedScene" uid="uid://bxf0sgphepqkg" path="res://Blender/my stuff/Dog/Dog.glb" id="1_w30k1"]
 [ext_resource type="Script" uid="uid://cplel3a6m5ygu" path="res://Enemies/enemy.gd" id="1_y4tpp"]
 [ext_resource type="Script" uid="uid://ddiu7lnw3c3ml" path="res://Enemies/idle.gd" id="3_5pw88"]
 [ext_resource type="BehaviorTree" uid="uid://0lvnn1nissjv" path="res://Enemies/Idle_bt.tres" id="3_d6ef7"]
@@ -58,45 +58,61 @@ binding/max_attack_dist = NodePath("../..:attack_distance")
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_y4tpp"]
 animation = &"Walk"
 
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_31o5x"]
+animation = &"Play_dead"
+
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_5pw88"]
 animation = &"Idle"
+
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_ryij8"]
 
 [sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_0b7qh"]
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_vwy4y"]
-graph_offset = Vector2(-447.88583, -75.93143)
-nodes/output/position = Vector2(460, 180)
+graph_offset = Vector2(-363.14722, -4.7055817)
+nodes/output/position = Vector2(660, 300)
 nodes/walk_blend/node = SubResource("AnimationNodeBlend2_0b7qh")
 nodes/walk_blend/position = Vector2(12.079079, 83.48458)
 nodes/Animation/node = SubResource("AnimationNodeAnimation_5pw88")
 nodes/Animation/position = Vector2(-260, 20)
 "nodes/Animation 2/node" = SubResource("AnimationNodeAnimation_y4tpp")
 "nodes/Animation 2/position" = Vector2(-260, 240)
-node_connections = [&"output", 0, &"walk_blend", &"walk_blend", 0, &"Animation", &"walk_blend", 1, &"Animation 2"]
+nodes/play_dead/node = SubResource("AnimationNodeBlend2_ryij8")
+nodes/play_dead/position = Vector2(354.17264, 278.70047)
+"nodes/Animation 3/node" = SubResource("AnimationNodeAnimation_31o5x")
+"nodes/Animation 3/position" = Vector2(80, 420)
+node_connections = [&"output", 0, &"play_dead", &"walk_blend", 0, &"Animation", &"walk_blend", 1, &"Animation 2", &"play_dead", 0, &"walk_blend", &"play_dead", 1, &"Animation 3"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_vwy4y"]
+height = 1.5
+radius = 7.0
 
 [node name="Dog_body" type="CharacterBody3D" unique_id=1825636428]
 script = ExtResource("1_y4tpp")
+detect_distance = 30.0
+damage = 20.0
+initial_state = "play_dead"
 
 [node name="Dog" parent="." unique_id=364429937 instance=ExtResource("1_w30k1")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
-[node name="Skeleton3D" parent="Dog/Armature" parent_id_path=PackedInt32Array(364429937, 220048904) index="0" unique_id=106777828]
-bones/0/position = Vector3(-2.2155662e-13, 6.1162157, -3.6608639)
+[node name="Skeleton3D" parent="Dog/Armature" parent_id_path=PackedInt32Array(364429937, 259828862) index="0" unique_id=43310290]
+bones/0/position = Vector3(3.485544e-14, 5.8561025, -3.544554)
 bones/0/rotation = Quaternion(0.7478973, -3.1653354e-07, -3.566278e-07, 0.6638144)
-bones/2/rotation = Quaternion(-0.16248092, -1.2018207e-07, 1.5882493e-07, 0.9867117)
-bones/3/rotation = Quaternion(0.01575824, -0.00029374767, 0.0015088737, 0.99987465)
-bones/4/rotation = Quaternion(0.4802836, -0.009898146, 0.15072545, 0.8640091)
-bones/5/rotation = Quaternion(0.48028338, 0.00989896, -0.15072583, 0.86400914)
+bones/2/rotation = Quaternion(-0.1192909, -1.2624828e-07, 8.015243e-08, 0.99285936)
+bones/3/rotation = Quaternion(0.01532229, 0.044604827, -0.22921348, 0.97223294)
+bones/4/rotation = Quaternion(0.47860155, -0.0232369, 0.16524626, 0.8620292)
+bones/5/rotation = Quaternion(0.47860134, 0.023237716, -0.16524665, 0.8620292)
 bones/6/rotation = Quaternion(0.9992315, 5.1537682e-14, -9.529557e-07, -0.039196398)
-bones/8/rotation = Quaternion(0.89096045, -0.07067804, 0.03833781, 0.44690526)
-bones/9/rotation = Quaternion(0.89096045, 0.070678465, -0.038338672, 0.44690517)
-bones/10/position = Vector3(-1.0516064, 2.4430273, -4.5807996)
+bones/8/rotation = Quaternion(0.9088114, -0.0716699, 0.04262628, 0.40878907)
+bones/9/rotation = Quaternion(0.9088113, 0.071670294, -0.042627152, 0.40878895)
+bones/10/position = Vector3(-1.0673856, 2.3807943, -4.6514683)
 bones/10/rotation = Quaternion(0.9982678, -0.03286022, -0.027197517, -0.040520098)
-bones/11/position = Vector3(1.0516064, 2.4430265, -4.5807996)
+bones/11/position = Vector3(1.0673853, 2.3807933, -4.6514683)
 bones/11/rotation = Quaternion(0.9982678, 0.03286022, 0.027197517, -0.040520098)
-bones/12/position = Vector3(-1.2114364, 2.2947686, 3.7607749)
+bones/12/position = Vector3(-1.2929752, 2.056938, 3.8665872)
 bones/12/rotation = Quaternion(0.9844658, -0.03459276, 0.105427995, 0.13607149)
-bones/13/position = Vector3(1.2114358, 2.2947693, 3.7607744)
+bones/13/position = Vector3(1.2929744, 2.0569396, 3.8665864)
 bones/13/rotation = Quaternion(0.9844658, 0.03459276, -0.105427995, 0.13607149)
 bones/14/position = Vector3(-1.051414, 2.443919, -4.5799785)
 bones/14/rotation = Quaternion(-0.69832706, 0.02736213, -0.026733194, 0.7147559)
@@ -115,6 +131,7 @@ shape = SubResource("CapsuleShape3D_vwy4y")
 path_height_offset = 0.5
 avoidance_enabled = true
 debug_enabled = true
+debug_use_custom = true
 
 [node name="Enemy_SM" type="LimboHSM" parent="." unique_id=1077966147]
 blackboard_plan = SubResource("BlackboardPlan_2w7mt")
@@ -139,5 +156,15 @@ root_node = NodePath("../Dog")
 tree_root = SubResource("AnimationNodeBlendTree_vwy4y")
 anim_player = NodePath("../Dog/AnimationPlayer")
 parameters/walk_blend/blend_amount = 0.0
+parameters/play_dead/blend_amount = 0.0
+
+[node name="play_dead" type="Area3D" parent="." unique_id=1853849316]
+process_mode = 3
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="play_dead" unique_id=925332788]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+shape = SubResource("CylinderShape3D_vwy4y")
+
+[connection signal="body_exited" from="play_dead" to="." method="play_dead_stop"]
 
 [editable path="Dog"]

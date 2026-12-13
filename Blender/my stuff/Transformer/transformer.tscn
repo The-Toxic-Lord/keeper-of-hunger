@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://bp8mn1kcumpv8"]
+
+[ext_resource type="Script" uid="uid://bk4cmnfkxgbj0" path="res://Blender/my stuff/Transformer/transformer.gd" id="1_4urqs"]
+[ext_resource type="ArrayMesh" uid="uid://da3o021b2utkm" path="res://Blender/my stuff/Transformer/Transformer_frame.tres" id="1_fe2p0"]
+[ext_resource type="ArrayMesh" uid="uid://dhq5bj0b357wp" path="res://Blender/my stuff/Transformer/Transformer_door.tres" id="2_jvmn0"]
+[ext_resource type="Script" uid="uid://bhldqf2fua223" path="res://Map_manager/Door/Door_test.gd" id="2_lkkeo"]
+[ext_resource type="Texture2D" uid="uid://c6y0uij8yjvd3" path="res://Trenchbroom/textures/fcidade/PSX Warning Signs/A_classic/signs/Sign009.png" id="4_lkkeo"]
+[ext_resource type="PackedScene" uid="uid://blmu6rch4e3g7" path="res://Blender/my stuff/Transformer/switch.tscn" id="5_4urqs"]
+[ext_resource type="Script" uid="uid://sl5hr8a23wck" path="res://Map_manager/Door/door_node.gd" id="7_8x6we"]
+[ext_resource type="PackedScene" uid="uid://drkvx5s237x6h" path="res://Items/Item_scene/flashlight.tscn" id="7_447o5"]
+[ext_resource type="Texture2D" uid="uid://dyl4hjlgyu1v5" path="res://Items/item_icons/Flashlight.png" id="8_xrqj1"]
+[ext_resource type="Script" uid="uid://3ka35ykxowgl" path="res://Items/Item_data.gd" id="9_8x6we"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vwy4y"]
+size = Vector3(0.6357422, 2.99115, 1.5025635)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lkkeo"]
+size = Vector3(1.0981445, 0.75079346, 1.5025635)
+
+[sub_resource type="Resource" id="Resource_o7kn4"]
+script = ExtResource("9_8x6we")
+name = "Flashlight"
+item_scene_path = "res://Items/Item_scene/flashlight.tscn"
+ground_scene = Transform3D(-0.022144938, 0.9997549, 0, 0, 0, -0.99999994, -0.9997549, -0.022144938, 0, -0.2356736, 0.80861545, 0.0051575787)
+hand_scene_r = Transform3D(1.9106855e-15, 7.1054274e-15, 1, -4.3711395e-08, 1.0000001, -7.1054274e-15, -1.0000001, -4.3711395e-08, 1.9106857e-15, 0.1, 0, 0)
+hand_scene_l = Transform3D(1.9106855e-15, 7.1054274e-15, 1, -4.3711395e-08, 1.0000001, -7.1054274e-15, -1.0000001, -4.3711395e-08, 1.9106857e-15, -0.1, 0, 0)
+icon = ExtResource("8_xrqj1")
+metadata/_custom_type_script = "uid://3ka35ykxowgl"
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m8u4e"]
+size = Vector3(0.12939453, 2.0029297, 1.5060425)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m8u4e"]
+albedo_texture = ExtResource("4_lkkeo")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_vwy4y"]
+size = Vector2(0.5, 0.5)
+
+[node name="Transformer" type="StaticBody3D" unique_id=1068646819 node_paths=PackedStringArray("switch_array")]
+script = ExtResource("1_4urqs")
+switch_array = [NodePath("Switch"), NodePath("Switch2"), NodePath("Switch3")]
+
+[node name="TransformerFrame" type="MeshInstance3D" parent="." unique_id=1687257050]
+mesh = ExtResource("1_fe2p0")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1975137895]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1821289, 1.4998271, -0.00018310547)
+shape = SubResource("BoxShape3D_vwy4y")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=503523860]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7035248, 0.37964892, -0.00018310547)
+shape = SubResource("BoxShape3D_lkkeo")
+
+[node name="Switch" parent="." unique_id=1050519038 instance=ExtResource("5_4urqs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19996864, 1.9600327, -0.31082332)
+power = true
+group_name = "Transformator_switch_1"
+
+[node name="Switch2" parent="." unique_id=1368220731 instance=ExtResource("5_4urqs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19996864, 1.9600327, 0.009644091)
+power = true
+group_name = "Transformator_switch_2"
+
+[node name="Switch3" parent="." unique_id=650389376 instance=ExtResource("5_4urqs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19996864, 1.9600327, 0.3192066)
+power = true
+group_name = "Transformator_switch_3"
+
+[node name="Flashlight" parent="." unique_id=1903158362 instance=ExtResource("7_447o5")]
+transform = Transform3D(-0.022144938, 0.9997549, 0, 0, 0, -0.99999994, -0.9997549, -0.022144938, 0, -0.2356736, 0.80861545, 0.0051575787)
+trans = Transform3D(-0.022144938, 0.9997549, 0, 0, 0, -0.99999994, -0.9997549, -0.022144938, 0, -0.2356736, 0.80861545, 0.0051575787)
+item_data = SubResource("Resource_o7kn4")
+
+[node name="Door_node" type="Node3D" parent="." unique_id=308102771]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0.728, -0.625)
+script = ExtResource("7_8x6we")
+rot_y = -121.0
+metadata/_custom_type_script = "uid://sl5hr8a23wck"
+
+[node name="Door" type="StaticBody3D" parent="Door_node" unique_id=1013154398]
+transform = Transform3D(-0.51503795, 0, -0.85716724, 0, 1, 0, 0.85716724, 0, -0.51503795, 0, 0, 0)
+rotation_edit_mode = 1
+collision_layer = 5
+collision_mask = 5
+script = ExtResource("2_lkkeo")
+q_open = Quaternion(0, -0.7933533, 0, 0.6087614)
+
+[node name="TransformerDoor" type="MeshInstance3D" parent="Door_node/Door" unique_id=1381172122]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, -0.25, 0.65)
+mesh = ExtResource("2_jvmn0")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Door_node/Door" unique_id=1024293945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014404297, 0.9995117, 0.6526184)
+shape = SubResource("BoxShape3D_m8u4e")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Door_node/Door" unique_id=654874412]
+transform = Transform3D(-4.3711385e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 1, -4.371139e-08, 0, -0.06, 1.5, 0.65)
+material_override = SubResource("StandardMaterial3D_m8u4e")
+mesh = SubResource("PlaneMesh_vwy4y")
+
+[connection signal="turn_on" from="Switch" to="Switch2" method="switch_off"]
+[connection signal="turn_on" from="Switch" to="Switch3" method="switch_off"]
+[connection signal="turn_on" from="Switch2" to="Switch" method="switch_off"]
+[connection signal="turn_on" from="Switch2" to="Switch3" method="switch_off"]
+[connection signal="turn_on" from="Switch3" to="Switch" method="switch_off"]
+[connection signal="turn_on" from="Switch3" to="Switch2" method="switch_off"]

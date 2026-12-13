@@ -12,6 +12,12 @@ class_name Door_node
 		rot_y_open = value
 		set_rot(value)
 
+@export var door_open_pos : Vector3 = Vector3.ZERO:
+	set(value):
+		door_open_pos = value
+		if Engine.is_editor_hint() and door:
+			door.position = value
+
 @export var powered := true
 @export var locked := false
 @export var lock_id : int = 0
@@ -33,6 +39,7 @@ func set_rot(value : float):
 func set_door_data():
 	door.q_closed = Quaternion.IDENTITY * Quaternion(Vector3.UP, deg_to_rad(rot_y_open))
 	door.q_open = Quaternion.IDENTITY * Quaternion(Vector3.UP, deg_to_rad(rot_y))
+	door.pos_open = door_open_pos
 	door.locked = locked
 	door.lock_id = lock_id
 	door.powered = powered
@@ -44,10 +51,14 @@ func unlock():
 	door.locked = false
 
 func turn_on():
+	powered = true
 	door.powered = true
 
 func turn_off():
+	powered = false
 	door.powered = false
+	door.locked = true
+
 
 
 signal open
@@ -57,6 +68,10 @@ func open_pass():
 
 func close_pass():
 	close.emit()
+
+@export var keypad : Keypad
+
+
 
 
 #

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bcb75kwrseau0" path="res://Map_manager/Plots/plot.gd" id="1_kylbx"]
 [ext_resource type="Script" uid="uid://cwu5cf7a0awcd" path="res://addons/func_godot/src/map/func_godot_map.gd" id="1_oci5b"]
+[ext_resource type="Resource" uid="uid://dqmujjk2x7gdm" path="res://Map_manager/Fence_generator/Fence_datas/hunter.tres" id="2_8b4r0"]
 [ext_resource type="Resource" uid="uid://8vnfq45a4c87" path="res://Trenchbroom/Keeper_Of_hunger_mapsettings.tres" id="2_ishvi"]
 [ext_resource type="Material" uid="uid://chf0ywp7djeag" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128.tres" id="3_gjwje"]
 [ext_resource type="Material" uid="uid://w4prbcelxx6" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Tiny Texture Pack 2 - 128x128/128x128/Wood/Wood_11-128x128.tres" id="4_kylbx"]
@@ -12,6 +13,7 @@
 [ext_resource type="PackedScene" uid="uid://c2voch2x5ufjy" path="res://Blender/LowPolyFenceBundle/fence_gate.tscn" id="9_gjwje"]
 [ext_resource type="PackedScene" uid="uid://dfleg2coq5r72" path="res://Blender/DREAM_SEARCH_REPEAT/cocinaalena.glb" id="11_a38k7"]
 [ext_resource type="Texture2D" uid="uid://cde0o2agkcy8a" path="res://Blender/DREAM_SEARCH_REPEAT/cosasdecocina_1_Cocina.png" id="12_lwjfq"]
+[ext_resource type="PackedScene" uid="uid://c8qfnfvd4wjjg" path="res://Map_manager/power_connector.tscn" id="13_xq0hm"]
 
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_1xg14"]
 points = PackedVector3Array(15, 0.5, 21, 15, -0.5, 21, -15, 0.5, 21, -15, -0.5, 21, 15, 0.5, -19, 15, -0.5, -19, -15, 0.5, -19, -15, -0.5, -19)
@@ -738,9 +740,11 @@ shadow_mesh = SubResource("ArrayMesh_hhjpm")
 [sub_resource type="BoxShape3D" id="BoxShape3D_vwy4y"]
 size = Vector3(1.3117065, 2.4086914, 1.9585571)
 
-[node name="Hunter\'s plot" type="Node3D" unique_id=1393205963 node_paths=PackedStringArray("nav")]
+[node name="Hunter\'s plot" type="Node3D" unique_id=1393205963 node_paths=PackedStringArray("nav", "power_connector")]
 script = ExtResource("1_kylbx")
 nav = NodePath("NavigationRegion3D")
+power_connector = NodePath("Power_connector")
+fence = ExtResource("2_8b4r0")
 
 [node name="FuncGodotMap2" type="Node3D" parent="." unique_id=1387655503]
 script = ExtResource("1_oci5b")
@@ -1328,12 +1332,11 @@ shape = SubResource("ConvexPolygonShape3D_hpcbi")
 shape = SubResource("ConvexPolygonShape3D_oagv2")
 
 [node name="Door_node" parent="." unique_id=272476652 instance=ExtResource("8_ishvi")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.25, 1.5, -5.75)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8.038712, 1.5, -5.75)
 rot_y = 90.0
-locked = true
 
 [node name="Door_node2" parent="." unique_id=1441375449 instance=ExtResource("8_ishvi")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.725, 1.5, 11.25)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.725, 1.5, 12)
 rot_y = 90.0
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=1434881722]
@@ -1343,7 +1346,7 @@ navigation_mesh = SubResource("NavigationMesh_vwy4y")
 mesh = SubResource("ArrayMesh_pcuwa")
 
 [node name="Fence_gate" parent="NavigationRegion3D" unique_id=1448765656 instance=ExtResource("9_gjwje")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 1, 0.5, -19)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -1, 0.5, -19)
 rot_y = -40.0
 rot_y_open = -8.0
 
@@ -1377,6 +1380,9 @@ mesh = SubResource("ArrayMesh_vggx7")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="cocinaalena/StaticBody3D" unique_id=2073138612]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.019317627, 0.7043458, 0.04525757)
 shape = SubResource("BoxShape3D_vwy4y")
+
+[node name="Power_connector" parent="." unique_id=1368253104 instance=ExtResource("13_xq0hm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.975522, 6.685913, -8.75)
 
 [connection signal="close" from="NavigationRegion3D/Fence_gate" to="." method="rebake_nav_mesh"]
 [connection signal="open" from="NavigationRegion3D/Fence_gate" to="." method="rebake_nav_mesh"]

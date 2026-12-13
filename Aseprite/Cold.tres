@@ -1,0 +1,32 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dgkqs5w3qralf"]
+
+[ext_resource type="Texture2D" uid="uid://cf2nqnpcxwo1v" path="res://Aseprite/Cold.png" id="1_44ojj"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4wwdh"]
+atlas = ExtResource("1_44ojj")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iwqt2"]
+atlas = ExtResource("1_44ojj")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ji1ab"]
+atlas = ExtResource("1_44ojj")
+region = Rect2(128, 0, 64, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4wwdh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iwqt2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ji1ab")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 0.0
+}]

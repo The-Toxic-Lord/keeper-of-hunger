@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://cimcwh44l3rsx"
+path="res://.godot/imported/fence_watcher.map-c70ea481f0aa36e901f805bc28a29629.tres"
+
+[deps]
+
+source_file="res://Trenchbroom/models/fence_watcher.map"
+dest_files=["res://.godot/imported/fence_watcher.map-c70ea481f0aa36e901f805bc28a29629.tres"]
+
+[params]
+

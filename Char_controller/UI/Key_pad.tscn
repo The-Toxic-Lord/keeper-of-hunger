@@ -1,0 +1,166 @@
+[gd_scene format=3 uid="uid://ce5qacp4u0wr8"]
+
+[ext_resource type="Script" uid="uid://b7532bdawyrnq" path="res://Char_controller/UI/key_pad.gd" id="1_butf5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qcao0"]
+bg_color = Color(0, 0, 0, 0.42745098)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7qboh"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vqwnn"]
+bg_color = Color(9.62615e-08, 0.43149275, 0.16847515, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2tho0"]
+bg_color = Color(0.18717614, 0.18717614, 0.18717614, 1)
+
+[node name="MarginContainer2" type="MarginContainer" unique_id=1302586188]
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -508.0
+offset_top = -256.0
+offset_right = -100.0
+offset_bottom = 256.0
+grow_horizontal = 0
+grow_vertical = 2
+script = ExtResource("1_butf5")
+
+[node name="Panel" type="Panel" parent="." unique_id=60319633]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_qcao0")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1111861053]
+layout_mode = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer" unique_id=1152116946]
+layout_mode = 2
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 3
+
+[node name="Button" type="Button" parent="MarginContainer/GridContainer" unique_id=665231690]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_7qboh")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_vqwnn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2tho0")
+text = "1"
+
+[node name="Button2" type="Button" parent="MarginContainer/GridContainer" unique_id=238735078]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_7qboh")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_vqwnn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2tho0")
+text = "2"
+
+[node name="Button3" type="Button" parent="MarginContainer/GridContainer" unique_id=975761620]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_7qboh")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_vqwnn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2tho0")
+text = "3"
+
+[node name="Button4" type="Button" parent="MarginContainer/GridContainer" unique_id=805475288]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_7qboh")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_vqwnn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2tho0")
+text = "4"
+
+[node name="Button5" type="Button" parent="MarginContainer/GridContainer" unique_id=1521229036]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_7qboh")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_vqwnn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2tho0")
+text = "5"
+
+[node name="Button6" type="Button" parent="MarginContainer/GridContainer" unique_id=390227996]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_7qboh")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_vqwnn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2tho0")
+text = "6"
+
+[node name="Button7" type="Button" parent="MarginContainer/GridContainer" unique_id=645592879]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_7qboh")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_vqwnn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2tho0")
+text = "7"
+
+[node name="Button8" type="Button" parent="MarginContainer/GridContainer" unique_id=220298426]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_7qboh")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_vqwnn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2tho0")
+text = "8"
+
+[node name="Button9" type="Button" parent="MarginContainer/GridContainer" unique_id=479323881]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_7qboh")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_vqwnn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2tho0")
+text = "9"
+
+[node name="Reset" type="Button" parent="MarginContainer/GridContainer" unique_id=24518464]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_7qboh")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_vqwnn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2tho0")
+text = "C"
+
+[node name="Button11" type="Button" parent="MarginContainer/GridContainer" unique_id=10984715]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_7qboh")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_vqwnn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2tho0")
+text = "0"
+
+[node name="Enter" type="Button" parent="MarginContainer/GridContainer" unique_id=1282406976]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_7qboh")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_vqwnn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2tho0")
+text = "E"
+
+[connection signal="pressed" from="MarginContainer/GridContainer/Reset" to="." method="_on_reset_pressed"]
+[connection signal="pressed" from="MarginContainer/GridContainer/Enter" to="." method="_on_enter_pressed"]

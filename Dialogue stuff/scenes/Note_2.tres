@@ -1,0 +1,51 @@
+[gd_resource type="VisualShader" format=3 uid="uid://ctdyb1myb0ibm"]
+
+[sub_resource type="VisualShaderNodeColorConstant" id="VisualShaderNodeColorConstant_j1abr"]
+constant = Color(0.3854925, 0.38549247, 0.38549247, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_mj6d4"]
+frequency = 0.0056
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_j1abr"]
+noise = SubResource("FastNoiseLite_mj6d4")
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_j1abr"]
+texture = SubResource("NoiseTexture2D_j1abr")
+
+[sub_resource type="VisualShaderNodeColorConstant" id="VisualShaderNodeColorConstant_mj6d4"]
+constant = Color(0.62417513, 0, 0.055093907, 1)
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_iej76"]
+operator = 2
+
+[sub_resource type="VisualShaderNodeStep" id="VisualShaderNodeStep_vcyeq"]
+default_input_values = [0, Vector3(0, 0, 0), 1, Vector3(0, 0, 0)]
+op_type = 3
+
+[sub_resource type="VisualShaderNodeFloatConstant" id="VisualShaderNodeFloatConstant_5jy6d"]
+constant = 0.7
+
+[sub_resource type="VisualShaderNodeIf" id="VisualShaderNodeIf_j1abr"]
+
+[sub_resource type="VisualShaderNodeColorConstant" id="VisualShaderNodeColorConstant_iej76"]
+constant = Color(0.5745043, 0.51501876, 0.45806646, 1)
+
+[resource]
+nodes/fragment/0/position = Vector2(720, 40)
+nodes/fragment/2/node = SubResource("VisualShaderNodeTexture_j1abr")
+nodes/fragment/2/position = Vector2(-660, 440)
+nodes/fragment/3/node = SubResource("VisualShaderNodeColorConstant_mj6d4")
+nodes/fragment/3/position = Vector2(-362.1355, 88.53463)
+nodes/fragment/4/node = SubResource("VisualShaderNodeVectorOp_iej76")
+nodes/fragment/4/position = Vector2(0, 180)
+nodes/fragment/5/node = SubResource("VisualShaderNodeStep_vcyeq")
+nodes/fragment/5/position = Vector2(-340, 300)
+nodes/fragment/6/node = SubResource("VisualShaderNodeFloatConstant_5jy6d")
+nodes/fragment/6/position = Vector2(-580, 240)
+nodes/fragment/7/node = SubResource("VisualShaderNodeIf_j1abr")
+nodes/fragment/7/position = Vector2(333.06888, -222.29108)
+nodes/fragment/9/node = SubResource("VisualShaderNodeColorConstant_iej76")
+nodes/fragment/9/position = Vector2(-140, -80)
+nodes/fragment/10/node = SubResource("VisualShaderNodeColorConstant_j1abr")
+nodes/fragment/10/position = Vector2(-92.116714, -310.84186)
+nodes/fragment/connections = PackedInt32Array(3, 0, 4, 0, 2, 0, 5, 1, 6, 0, 5, 0, 5, 0, 4, 1, 4, 0, 7, 0, 4, 0, 7, 4, 7, 0, 0, 0, 9, 0, 7, 5, 10, 0, 7, 1)

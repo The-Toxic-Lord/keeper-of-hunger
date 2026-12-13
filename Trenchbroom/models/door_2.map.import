@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://mkfam50ya6cq"
+path="res://.godot/imported/door_2.map-bfb07479558d6ab9f6da32055007db31.tres"
+
+[deps]
+
+source_file="res://Trenchbroom/models/door_2.map"
+dest_files=["res://.godot/imported/door_2.map-bfb07479558d6ab9f6da32055007db31.tres"]
+
+[params]
+

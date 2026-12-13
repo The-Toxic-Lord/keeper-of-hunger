@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://byxupdpwvc87"
+path="res://.godot/imported/keypad.map-c53f7ace0499482c33c4f2e5e6599136.tres"
+
+[deps]
+
+source_file="res://Trenchbroom/models/keypad.map"
+dest_files=["res://.godot/imported/keypad.map-c53f7ace0499482c33c4f2e5e6599136.tres"]
+
+[params]
+

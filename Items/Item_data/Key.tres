@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Item_data" format=3 uid="uid://cwufql3knb4ef"]
+
+[ext_resource type="Script" uid="uid://3ka35ykxowgl" path="res://Items/Item_data.gd" id="1_50ob2"]
+
+[resource]
+script = ExtResource("1_50ob2")
+name = "Key"
+item_scene_path = "res://Items/Item_scene/key.tscn"
+hand_scene_r = Transform3D(1.1302807e-08, -1.0000001, 6.232532e-09, -0.86602545, 0, -0.5000001, 0.5000001, -7.196708e-09, -0.8660255, 0.3681472, -0.12184, -0.24029082)
+hand_scene_l = Transform3D(3.090862e-08, -1, 3.090862e-08, -0.70710677, -4.371139e-08, -0.70710677, 0.70710677, 0, -0.70710677, -0.3625077, -0.14288986, -0.21999675)
+size = 0
+metadata/_custom_type_script = "uid://3ka35ykxowgl"

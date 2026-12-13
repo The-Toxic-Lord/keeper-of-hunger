@@ -1,6 +1,10 @@
 @tool extends Item_scene
 
+var activated := false
 func activate():
+	if activated:
+		return
+	activated = true
 	ObjectLink.player.can_move_items = false
 	super()
 	await sfx_player.finished

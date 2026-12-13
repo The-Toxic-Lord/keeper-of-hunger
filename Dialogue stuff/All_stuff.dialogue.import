@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://bdydfhb7rxvsh"
+path="res://.godot/imported/All_stuff.dialogue-81b9ee8e2d19c1bb5dab57e82e2c9aa5.tres"
+
+[deps]
+
+source_file="res://Dialogue stuff/All_stuff.dialogue"
+dest_files=["res://.godot/imported/All_stuff.dialogue-81b9ee8e2d19c1bb5dab57e82e2c9aa5.tres"]
+
+[params]
+
+defaults=true

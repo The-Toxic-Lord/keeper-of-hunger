@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://dcnl3ncanyf5q"
+path="res://.godot/imported/Transformer.map-c16cf54f8f94b74f54b71733894b7bee.tres"
+
+[deps]
+
+source_file="res://Blender/my stuff/Transformer/Transformer.map"
+dest_files=["res://.godot/imported/Transformer.map-c16cf54f8f94b74f54b71733894b7bee.tres"]
+
+[params]
+

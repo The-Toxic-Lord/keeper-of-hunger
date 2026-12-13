@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ctn6tp8x36juk"]
+
+[ext_resource type="Texture2D" uid="uid://dtjj14dwuloud" path="res://Trenchbroom/textures/fcidade/PSX-Textures/C_soft/roofs-ceilings/RoofingTiles008.png" id="1_v3y47"]
+
+[resource]
+albedo_texture = ExtResource("1_v3y47")
+metallic_specular = 0.0
+texture_filter = 2

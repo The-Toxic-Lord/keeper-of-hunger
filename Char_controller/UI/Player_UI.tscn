@@ -5,6 +5,11 @@
 [ext_resource type="Texture2D" uid="uid://dbke30u8nn22o" path="res://Char_controller/UI/Hand.png" id="3_7qboh"]
 [ext_resource type="PackedScene" uid="uid://dxvlnxm5c2p4t" path="res://Char_controller/UI/Item_slot.tscn" id="4_vqwnn"]
 [ext_resource type="Texture2D" uid="uid://dnl5q5mtamhdk" path="res://Char_controller/UI/crosshair054.png" id="5_73do7"]
+[ext_resource type="Texture2D" uid="uid://cf2nqnpcxwo1v" path="res://Aseprite/Cold.png" id="5_lsyc2"]
+[ext_resource type="PackedScene" uid="uid://dpcucbnl2yfmr" path="res://Char_controller/UI/info_panel.tscn" id="6_7qboh"]
+[ext_resource type="Texture2D" uid="uid://dpugrdytctwsa" path="res://Aseprite/Hunger.png" id="6_t0b5u"]
+[ext_resource type="PackedScene" uid="uid://ce5qacp4u0wr8" path="res://Char_controller/UI/Key_pad.tscn" id="7_vqwnn"]
+[ext_resource type="PackedScene" uid="uid://cw74744wjquox" path="res://Char_controller/UI/Settings/settings.tscn" id="8_2tho0"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qcao0"]
 bg_color = Color(0, 0, 0, 0.42745098)
@@ -17,6 +22,14 @@ corner_radius_top_left = 20
 corner_radius_top_right = 20
 corner_radius_bottom_right = 20
 corner_radius_bottom_left = 20
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lrk22"]
+atlas = ExtResource("5_lsyc2")
+region = Rect2(0, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_odhte"]
+atlas = ExtResource("6_t0b5u")
+region = Rect2(0, 0, 32, 64)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_73do7"]
 bg_color = Color(0, 0, 0, 1)
@@ -34,6 +47,7 @@ bg_color = Color(0.8853954, 0.48228115, 0, 1)
 bg_color = Color(0, 0.63731045, 0.957344, 1)
 
 [node name="Player_UI" type="CanvasLayer" unique_id=1858073215]
+process_mode = 3
 script = ExtResource("1_1k55w")
 
 [node name="World_drop" type="Control" parent="." unique_id=324834913]
@@ -192,8 +206,22 @@ custom_minimum_size = Vector2(500, 0)
 custom_maximum_size = Vector2(500, -1)
 layout_mode = 2
 
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1254451976]
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(10, 0)
+
+[node name="Cold_eff" type="TextureRect" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1120596947]
+layout_mode = 2
+texture = SubResource("AtlasTexture_lrk22")
+
+[node name="Hunger_eff" type="TextureRect" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=191722465]
+layout_mode = 2
+texture = SubResource("AtlasTexture_odhte")
+
 [node name="Health_bar" type="ProgressBar" parent="MarginContainer/VBoxContainer" unique_id=1079115985]
 unique_name_in_owner = true
+visible = false
 self_modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(501, 40)
 layout_mode = 2
@@ -208,8 +236,9 @@ theme_override_constants/separation = 0
 
 [node name="Stamina_bar" type="ProgressBar" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1705111099]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(500, 40)
+custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
+size_flags_horizontal = 3
 theme_override_styles/background = SubResource("StyleBoxFlat_3f2gr")
 theme_override_styles/fill = SubResource("StyleBoxFlat_fcamj")
 value = 50.0
@@ -247,3 +276,12 @@ offset_bottom = 64.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("5_73do7")
+
+[node name="Info_panel" parent="." unique_id=220180458 instance=ExtResource("6_7qboh")]
+visible = false
+
+[node name="Keypad" parent="." unique_id=1302586188 instance=ExtResource("7_vqwnn")]
+visible = false
+
+[node name="Settings" parent="." unique_id=1104411629 instance=ExtResource("8_2tho0")]
+visible = false

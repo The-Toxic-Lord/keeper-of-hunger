@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ctxewq2vtanyo"]
+
+[ext_resource type="Texture2D" uid="uid://cmwlt3l355vgf" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Mini Texture Pack 2 - Rooftops 128x128/128x128/Blue/Roof_Blue_01-128x128.png" id="1_lwf4r"]
+
+[resource]
+albedo_texture = ExtResource("1_lwf4r")
+metallic_specular = 0.0
+texture_filter = 2

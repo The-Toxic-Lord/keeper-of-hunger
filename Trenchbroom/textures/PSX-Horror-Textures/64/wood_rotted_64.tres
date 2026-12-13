@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cbpi4ww024rne"]
+
+[ext_resource type="Texture2D" uid="uid://bucykk4jcb6de" path="res://Trenchbroom/textures/PSX-Horror-Textures/64/wood_rotted_64.png" id="1_2vq2j"]
+
+[resource]
+albedo_texture = ExtResource("1_2vq2j")
+metallic_specular = 0.0
+texture_filter = 2

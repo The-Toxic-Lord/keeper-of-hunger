@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://dpcucbnl2yfmr"]
+
+[ext_resource type="Script" uid="uid://mk1r07nju2ku" path="res://Char_controller/UI/info_panel.gd" id="1_vvk2l"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vvk2l"]
+bg_color = Color(0, 0, 0, 0.4)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[node name="Info_panel" type="MarginContainer" unique_id=220180458]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 800.0
+offset_top = -20.0
+offset_right = 840.0
+offset_bottom = 20.0
+grow_vertical = 2
+script = ExtResource("1_vvk2l")
+
+[node name="Panel" type="Panel" parent="." unique_id=1717492528]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_vvk2l")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=592552315]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=437133928]
+layout_mode = 2
+
+[node name="Item_name" type="Label" parent="MarginContainer/VBoxContainer" unique_id=473888649]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "ITEM_NAME"
+horizontal_alignment = 1
+
+[node name="Item_desc" type="Label" parent="MarginContainer/VBoxContainer" unique_id=2130157915]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "ITEM_DESC"
+horizontal_alignment = 1

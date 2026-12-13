@@ -8,47 +8,65 @@ class_name Map_manager
 @onready var fence_holder: Node3D = %Fence_holder
 @onready var street_holder: Node3D = %Street_holder
 @onready var navigation_meshes: Node3D = %Navigation_meshes
+@onready var pole_holder: Node3D = %Pole_holder
+@onready var weather_manager: Weather_manager = %Weather_manager
 
+
+@export var patrol_nodes : Array[Node3D] = []
 
 func _ready() -> void:
 	if Engine.is_editor_hint():
 		return
 	
+	for child in $Patrol_nodes.get_children():
+		patrol_nodes.append(child)
+	
 	ObjectLink.map_manager = self
 	
 	move_poles_collisions()
+	await load_story_plots()
 	
+	await load_empty_plots()
 	load_main_streets()
 	load_side_streets()
 	await load_fences()
+	await connect_power_to_plots()
 	
-	#connect_cables
-	#await connect_with_cable($Node3D2.position, $Node3D3.position)
+	for c_l in cab_l:
+		c_l.start()
+	
+	await populate_plots()
+	
 	await %Weather_manager.get_objects_links()
-	%Weather_manager.set_set("strong")
 	
 	var transformer: StaticBody3D = $Transformer
 	for switch : Switch in transformer.switch_array:
 		switch.send()
+	
+	await get_tree().physics_frame
+	weather_manager.start()
+	
+	#$Dog_body.start()
 
 @export var fences_data : Array[Fence_data] = []
 @export var fence_gen : PackedScene
 
-@export var fence_data_preset : Dictionary[Vector2i, Fence_data] = {}
 func load_fences():
 	for plot_holder in map_holder.plot_holders:
 		for child : Node3D in plot_holder.get_children():
-			var v : Vector2i = Vector2i(child.name.substr(1,1).to_int(), child.name.substr(4,1).to_int())
+			if child.get_child(0) is not Plot:
+				continue
+			var plot : Plot = child.get_child(0)
+			if !plot.has_fence:
+				continue
 			var fence_data : Fence_data
-			if fence_data_preset.has(v):
-				if !fence_data_preset[v]:
-					continue
-				fence_data = fence_data_preset[v]
-			else:
+			if plot.fence == null:
 				fence_data = fences_data.pick_random()
+			else:
+				fence_data = plot.fence
 			var new_fence : Fence_generator = fence_gen.duplicate(true).instantiate()
 			new_fence.debug = false
-			fence_holder.add_child(new_fence)
+			plot.add_child(new_fence)
 			new_fence.global_position = child.global_position
 			await get_tree().process_frame
 			new_fence.name = child.name
@@ -174,7 +192,7 @@ func connect_with_cable(pos_1 : Vector3, pos_2 : Vector3):
 	cable.x_alligned = false
 
 func move_poles_collisions():
-	for pole in %Pole_holder.get_children():
+	for pole in pole_holder.get_children():
 		if pole is Pole:
 			var col : CollisionShape3D = pole.get_collision()
 			col.reparent(%Poles_body)
@@ -183,6 +201,105 @@ func move_poles_collisions():
 			var col : CollisionShape3D = pole.get_collision()
 			col.reparent(%Poles_body)
 
+func connect_power_to_plots():
+	for node in map_holder.plot_holders:
+		var targs = node.find_children("*", "Plot", true, false)
+		for child : Plot in targs:
+			if !child.power_connector:
+				continue
+			var pole : Pole = find_closest_pole(child.power_connector.global_position)
+			if pole == null:
+				continue
+			connect_with_cable(child.power_connector.global_position, pole.cable_connector.global_position)
+
+func find_closest_pole(pos : Vector3) -> Pole:
+	var dist := 999999.0
+	var pole : Pole
+	for child : Node3D in pole_holder.find_children("*", "Pole"):
+		if child.excluded:
+			continue
+		if (pos - child.cable_connector.global_position).length_squared() < dist:
+			if !check_straight(pos, child.cable_connector.global_position):
+				continue
+			dist = (pos - child.cable_connector.global_position).length_squared()
+			pole = child
+	return pole
+
+func check_straight(pos_1 : Vector3, pos_2 : Vector3):
+	var query := PhysicsRayQueryParameters3D.create(pos_1, pos_2)
+	query.collision_mask = 0x0001
+	var space_state = ObjectLink.map_manager.get_world_3d().direct_space_state
+	var result = space_state.intersect_ray(query)
+	if result.has("collider"):
+		return false
+	return true
+
+func populate_plots():
+	for node in map_holder.plot_holders:
+		var targs = node.find_children("*", "Plot", true, false)
+		for child : Plot in targs:
+			child.populate()
+
+var tr_v := Vector2i(2, 3)
+@export var empty_houses : Array[PackedScene] = []
+func load_empty_plots():
+	for node in map_holder.plot_holders:
+		for node_pos in node.get_children():
+			if node_pos.get_children().size() > 0:
+				continue
+			var home : Plot = empty_houses.pick_random().duplicate(true).instantiate()
+			place_plot(home, node_pos)
+			if node_pos.name == str(tr_v):
+				home.fence = load("res://Map_manager/Fence_generator/Fence_datas/Transformer_plot.tres")
+
+func place_plot(home : Plot, node_pos : Node3D):
+	node_pos.add_child(home)
+	var row : int = node_pos.name.substr(4,1).to_int()
+	if row % 2 == 0:
+		home.rotation.y = PI
+
+@export var cab_l : Array[Cable_loader] = []
+
+
+@export_file_path() var story_plots : Array[String] = []
+func load_story_plots():
+	var occupied : Array[String] = ["21"]
+	var v := get_plot_v(occupied)
+	var st : String = str(v.y * 6 + v.x + 1)
+	
+	var plot : Plot = spawn_plot_path(v, 0)
+	plot.doors[0].keypad.keyword = st+st+st
+	
+	occupied.append(st)
+	v = get_plot_v(occupied)
+	st = str(v.y * 6 + v.x + 1)
+	
+	plot = spawn_plot_path(v, 1)
+
+
+func get_plot_v(occupied : Array[String]) -> Vector2i:
+	var x : int = randi_range(1, 5)
+	var y : int = randi_range(2, 4)
+	var v := Vector2i(x, y)
+	var st : String = str(y * 6 + x + 1)
+	
+	while st.length() == 1 or st in occupied:
+		x  = randi_range(1, 5)
+		y  = randi_range(2, 4)
+		v = Vector2i(x, y)
+		st = str(y * 6 + x + 1)
+	
+	return v
+
+func spawn_plot_path(v : Vector2i, id : int) -> Plot:
+	for node in map_holder.plot_holders:
+		for node_pos in node.get_children():
+			if node_pos.name != str(v):
+				continue
+			var plot : Plot = load(story_plots[id]).instantiate()
+			place_plot(plot, node_pos)
+			return plot
+	return null
 
 
 

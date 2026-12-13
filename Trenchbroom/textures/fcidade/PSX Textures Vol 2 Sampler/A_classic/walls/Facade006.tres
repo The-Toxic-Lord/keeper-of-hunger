@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b8a1045py0toy"]
+
+[ext_resource type="Texture2D" uid="uid://bll2lugqfwa80" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/A_classic/walls/Facade006.png" id="1_rcfsr"]
+
+[resource]
+albedo_texture = ExtResource("1_rcfsr")
+metallic_specular = 0.0
+texture_filter = 2

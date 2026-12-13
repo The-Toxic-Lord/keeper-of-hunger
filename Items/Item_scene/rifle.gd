@@ -1,12 +1,16 @@
 @tool extends Item_scene
 
-var charges := 5
+@export var charges := 5
 @onready var trail_start: Node3D = $Trail_start
 
 var trail_scene : PackedScene
 func _ready() -> void:
 	super()
 	trail_scene = load("res://Items/Item_scene/rifle_trail.tscn")
+	if item_data.loaded:
+		return
+	item_data.charge = charges
+	item_data.loaded = true
 
 var shooting := false
 func activate():
@@ -15,6 +19,7 @@ func activate():
 	shooting = true
 	super()
 	charges -= 1
+	item_data.charge = charges
 	var ray_pos := Node3D.new()
 	var player : Player = ObjectLink.player
 	player.camera.add_child(ray_pos)

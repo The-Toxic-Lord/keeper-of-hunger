@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://djsb666hqpm2f"]
+
+[ext_resource type="Texture2D" uid="uid://8t7rs201h34s" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/Planks017.png" id="1_goeb2"]
+
+[resource]
+albedo_texture = ExtResource("1_goeb2")
+metallic_specular = 0.0
+texture_filter = 2

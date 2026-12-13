@@ -1,0 +1,27 @@
+// Game: Keeper_Of_Hunger
+// Format: Valve
+// entity 0
+{
+"mapversion" "220"
+"wad" ""
+"classname" "worldspawn"
+"_tb_mod" "Trenchbroom"
+// brush 0
+{
+( -40 -32 0 ) ( -40 -31 0 ) ( -40 -32 1 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( -32 -8 0 ) ( -32 -8 1 ) ( -31 -8 0 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -32 -32 0 ) ( -31 -32 0 ) ( -32 -31 0 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C" [ -1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 32 32 96 ) ( 32 33 96 ) ( 33 32 96 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 32 0 16 ) ( 33 0 16 ) ( 32 0 17 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C" [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 24 32 16 ) ( 24 32 17 ) ( 24 33 16 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 1
+{
+( -24 0 32 ) ( -24 1 32 ) ( -24 0 33 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( -24 0 32 ) ( -24 0 33 ) ( -23 0 32 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C" [ 1 0 0 8 ] [ 0 0 -1 0 ] 270 1 1
+( -24 0 24 ) ( -23 0 24 ) ( -24 1 24 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C" [ -1 0 0 -8 ] [ 0 -1 0 0 ] 180 1 1
+( -16 8 40 ) ( -16 9 40 ) ( -15 8 40 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C" [ 1 0 0 8 ] [ 0 -1 0 0 ] 270 1 1
+( -16 8 40 ) ( -15 8 40 ) ( -16 8 41 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C" [ -1 0 0 -8 ] [ 0 0 -1 0 ] 270 1 1
+( -16 8 40 ) ( -16 8 41 ) ( -16 9 40 ) "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+}

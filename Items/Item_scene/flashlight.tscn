@@ -56,6 +56,7 @@ transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0, 0, 0)
 collision_layer = 4
 collision_mask = 4
 script = ExtResource("1_fqd1o")
+discharge_speed = 0.33
 trans = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0, 0, 0)
 meshs_inst = [NodePath("Lantern")]
 item_data = ExtResource("2_5l15b")

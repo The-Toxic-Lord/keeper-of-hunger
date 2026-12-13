@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bav1c75f5mtw7"]
+
+[ext_resource type="Texture2D" uid="uid://k01menoxesp1" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/CorrugatedSteel007A.png" id="1_x18rx"]
+
+[resource]
+albedo_texture = ExtResource("1_x18rx")
+metallic_specular = 0.0
+texture_filter = 2

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Item_data" format=3 uid="uid://bx1fsf5os114x"]
+
+[ext_resource type="Texture2D" uid="uid://b2hher7s8gyom" path="res://Items/item_icons/Med_kit.png" id="1_2ly4q"]
+[ext_resource type="Script" uid="uid://3ka35ykxowgl" path="res://Items/Item_data.gd" id="2_p3e1y"]
+
+[resource]
+script = ExtResource("2_p3e1y")
+name = "Med kit"
+item_scene_path = "res://Items/Item_scene/Med_kit.tscn"
+hand_scene_r = Transform3D(0.9659258, 0, 0.25881904, 0, 1, 0, -0.25881904, 0, 0.9659258, 0.07088846, -0.12854981, 0)
+hand_scene_l = Transform3D(0.96592593, 0, -0.25881907, 0, 1, 0, 0.25881907, 0, 0.96592593, -0.18197954, -0.11046374, 0)
+icon = ExtResource("1_2ly4q")
+size = 2
+metadata/_custom_type_script = "uid://3ka35ykxowgl"

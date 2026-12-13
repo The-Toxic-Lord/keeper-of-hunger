@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Item_data" format=3 uid="uid://ds252mo1x5qsr"]
+
+[ext_resource type="Script" uid="uid://3ka35ykxowgl" path="res://Items/Item_data.gd" id="1_cu1fm"]
+[ext_resource type="Texture2D" uid="uid://dpdpxr4741a2c" path="res://Items/item_icons/Sandwiche.png" id="1_roiii"]
+
+[resource]
+script = ExtResource("1_cu1fm")
+name = "Sandwiche"
+item_scene_path = "res://Items/Item_scene/Sandwiche.tscn"
+hand_scene_r = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.048295975, 0.01014936, 0)
+hand_scene_l = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.06650996, 0, 0)
+icon = ExtResource("1_roiii")
+size = 2
+metadata/_custom_type_script = "uid://3ka35ykxowgl"

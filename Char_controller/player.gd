@@ -43,9 +43,9 @@ var stamina := 100.0
 @export var stamina_sprint_cost := 5.0
 @onready var Stamina_cooldown_timer: Timer = $Stamina_cooldown_timer
 var hunger_rate := 0.1
-var hunger := 0.0
+var hunger := 20.0
 var cold_rate := 0.1
-var cold := 0.0
+var cold := 20.0
 
 # Inventory stuff
 @onready var hand_right: Node3D = %Hand_right
@@ -53,19 +53,32 @@ var cold := 0.0
 @onready var player_ui: Player_UI = $Player_UI
 @onready var drop_node: Node3D = $Drop_node
 
+var save : Save
 
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	ObjectLink.player = self
+	
+	set_cold(0)
+	set_hunger(0)
+	
+	if ResourceLoader.exists(save_path):
+		save = ResourceLoader.load(save_path)
+	else:
+		save = Save.new()
+	if save.game_completed:
+		get_tree().quit()
+	if save.deaths_num != 0:
+		set_hunger(1)
 
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
 		look(event.screen_relative)
-	elif event.is_action_pressed("pause"):
-		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
-	elif event is InputEventMouseButton and event.is_pressed():
-		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+	#elif event.is_action_pressed("pause"):
+		#Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	#elif event is InputEventMouseButton and event.is_pressed():
+		#Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
 
 ## Turns the view by how far the mouse moved, in pixels. Left and right turns
@@ -96,6 +109,8 @@ func _physics_process(delta: float) -> void:
 		speed = sprint_speed
 		Stamina_cooldown_timer.start(stamina_cooldown)
 		stamina -= delta * stamina_sprint_cost
+		heat(0.1 * delta)
+		feed(0.05 * delta)
 		#camera.fov = 90
 	else:
 		speed = walk_speed
@@ -145,10 +160,13 @@ func height_changed():
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("Interact"):
 		var target = interact_check.get_collider()
-		if target is Door_test or target is Switch:
+		if !target:
+			return
+		if target is Door_test or target is Switch or target is Note or target is Keypad:
 			target.switch()
 		elif target is Item_scene:
 			pick_up(target)
+		
 	if event.is_action_pressed("inventory"):
 		player_ui.inv_switch()
 	if event.is_action_pressed("hand_right"):
@@ -288,8 +306,52 @@ func hit(damage : float):
 	player_ui.update_health(health)
 	if health == 0.0:
 		pass
-		# restart game
+		#death()
 
+func heat(value : float):
+	cold = clampf(cold - value, 0.0, 100.0)
+
+func feed(value : float):
+	hunger = clampf(hunger - value, 0.0, 100.0)
+
+var cold_power : int = 0
+func set_cold(power : int):
+	cold_power = power
+	player_ui.update_effects(cold_power, hunger_power)
+	match power:
+		0:
+			cold_rate = 0.0
+		1:
+			cold_rate = 0.1
+		2:
+			cold_rate = 0.3
+		3:
+			cold_rate = 0.8
+
+var hunger_power : int = 0
+func set_hunger(power : int):
+	hunger_power = power
+	player_ui.update_effects(cold_power, hunger_power)
+	match power:
+		0:
+			hunger_rate = 0.0
+		1:
+			hunger_rate = 0.1
+		2:
+			hunger_rate = 0.3
+		3:
+			hunger_rate = 0.55
+
+var save_path : String = "user://save.res"
+func death():
+	save.deaths_num += 1
+	ResourceSaver.save(save, save_path)
+	get_tree().quit()
+
+func win():
+	save.game_completed = true
+	ResourceSaver.save(save, save_path)
+	get_tree().quit()
 
 
 

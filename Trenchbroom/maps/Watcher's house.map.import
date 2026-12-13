@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bsxykngxx2vyf"
+path="res://.godot/imported/Watcher's house.map-c98c529e53d0d6fa48a16e961bd62fa0.tres"
+
+[deps]
+
+source_file="res://Trenchbroom/maps/Watcher's house.map"
+dest_files=["res://.godot/imported/Watcher's house.map-c98c529e53d0d6fa48a16e961bd62fa0.tres"]
+
+[params]
+

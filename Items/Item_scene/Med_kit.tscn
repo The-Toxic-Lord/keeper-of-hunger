@@ -1,20 +1,9 @@
 [gd_scene format=4 uid="uid://beg7yyrlevg7k"]
 
 [ext_resource type="Script" uid="uid://cyda7dr8p6h4f" path="res://Items/Item_scene/med_kit.gd" id="1_a0gkp"]
-[ext_resource type="Script" uid="uid://3ka35ykxowgl" path="res://Items/Item_data.gd" id="2_a0gkp"]
-[ext_resource type="Texture2D" uid="uid://b2hher7s8gyom" path="res://Items/item_icons/Med_kit.png" id="2_e00vd"]
+[ext_resource type="Resource" uid="uid://bx1fsf5os114x" path="res://Items/Item_data/Med_kit.tres" id="2_a0gkp"]
 [ext_resource type="Texture2D" uid="uid://i53k6a3ceiir" path="res://Blender/animimostudios/PSX Asset Pack 3_Atlas.png" id="2_xgv3x"]
 [ext_resource type="AudioStream" uid="uid://wnsqvsj5jw1k" path="res://Sound/SFX/healing.ogg" id="5_e00vd"]
-
-[sub_resource type="Resource" id="Resource_a0gkp"]
-script = ExtResource("2_a0gkp")
-name = "Med kit"
-item_scene_path = "res://Items/Item_scene/Med_kit.tscn"
-hand_scene_r = Transform3D(0.9659258, 0, 0.25881904, 0, 1, 0, -0.25881904, 0, 0.9659258, 0.07088846, -0.12854981, 0)
-hand_scene_l = Transform3D(0.96592593, 0, -0.25881907, 0, 1, 0, 0.25881907, 0, 0.96592593, -0.18197954, -0.11046374, 0)
-icon = ExtResource("2_e00vd")
-size = 2
-metadata/_custom_type_script = "uid://3ka35ykxowgl"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ysp2x"]
 resource_name = "PSX Asset Pack 3 Atlas"
@@ -61,7 +50,7 @@ size = Vector3(0.18896484, 0.28082275, 0.5383301)
 [node name="Med_kit" type="Area3D" unique_id=1519702716 node_paths=PackedStringArray("meshs_inst")]
 script = ExtResource("1_a0gkp")
 meshs_inst = [NodePath("First_aid_kit_variant_one")]
-item_data = SubResource("Resource_a0gkp")
+item_data = ExtResource("2_a0gkp")
 
 [node name="First_aid_kit_variant_one" type="MeshInstance3D" parent="." unique_id=191911310]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, 0, 0)

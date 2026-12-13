@@ -1,0 +1,93 @@
+[gd_scene format=4 uid="uid://dl8fnoco1olhl"]
+
+[ext_resource type="Script" uid="uid://sl5hr8a23wck" path="res://Map_manager/Door/door_node.gd" id="1_uxmdf"]
+[ext_resource type="Script" uid="uid://bhldqf2fua223" path="res://Map_manager/Door/Door_test.gd" id="2_2aaha"]
+[ext_resource type="Script" uid="uid://btjys86a114x4" path="res://Map_manager/Door/keypad.gd" id="2_8im7v"]
+[ext_resource type="Material" uid="uid://bs5nvn1xfwphm" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C.tres" id="3_8im7v"]
+[ext_resource type="Texture2D" uid="uid://c3ic2c4l7eux0" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/MetalWalkway006.png" id="4_2aaha"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m8u4e"]
+size = Vector3(0.27716064, 0.79833984, 0.673584)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8im7v"]
+albedo_texture = ExtResource("4_2aaha")
+metallic_specular = 0.0
+texture_filter = 2
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_1ccxk"]
+_surfaces = [{
+"aabb": AABB(0, 1.375, -2.125, 0.125, 0.75, 0.625),
+"attribute_data": PackedByteArray("AAAAAAAAiL8AAIA9AACIvwAAgD0AADC/AAAAAAAAML8AACC/AAAwvwAAcL8AADC/AABwvwAAiL8AACC/AACIvwAAID8AAIA9AAAgPwAAAAAAAHA/AAAAAAAAcD8AAIA9AAAgvwAAgD0AAHC/AACAPQAAcL8AAAAAAAAgvwAAAAAAACA/AACIvwAAcD8AAIi/AABwPwAAML8AACA/AAAwvwAAAAAAADC/AACAvQAAML8AAIC9AACIvwAAAAAAAIi/"),
+"format": 34359742487,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8AEAARABIAEAASABMAFAAVABYAFAAWABcA"),
+"material": ExtResource("3_8im7v"),
+"name": "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAPgAACEAAAAjAAAAAAAAACEAAAAjAAAAAAAAAsD8AAAjAAAAAPgAAsD8AAAjAAAAAAAAAsD8AAMC/AAAAAAAAsD8AAAjAAAAAAAAACEAAAAjAAAAAAAAACEAAAMC/AAAAAAAAsD8AAMC/AAAAPgAAsD8AAMC/AAAAPgAAsD8AAAjAAAAAAAAAsD8AAAjAAAAAAAAACEAAAMC/AAAAAAAACEAAAAjAAAAAPgAACEAAAAjAAAAAPgAACEAAAMC/AAAAPgAACEAAAMC/AAAAPgAACEAAAAjAAAAAPgAAsD8AAAjAAAAAPgAAsD8AAMC/AAAAPgAAsD8AAMC/AAAAAAAAsD8AAMC/AAAAAAAACEAAAMC/AAAAPgAACEAAAMC//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+/")
+}, {
+"aabb": AABB(0.125, 1.5, -2, 0.125, 0.5, 0.375),
+"attribute_data": PackedByteArray("AAAAvgAAgL8AAIC9AACAvwAAgL0AAEC/AAAAvgAAQL8AAFC/AABAvwAAgL8AAEC/AACAvwAAgL8AAFC/AACAvwAAUD8AAIC9AABQPwAAAL4AAIA/AAAAvgAAgD8AAIC9AABQvwAAgL0AAIC/AACAvQAAgL8AAAC+AABQvwAAAL4AAFA/AACAvwAAgD8AAIC/AACAPwAAQL8AAFA/AABAvwAAAD4AAEC/AACAPQAAQL8AAIA9AACAvwAAAD4AAIC/"),
+"format": 34359742487,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8AEAARABIAEAASABMAFAAVABYAFAAWABcA"),
+"material": SubResource("StandardMaterial3D_8im7v"),
+"name": "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/MetalWalkway006",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AACAPgAAAEAAAADAAAAAPgAAAEAAAADAAAAAPgAAwD8AAADAAACAPgAAwD8AAADAAAAAPgAAwD8AANC/AAAAPgAAwD8AAADAAAAAPgAAAEAAAADAAAAAPgAAAEAAANC/AAAAPgAAwD8AANC/AACAPgAAwD8AANC/AACAPgAAwD8AAADAAAAAPgAAwD8AAADAAAAAPgAAAEAAANC/AAAAPgAAAEAAAADAAACAPgAAAEAAAADAAACAPgAAAEAAANC/AACAPgAAAEAAANC/AACAPgAAAEAAAADAAACAPgAAwD8AAADAAACAPgAAwD8AANC/AACAPgAAwD8AANC/AAAAPgAAwD8AANC/AAAAPgAAAEAAANC/AACAPgAAAEAAANC//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+/")
+}]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vwy4y"]
+size = Vector3(0.28234863, 3.0114136, 1.9791718)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_uxmdf"]
+_surfaces = [{
+"aabb": AABB(-0.25, 0, -1.25, 0.5, 3, 2),
+"attribute_data": PackedByteArray("AAAAAAAAwL8AAAA+AADAvwAAAD4AAAAAAAAAAAAAAAAAAMA+AAAAAAAAIL8AAAAAAAAgvwAAwL8AAMA+AADAvwAAwL4AAAA+AADAvgAAAAAAACA/AAAAAAAAID8AAAA+AADAPgAAAD4AACC/AAAAPgAAIL8AAAAAAADAPgAAAAAAAMC+AADAvwAAID8AAMC/AAAgPwAAAAAAAMC+AAAAAAAAAAAAAAAAAAAAvgAAAAAAAAC+AADAvwAAAAAAAMC/AAAAvgAAIL8AAAAAAAAgvwAAAAAAAMC+AAAAvgAAwL4AAAC+AADAvgAAgL4AAMC+AACAvgAAIL8AAAC+AAAgvwAAAD4AAAAAAAAAPgAAAL4AAIA+AAAAvgAAgD4AAAAAAAAAvgAAAAAAAIC+AAAAAAAAgL4AAAC+AAAAvgAAAL4AAAA+AAAgvwAAgD4AACC/AACAPgAAwL4AAAA+AADAvgAAAD4AAMC+AAAAAAAAwL4AAAAAAAAgvwAAAD4AACC/"),
+"format": 34359742487,
+"index_count": 72,
+"index_data": PackedByteArray("AAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8AEAARABIAEAASABMAFAAVABYAFAAWABcAGAAZABoAGAAaABsAHAAdAB4AHAAeAB8AIAAhACIAIAAiACMAJAAlACYAJAAmACcAKAApACoAKAAqACsALAAtAC4ALAAuAC8A"),
+"material": ExtResource("3_8im7v"),
+"name": "fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 48,
+"vertex_data": PackedByteArray("AAAAAAAAQEAAAKC/AACAvgAAQEAAAKC/AACAvgAAAAAAAKC/AAAAAAAAAAAAAKC/AACAvgAAAAAAAEA/AACAvgAAAAAAAKC/AACAvgAAQEAAAKC/AACAvgAAQEAAAEA/AACAvgAAAAAAAEA/AAAAAAAAAAAAAEA/AAAAAAAAAAAAAKC/AACAvgAAAAAAAKC/AACAvgAAQEAAAEA/AACAvgAAQEAAAKC/AAAAAAAAQEAAAKC/AAAAAAAAQEAAAEA/AAAAAAAAQEAAAEA/AAAAAAAAQEAAAKC/AAAAAAAAAAAAAKC/AAAAAAAAAAAAAEA/AAAAAAAAAAAAAEA/AACAvgAAAAAAAEA/AACAvgAAQEAAAEA/AAAAAAAAQEAAAEA/AACAPgAAoD8AAEC/AAAAAAAAoD8AAEC/AAAAAAAAQD8AAEC/AACAPgAAQD8AAEC/AAAAAAAAQD8AAAC/AAAAAAAAQD8AAEC/AAAAAAAAoD8AAEC/AAAAAAAAoD8AAAC/AAAAAAAAQD8AAAC/AACAPgAAQD8AAAC/AACAPgAAQD8AAEC/AAAAAAAAQD8AAEC/AAAAAAAAoD8AAAC/AAAAAAAAoD8AAEC/AACAPgAAoD8AAEC/AACAPgAAoD8AAAC/AACAPgAAoD8AAAC/AACAPgAAoD8AAEC/AACAPgAAQD8AAEC/AACAPgAAQD8AAAC/AACAPgAAQD8AAAC/AAAAAAAAQD8AAAC/AAAAAAAAoD8AAAC/AACAPgAAoD8AAAC//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+/")
+}]
+
+[node name="Door_node" type="Node3D" unique_id=1382304924 node_paths=PackedStringArray("keypad")]
+script = ExtResource("1_uxmdf")
+powered = false
+locked = true
+keypad = NodePath("Area3D")
+metadata/_custom_type_script = "uid://sl5hr8a23wck"
+
+[node name="Area3D" type="Area3D" parent="." unique_id=889677661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 1.678, -2.888)
+collision_layer = 4
+collision_mask = 4
+script = ExtResource("2_8im7v")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1737313635]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15628052, 0.0793457, 0.080444336)
+shape = SubResource("BoxShape3D_m8u4e")
+
+[node name="entity_0_mesh_instance" type="MeshInstance3D" parent="Area3D" unique_id=1547732047]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6776631, 1.8882787)
+mesh = SubResource("ArrayMesh_1ccxk")
+
+[node name="Door" type="StaticBody3D" parent="." unique_id=1297357906]
+script = ExtResource("2_2aaha")
+metadata/_custom_type_script = "uid://bhldqf2fua223"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Door" unique_id=1415963027]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14654541, 1.4944763, -0.99552715)
+shape = SubResource("BoxShape3D_vwy4y")
+
+[node name="entity_0_mesh_instance3" type="MeshInstance3D" parent="Door" unique_id=172591366]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 0, -0.75)
+mesh = SubResource("ArrayMesh_uxmdf")
