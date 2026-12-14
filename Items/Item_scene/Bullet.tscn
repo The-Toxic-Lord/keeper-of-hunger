@@ -16,6 +16,7 @@ size = 0
 metadata/_custom_type_script = "uid://3ka35ykxowgl"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bas1k"]
+resource_local_to_scene = true
 resource_name = "hunting_rifle"
 vertex_color_use_as_albedo = true
 albedo_texture = ExtResource("1_4uqqn")
@@ -37,6 +38,7 @@ _surfaces = [{
 blend_shape_mode = 0
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_2xh3l"]
+resource_local_to_scene = true
 resource_name = "Bullet"
 _surfaces = [{
 "aabb": AABB(-0.009841706, -0.008371854, -0.05834002, 0.019683406, 0.018720035, 0.13989389),

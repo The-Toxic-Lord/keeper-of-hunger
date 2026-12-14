@@ -5,6 +5,7 @@
 [ext_resource type="Resource" uid="uid://kg2xm7uhxog2" path="res://Items/Item_data/Bullets.tres" id="2_thlt7"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bas1k"]
+resource_local_to_scene = true
 resource_name = "hunting_rifle"
 vertex_color_use_as_albedo = true
 albedo_texture = ExtResource("1_xpc2d")
@@ -25,6 +26,7 @@ _surfaces = [{
 blend_shape_mode = 0
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_01n4v"]
+resource_local_to_scene = true
 resource_name = "Ammunition"
 _surfaces = [{
 "aabb": AABB(-0.01, -0.01, -0.01, 0.03687209, 0.02, 0.02),

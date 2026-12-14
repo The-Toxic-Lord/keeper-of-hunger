@@ -6,6 +6,7 @@
 [ext_resource type="AudioStream" uid="uid://i7pgh5f71qd7" path="res://Sound/SFX/fire_lighting.wav" id="5_t2ad5"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wjwes"]
+resource_local_to_scene = true
 resource_name = "Material.001"
 cull_mode = 2
 albedo_texture = ExtResource("3_2o1e0")
@@ -27,6 +28,7 @@ _surfaces = [{
 blend_shape_mode = 0
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_tbcl4"]
+resource_local_to_scene = true
 resource_name = "Heatpack_Cube_001"
 _surfaces = [{
 "aabb": AABB(-1.9041528, -1, -1.9041528, 3.8083055, 2, 3.8083055),

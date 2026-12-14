@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://cjyvkdqbbut05" path="res://Blender/onlyhooks Low poly Food/Pal.png" id="8_pdv2a"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xjr28"]
+resource_local_to_scene = true
 resource_name = "Master"
 transparency = 2
 alpha_scissor_threshold = 0.5
@@ -31,6 +32,7 @@ _surfaces = [{
 blend_shape_mode = 0
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_3smyq"]
+resource_local_to_scene = true
 resource_name = "Cube_024"
 _surfaces = [{
 "aabb": AABB(-2.1931403, -29.73432, -2.2172632, 4.4550447, 54.26677, 4.3661222),

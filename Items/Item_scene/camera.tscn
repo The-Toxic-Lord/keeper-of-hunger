@@ -6,22 +6,27 @@
 [ext_resource type="AudioStream" uid="uid://cewm82t8bwaqn" path="res://Sound/SFX/alexis_gaming_cam-camera-appareil-photo-prise-shot-346097.ogg" id="4_oitci"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1jx4l"]
+resource_local_to_scene = true
 resource_name = "m_d4c95f64-543f-11cc-86b3-91a3ef7e77dd"
 albedo_texture = ExtResource("3_1jx4l")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oitci"]
+resource_local_to_scene = true
 resource_name = "m_d4c95f64-543f-11cc-86b3-91a3ef7e77dd"
 albedo_texture = ExtResource("3_1jx4l")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cu535"]
+resource_local_to_scene = true
 resource_name = "m_d4c95f64-543f-11cc-86b3-91a3ef7e77dd"
 albedo_texture = ExtResource("3_1jx4l")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k83oa"]
+resource_local_to_scene = true
 resource_name = "m_d4c95f64-543f-11cc-86b3-91a3ef7e77dd"
 albedo_texture = ExtResource("3_1jx4l")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xex4s"]
+resource_local_to_scene = true
 resource_name = "m_d4c95f64-543f-11cc-86b3-91a3ef7e77dd"
 albedo_texture = ExtResource("3_1jx4l")
 
@@ -81,6 +86,7 @@ _surfaces = [{
 blend_shape_mode = 0
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_run06"]
+resource_local_to_scene = true
 _surfaces = [{
 "aabb": AABB(-0.16875, 0.3625, -0.059375, 0.15, 0.16874999, 0.1125),
 "attribute_data": PackedByteArray("R1BXTxNZV09HUP9UE1n/VEwsO2dMLONsgCM7Z4Aj42zhOuQdhELDIB04lSYAPzcpf28yYLJ2MmB/b/9osnb/aExo/2hMaDJgZAnCVncRgV1kCf9ihhD/Yv9/mQXMeJkF/38AAP93AAD/hwAAMoeZBesKdlDbEfhS9Ak7V3cRgV1HUB1EIVnGQUdQV08GWVdPf26ZU6doQlN/bv9HbGhWSJJ0VkhXdEJTgCOhWVYsCFyAIztnQyw7Z+Q7wBr/ROQd4TrkHXhCviC4XDNAQFw3UCFZxkEGWVxPA4lrWAORa1gDif9bz5GjWzMgBGj/H/9XgCM3Z4AjoVkLOI8m6TCsJOA65B0BM8Ib4TrkHQEzwhvkO8AauDL/FwOJ/1sugKNbA4lrWAmBa1hkCf9iMAL/YmQJwlZkAYFd9Ak7VyQAB1vrCndQOAQFURlBZjr/Of85mUPMOP85/zfMQsxI5jJmOrJAMkdmMMw4/zmZSUwzMkf/OZlHMzHMSP9zy6D/c6am/2//n/9vtaZ/n/8TaZn/E42f/w9xmP8P/5P1aP+T4XP/j/9nB5DNdP8vBp//L/GY/zP/n/8z45gzoP9fDab/XySg/2Papv9j62D/j9dr/4//XxeUzWwelA=="),

@@ -6,6 +6,7 @@
 [ext_resource type="AudioStream" uid="uid://wnsqvsj5jw1k" path="res://Sound/SFX/healing.ogg" id="5_e00vd"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ysp2x"]
+resource_local_to_scene = true
 resource_name = "PSX Asset Pack 3 Atlas"
 cull_mode = 2
 albedo_texture = ExtResource("2_xgv3x")
@@ -27,6 +28,7 @@ _surfaces = [{
 blend_shape_mode = 0
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_jrbui"]
+resource_local_to_scene = true
 resource_name = "PSX Asset Pack 3_Cube"
 _surfaces = [{
 "aabb": AABB(-0.28387955, 0, -1, 0.5677591, 1, 2),

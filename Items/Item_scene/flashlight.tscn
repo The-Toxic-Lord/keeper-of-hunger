@@ -10,6 +10,7 @@
 size = Vector3(0.5220947, 0.12973022, 0.20178223)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_27rgm"]
+resource_local_to_scene = true
 resource_name = "Lantern"
 vertex_color_use_as_albedo = true
 albedo_texture = ExtResource("3_fqd1o")
@@ -33,6 +34,7 @@ _surfaces = [{
 blend_shape_mode = 0
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_ie4by"]
+resource_local_to_scene = true
 resource_name = "Lantern"
 _surfaces = [{
 "aabb": AABB(-0.04109286, -0.00900969, -0.009834029, 0.093652286, 0.019009685, 0.019498559),

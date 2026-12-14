@@ -9,6 +9,7 @@
 albedo_texture = ExtResource("3_5o3sd")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_446a0"]
+resource_local_to_scene = true
 resource_name = "Material.010"
 vertex_color_use_as_albedo = true
 emission_enabled = true
@@ -31,6 +32,7 @@ _surfaces = [{
 blend_shape_mode = 0
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_yh1nm"]
+resource_local_to_scene = true
 resource_name = "key1_004"
 _surfaces = [{
 "aabb": AABB(-0.013313827, -0.0040923487, -6.069917e-05, 0.020319415, 0.008862049, 0.00017051736),
