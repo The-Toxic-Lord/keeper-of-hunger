@@ -16,6 +16,8 @@ func _ready() -> void:
 	item_data.loaded = true
 
 func _process(delta: float) -> void:
+	if Engine.is_editor_hint():
+		return
 	if energy > 0.0 and light.visible:
 		energy -= delta * discharge_speed
 		item_data.charge = energy

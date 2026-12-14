@@ -2,8 +2,6 @@
 крось на трупы можно добавить шейдером с зависимьстью от положения вертекса
 
 Critical:
-	Houses:
-		+- Ded house
 	
 	-- enemy light detect
 	

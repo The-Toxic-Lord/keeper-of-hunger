@@ -15,7 +15,7 @@ height = 1.8
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_np8x3"]
 shader = ExtResource("3_g1iia")
 shader_parameter/screen_amount = 1.0
-shader_parameter/screen_pixel_size = 2.0
+shader_parameter/screen_pixel_size = 3.0
 shader_parameter/screen_color_bits = 5
 shader_parameter/screen_dither = 1.0
 shader_parameter/grain = 0.0
@@ -62,7 +62,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.38981426)
 one_shot = true
 
 [node name="psx" type="CanvasLayer" parent="." unique_id=444581448]
-layer = 2
+layer = 0
 
 [node name="ColorRect" type="ColorRect" parent="psx" unique_id=1433340009]
 material = SubResource("ShaderMaterial_np8x3")

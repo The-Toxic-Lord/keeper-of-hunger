@@ -25,6 +25,19 @@ Pavel helped me install a new safe. Something tells me that it's not a matter of
 => END
 
 ~ win
-test
-good
+Hello.[#Time]
+Who is this?[#Gravity]
+The one who you send to run an errand in some backwater world.[#Time]
+AH! Right! How did it go? Did you kill that bastard?[#Gravity]
+if ObjectLink.deth_num != 0:
+	I did. But it did take a few tries.[#Time]
+	Keepers of hunger are known to be resilient.[#Gravity]
+else:
+	I did. First try.[#Time]
+	Nicely done![#Gravity]
+I actually have a new job, perfect for you![#Gravity]
+Can't you take care of it yourself?[#Time]
+Oh yeah! I can easily just lift up a mountain and throw it into the star. Unfortunately, there is a certain item that needs to be extracted before that.[#Gravity]
+Okay, stop boasting Keeper of Gravity. I know what you are capable of. I will take on your offer. Just open a portal for me. I don't exactly know how to get out.[#Time]
+I am glad that you have decided to seize this opportunity, Keeper of Time. You seem to have crawled your way into a crack between dimensions. Wait a bit.[#Gravity]
 => END

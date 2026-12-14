@@ -815,7 +815,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140, -0.5, -15)
 [node name="Player" parent="." unique_id=1427418035 instance=ExtResource("1_2ckh6")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
 walk_speed = 4.0
-sprint_speed = 30.0
 crouch_speed = 2.0
 
 [node name="Snow" type="GPUParticles3D" parent="Player" unique_id=869849748]

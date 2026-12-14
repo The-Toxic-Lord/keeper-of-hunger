@@ -50,6 +50,8 @@ var disabled := false
 func disable():
 	disabled = true
 	snow.amount_ratio = 0.0
+	await get_tree().physics_frame
+	update_weather(1, stage_time)
 
 var prev_stage := -1
 func _physics_process(delta: float) -> void:
@@ -81,6 +83,17 @@ func _physics_process(delta: float) -> void:
 		stage_change.emit()
 		ObjectLink.player.set_cold(player_cold[stage])
 		set_cables_sway(cable_sway[stage])
+
+func update_weather(stage : int, time_into_stage : float):
+	match stage:
+		0, 1:
+			sun.light_color = lerp(sun_color[stage], sun_color[stage+1], time_into_stage / stage_time)
+			sun.rotation.x = deg_to_rad(lerp(sun_angle[stage], sun_angle[stage+1], time_into_stage / stage_time))
+			sun.light_energy = lerp(sun_power[stage], sun_power[stage+1], time_into_stage / stage_time)
+			sky_mat.sky_top_color = lerp(sky_color[stage], sky_color[stage+1], time_into_stage / stage_time)
+			sky_mat.sky_horizon_color = lerp(horizon_color[stage], horizon_color[stage+1], time_into_stage / stage_time)
+			env.ambient_light_sky_contribution = lerp(ambient_power[stage], ambient_power[stage+1], time_into_stage / stage_time)
+			sky_mat.ground_energy_multiplier = sun.light_energy
 
 var snow_stage := -1
 func update_snow(stage : int, time_ratio : float):

@@ -72,6 +72,7 @@ func _ready() -> void:
 		get_tree().quit()
 	if save.deaths_num != 0:
 		set_hunger(1)
+	ObjectLink.deth_num = save.deaths_num
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -185,6 +186,10 @@ func height_changed():
 
 @onready var interact_check: RayCast3D = %Interact_check
 func _input(event: InputEvent) -> void:
+	#if event.is_action_pressed("screenshot"):
+		#var image : Image = get_viewport().get_texture().get_image()
+		#image.resize(630, 500)
+		#image.save_png("res://screen.png")
 	if DialogueBalloon.visible:
 		return
 	if event.is_action_pressed("Interact"):
@@ -336,8 +341,8 @@ func hit(damage : float):
 	health = clampf(health - damage, 0.0, 100.0)
 	player_ui.update_health(health)
 	if health == 0.0:
-		#death()
-		pass
+		death()
+		#pass
 
 func heat(value : float):
 	cold = clampf(cold - value, 0.0, 100.0)

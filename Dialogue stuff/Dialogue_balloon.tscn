@@ -5,6 +5,7 @@
 [ext_resource type="FontFile" uid="uid://cnmogkpcvxovh" path="res://Dialogue stuff/Ghastly Panic.ttf" id="2_tib57"]
 [ext_resource type="FontFile" uid="uid://demvktcl8tife" path="res://Dialogue stuff/Timeless.ttf" id="3_2k2q0"]
 [ext_resource type="Script" uid="uid://bb52rsfwhkxbn" path="res://addons/dialogue_manager/nodes/responses_menu/dialogue_responses_menu.gd" id="3_72ixx"]
+[ext_resource type="FontFile" uid="uid://rc20t2pfs0vr" path="res://Dialogue stuff/Gravity-BookItalic.otf" id="4_uu184"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_spyqn"]
 content_margin_left = 20.0
@@ -117,10 +118,12 @@ _data = {
 layer = 100
 script = ExtResource("1_36de5")
 tag_to_font = Dictionary[String, FontFile]({
+"Gravity": ExtResource("4_uu184"),
 "Hunger": ExtResource("2_tib57"),
 "Time": ExtResource("3_2k2q0")
 })
 tag_to_size = Dictionary[String, int]({
+"Gravity": 32,
 "Hunger": 56,
 "Time": 32
 })
