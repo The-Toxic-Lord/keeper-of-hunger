@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bcb75kwrseau0" path="res://Map_manager/Plots/plot.gd" id="1_khcua"]
 [ext_resource type="Material" uid="uid://chf0ywp7djeag" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128.tres" id="2_w5tfi"]
+[ext_resource type="Material" uid="uid://dwnc0is1sdx02" path="res://Map_manager/snow/snow_overlay.tres" id="3_4b5uv"]
 [ext_resource type="Material" uid="uid://ctn6tp8x36juk" path="res://Trenchbroom/textures/fcidade/PSX-Textures/C_soft/roofs-ceilings/RoofingTiles008.tres" id="3_w3j67"]
 [ext_resource type="Material" uid="uid://kik52okak2y5" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/WoodSiding003.tres" id="4_4b5uv"]
 [ext_resource type="Material" uid="uid://dp05vhbu2yx4l" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Photorealistic Texture Pack 2 - 128x128/128x128/Wall/Wall_07-128x128.tres" id="5_pfevu"]
@@ -9,6 +10,7 @@
 [ext_resource type="Material" uid="uid://btlq4vvndhi2l" path="res://Trenchbroom/textures/screamingbrainstudios/sbs_-_horror_texture_pack_128x128/128x128/Floor/Horror_Floor_14-128x128.tres" id="7_tivsn"]
 [ext_resource type="PackedScene" uid="uid://c8qfnfvd4wjjg" path="res://Map_manager/power_connector.tscn" id="8_oqihk"]
 [ext_resource type="PackedScene" uid="uid://ce25wk42lexvr" path="res://Map_manager/plot_number.tscn" id="9_w5tfi"]
+[ext_resource type="Script" uid="uid://ccne68wubkp3w" path="res://mesh_data_extractor.gd" id="10_4b5uv"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_khcua"]
 _surfaces = [{
@@ -104,7 +106,9 @@ metadata/_custom_type_script = "uid://bcb75kwrseau0"
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -6.695311, 5.2649736, 11.3752575)
 
 [node name="entity_0_mesh_instance2" type="MeshInstance3D" parent="." unique_id=314890398]
+material_overlay = ExtResource("3_4b5uv")
 mesh = SubResource("ArrayMesh_khcua")
+script = ExtResource("10_4b5uv")
 
 [node name="entity_0_worldspawn" type="StaticBody3D" parent="." unique_id=727954157]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -1, 0, 1.49)

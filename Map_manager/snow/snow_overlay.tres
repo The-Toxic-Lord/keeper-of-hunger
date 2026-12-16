@@ -1,0 +1,20 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dwnc0is1sdx02"]
+
+[ext_resource type="Shader" uid="uid://15swmnhc0ysb" path="res://Map_manager/snow/snow_overlay_shader.tres" id="1_1l73r"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_1l73r"]
+resource_local_to_scene = true
+frequency = 0.0031
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_1l73r"]
+resource_local_to_scene = true
+noise = SubResource("FastNoiseLite_1l73r")
+seamless = true
+
+[resource]
+resource_local_to_scene = true
+render_priority = 0
+shader = ExtResource("1_1l73r")
+shader_parameter/Mesh_position = Vector3(-14.5, -1, -20)
+shader_parameter/Mesh_size = Vector3(30, 8.625, 40)
+shader_parameter/noise = SubResource("NoiseTexture2D_1l73r")

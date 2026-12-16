@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bcb75kwrseau0" path="res://Map_manager/Plots/plot.gd" id="1_utj8o"]
 [ext_resource type="Material" uid="uid://chf0ywp7djeag" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128.tres" id="2_hw3hn"]
 [ext_resource type="Material" uid="uid://ctn6tp8x36juk" path="res://Trenchbroom/textures/fcidade/PSX-Textures/C_soft/roofs-ceilings/RoofingTiles008.tres" id="3_nehdw"]
+[ext_resource type="Shader" uid="uid://15swmnhc0ysb" path="res://Map_manager/snow/snow_overlay_shader.tres" id="3_ojanm"]
 [ext_resource type="Material" uid="uid://5750u7lcgisn" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/C_soft/wood-extra/WoodSiding006.tres" id="4_3plpl"]
 [ext_resource type="Material" uid="uid://cupycxe0svsld" path="res://Trenchbroom/textures/fcidade/PSX-Textures/C_soft/metal/Metal027.tres" id="5_ojanm"]
 [ext_resource type="Material" uid="uid://c8x8nmesx7jwm" path="res://Trenchbroom/textures/fcidade/PSX-Textures/A_classic/wood/Wood051.tres" id="6_146i2"]
@@ -12,6 +13,24 @@
 [ext_resource type="Material" uid="uid://hgtdbfskq8ge" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/A_classic/wood-extra/WoodSiding003.tres" id="10_oano6"]
 [ext_resource type="PackedScene" uid="uid://c8qfnfvd4wjjg" path="res://Map_manager/power_connector.tscn" id="11_v7rsj"]
 [ext_resource type="PackedScene" uid="uid://ce25wk42lexvr" path="res://Map_manager/plot_number.tscn" id="12_nehdw"]
+[ext_resource type="Script" uid="uid://ccne68wubkp3w" path="res://mesh_data_extractor.gd" id="13_146i2"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_ekvc2"]
+resource_local_to_scene = true
+frequency = 0.0031
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_jlr0w"]
+resource_local_to_scene = true
+noise = SubResource("FastNoiseLite_ekvc2")
+seamless = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vb26g"]
+resource_local_to_scene = true
+render_priority = 0
+shader = ExtResource("3_ojanm")
+shader_parameter/Mesh_position = Vector3(-15, -1, -20)
+shader_parameter/Mesh_size = Vector3(30, 9.5, 40)
+shader_parameter/noise = SubResource("NoiseTexture2D_jlr0w")
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_hw3hn"]
 _surfaces = [{
@@ -139,7 +158,9 @@ plot_num = NodePath("Plot_number")
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.55668104, 5.433138, 12.862663)
 
 [node name="entity_0_mesh_instance2" type="MeshInstance3D" parent="." unique_id=542235956]
+material_overlay = SubResource("ShaderMaterial_vb26g")
 mesh = SubResource("ArrayMesh_hw3hn")
+script = ExtResource("13_146i2")
 
 [node name="entity_0_worldspawn" type="StaticBody3D" parent="." unique_id=505631260]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -1.48, 0, 1.495)

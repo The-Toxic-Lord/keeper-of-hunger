@@ -3,11 +3,30 @@
 [ext_resource type="Script" uid="uid://bcb75kwrseau0" path="res://Map_manager/Plots/plot.gd" id="1_chquc"]
 [ext_resource type="Material" uid="uid://chf0ywp7djeag" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128.tres" id="1_rolwg"]
 [ext_resource type="Material" uid="uid://dxh6jkufi6xw2" path="res://Trenchbroom/textures/fcidade/PSX-Textures/A_classic/wood/WoodFloor040.tres" id="2_ict2h"]
+[ext_resource type="Shader" uid="uid://15swmnhc0ysb" path="res://Map_manager/snow/snow_overlay_shader.tres" id="2_rmv6o"]
 [ext_resource type="Material" uid="uid://nqsbce64d266" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_11-128x128.tres" id="3_chquc"]
 [ext_resource type="Material" uid="uid://cwwxfi4qjv7fw" path="res://Trenchbroom/textures/fcidade/PSX-Textures/A_classic/roofs-ceilings/RoofingTiles002.tres" id="4_rewfb"]
 [ext_resource type="Material" uid="uid://d0r6kry6uthrh" path="res://Trenchbroom/textures/PSX-Horror-Textures/64/wood_dark_64.tres" id="5_083d3"]
 [ext_resource type="PackedScene" uid="uid://c8qfnfvd4wjjg" path="res://Map_manager/power_connector.tscn" id="6_ict2h"]
 [ext_resource type="PackedScene" uid="uid://ce25wk42lexvr" path="res://Map_manager/plot_number.tscn" id="8_rewfb"]
+[ext_resource type="Script" uid="uid://ccne68wubkp3w" path="res://mesh_data_extractor.gd" id="8_rmv6o"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_ekvc2"]
+resource_local_to_scene = true
+frequency = 0.0031
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_jlr0w"]
+resource_local_to_scene = true
+noise = SubResource("FastNoiseLite_ekvc2")
+seamless = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bqpwd"]
+resource_local_to_scene = true
+render_priority = 0
+shader = ExtResource("2_rmv6o")
+shader_parameter/Mesh_position = Vector3(-15, -1, -20)
+shader_parameter/Mesh_size = Vector3(30, 10.75, 40)
+shader_parameter/noise = SubResource("NoiseTexture2D_jlr0w")
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_rolwg"]
 _surfaces = [{
@@ -87,7 +106,9 @@ plot_num = NodePath("Plot_number")
 collision_mask = 0
 
 [node name="entity_0_mesh_instance" type="MeshInstance3D" parent="Home_1" unique_id=1881439307]
+material_overlay = SubResource("ShaderMaterial_bqpwd")
 mesh = SubResource("ArrayMesh_rolwg")
+script = ExtResource("8_rmv6o")
 
 [node name="entity_0_brush_0_collision_shape" type="CollisionShape3D" parent="Home_1" unique_id=400902972]
 shape = SubResource("ConvexPolygonShape3D_ict2h")
