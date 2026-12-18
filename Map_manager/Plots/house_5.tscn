@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bcb75kwrseau0" path="res://Map_manager/Plots/plot.gd" id="1_oc4wa"]
 [ext_resource type="PackedScene" uid="uid://c8qfnfvd4wjjg" path="res://Map_manager/power_connector.tscn" id="2_iicgu"]
+[ext_resource type="Texture2D" uid="uid://cr3kn04jktvoj" path="res://Aseprite/house_5.png" id="2_q486g"]
 [ext_resource type="Material" uid="uid://chf0ywp7djeag" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128.tres" id="3_7relm"]
 [ext_resource type="Shader" uid="uid://15swmnhc0ysb" path="res://Map_manager/snow/snow_overlay_shader.tres" id="3_t1ab4"]
 [ext_resource type="Material" uid="uid://cmffly3d42pto" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/A_classic/wood-extra/Planks004.tres" id="3_vk3o2"]
@@ -14,6 +15,7 @@
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_ekvc2"]
 resource_local_to_scene = true
+seed = -1271370698
 frequency = 0.0031
 
 [sub_resource type="NoiseTexture2D" id="NoiseTexture2D_jlr0w"]
@@ -117,6 +119,7 @@ size = Vector3(8.549461, 8.051758, 6.998619)
 script = ExtResource("1_oc4wa")
 power_connector = NodePath("Power_connector")
 plot_num = NodePath("entity_0_worldspawn/Plot_number")
+plot_image = ExtResource("2_q486g")
 metadata/_custom_type_script = "uid://bcb75kwrseau0"
 
 [node name="Power_connector" parent="." unique_id=1368253104 instance=ExtResource("2_iicgu")]

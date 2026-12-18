@@ -2,6 +2,10 @@ extends StaticBody3D
 
 class_name Switch
 
+@warning_ignore("native_method_override")
+func get_class() -> String:
+	return "Switch"
+
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 signal turn_on
 signal turn_off

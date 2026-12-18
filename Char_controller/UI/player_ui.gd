@@ -131,6 +131,19 @@ func deblind():
 	await tween.finished
 	color_rect.hide()
 
+func is_hidden() -> bool:
+	if inventory_panel.visible:
+		return false
+	if keypad.visible:
+		return false
+	if settings.visible:
+		return false
+	return true
+
+
+
+
+
 
 
 #

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bcb75kwrseau0" path="res://Map_manager/Plots/plot.gd" id="1_yubds"]
 [ext_resource type="Shader" uid="uid://15swmnhc0ysb" path="res://Map_manager/snow/snow_overlay_shader.tres" id="2_0bc3c"]
+[ext_resource type="Texture2D" uid="uid://d20t362qu4y4h" path="res://Aseprite/house_2.png" id="2_2sjrj"]
 [ext_resource type="Material" uid="uid://chf0ywp7djeag" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128.tres" id="2_ee5ej"]
 [ext_resource type="Material" uid="uid://bifjpk2sndyfw" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Tiny Texture Pack 2 - 128x128/128x128/Stone/Stone_08-128x128.tres" id="3_c5yw3"]
 [ext_resource type="Material" uid="uid://ctxewq2vtanyo" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Mini Texture Pack 2 - Rooftops 128x128/128x128/Blue/Roof_Blue_01-128x128.tres" id="4_5vvms"]
@@ -15,6 +16,7 @@
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_ekvc2"]
 resource_local_to_scene = true
+seed = -505714505
 frequency = 0.0031
 
 [sub_resource type="NoiseTexture2D" id="NoiseTexture2D_jlr0w"]
@@ -127,6 +129,7 @@ size = Vector3(11.090576, 9.238159, 17.01323)
 script = ExtResource("1_yubds")
 power_connector = NodePath("Power_connector")
 plot_num = NodePath("Plot_number")
+plot_image = ExtResource("2_2sjrj")
 
 [node name="entity_0_mesh_instance2" type="MeshInstance3D" parent="." unique_id=1542303396]
 material_overlay = SubResource("ShaderMaterial_6mawp")

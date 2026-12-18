@@ -78,6 +78,8 @@ func _ready() -> void:
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
 		look(event.screen_relative)
+	#elif player_ui.is_hidden():
+		#Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	#elif event.is_action_pressed("pause"):
 		#Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	#elif event is InputEventMouseButton and event.is_pressed():
@@ -94,6 +96,8 @@ func look(pixels: Vector2) -> void:
 
 var until_next_step := 0.5
 func _physics_process(delta: float) -> void:
+	if Input.mouse_mode != Input.MOUSE_MODE_CAPTURED and player_ui.is_hidden():
+		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 	elif Input.is_action_just_pressed("jump"):
@@ -146,7 +150,12 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 	handle_survival(delta)
 	if interact_check.is_colliding():
-		player_ui.highlight_cross()
+		var int_target = interact_check.get_collider()
+		if int_target is Door_test or int_target is Switch or\
+		 int_target is Note or int_target is Keypad or int_target is Item_scene:
+			player_ui.highlight_cross()
+		else:
+			player_ui.shadow_cross()
 	else:
 		player_ui.shadow_cross()
 
@@ -196,9 +205,10 @@ func _input(event: InputEvent) -> void:
 		var target = interact_check.get_collider()
 		if !target:
 			return
-		if target is Door_test or target is Switch or target is Note or target is Keypad:
+		var target_class : String = target.get_class()
+		if target_class in ["Door_test", "Switch", "Note", "Keypad"]:
 			target.switch()
-		elif target is Item_scene:
+		elif target_class == "Item_scene":
 			pick_up(target)
 		
 	if event.is_action_pressed("inventory"):
@@ -208,11 +218,15 @@ func _input(event: InputEvent) -> void:
 			return
 		if ObjectLink.player_ui.inventory_panel.visible:
 			return
+		if DialogueBalloon.visible or LetterReader.visible:
+			return
 		ObjectLink.hand_right.item_data.back().item_node.activate()
 	if event.is_action_pressed("hand_left"):
 		if ObjectLink.hand_left.item_data.is_empty() or !can_move_items:
 			return
 		if ObjectLink.player_ui.inventory_panel.visible:
+			return
+		if DialogueBalloon.visible or LetterReader.visible:
 			return
 		ObjectLink.hand_left.item_data.back().item_node.activate()
 	if event.is_action_pressed("cycle_right") and can_move_items:

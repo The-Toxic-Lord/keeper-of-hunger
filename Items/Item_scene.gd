@@ -4,6 +4,10 @@ class_name Item_scene
 
 @export_tool_button("load_scene_trans") var ld_bt = load_q
 
+@warning_ignore("native_method_override")
+func get_class() -> String:
+	return "Item_scene"
+
 func load_q():
 	quaternion = get_parent().quaternion * item_data.ground_scene.basis.get_rotation_quaternion()
 	if get_parent().name == "Hand_right":
@@ -26,7 +30,7 @@ func _ready() -> void:
 			return
 		item_data = item_data.duplicate(true)
 		item_data.item_node = self
-		quaternion = get_parent().quaternion * item_data.ground_scene.basis.get_rotation_quaternion()
+		#quaternion = get_parent().quaternion * item_data.ground_scene.basis.get_rotation_quaternion()
 		drop()
 
 func set_data(_item_data : Item_data):

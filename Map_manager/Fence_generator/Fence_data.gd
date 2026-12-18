@@ -15,3 +15,4 @@ class_name Fence_data
 @export var gates_q : Array[Quaternion] = []
 
 @export var pole_mesh : Mesh
+@export var fence_image : Texture2D

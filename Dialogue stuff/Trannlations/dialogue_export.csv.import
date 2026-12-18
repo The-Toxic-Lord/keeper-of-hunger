@@ -1,0 +1,16 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://tv6igkdr0s74"
+
+[deps]
+
+source_file="res://Dialogue stuff/Trannlations/dialogue_export.csv"
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

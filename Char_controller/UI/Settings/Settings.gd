@@ -25,7 +25,7 @@ func _on_back_pressed() -> void:
 	hide()
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
-var _settings := {resolution = 0, fullscreen = false, master = 100.0, sfx = 100.0, music = 100.0}
+var _settings := {resolution = 2, fullscreen = false, master = 100.0, sfx = 100.0, music = 100.0}
 
 func _on_full_screen_check_toggled(toggled_on: bool) -> void:
 	_settings.fullscreen = toggled_on
@@ -52,6 +52,7 @@ func save_data():
 	var settings_save := Settings_save.new()
 	settings_save._settings = _settings
 	settings_save.lang = TranslationServer.get_locale()
+	settings_save.locale_id = locale_choose.selected
 	ResourceSaver.save(settings_save, "user://settings.tres")
 	#menu.save._settings = _settings
 	#menu.save_data()
@@ -65,7 +66,21 @@ func load_settings():
 		%Master.value = _settings.master
 		%Music.value = _settings.music
 		%Sfx.value = _settings.sfx
-		#TranslationServer.set_locale(settings_save.lang)
+		locale_choose.select(settings_save.locale_id)
+		TranslationServer.set_locale(settings_save.lang)
+	else:
+		var st : String = OS.get_locale_language()
+		var tr_lang : String = TranslationServer.get_locale_name(st)
+		var id := 0
+		if st in ["en", "ru"]:
+			for item_i in locale_choose.item_count:
+				var item : String = locale_choose.get_item_text(item_i)
+				if item == tr_lang:
+					id = item_i
+		locale_choose.select(id)
+		_on_locale_choose_item_selected(id)
+		await get_tree().process_frame
+		save_data()
 
 func grab():
 	%OptionButton.grab_focus()
@@ -76,7 +91,13 @@ func _ready() -> void:
 func _on_exit_pressed() -> void:
 	get_tree().quit()
 
-
+@onready var locale_choose: OptionButton = %Locale_choose
+func _on_locale_choose_item_selected(index: int) -> void:
+	match index:
+		0:
+			TranslationServer.set_locale("en")
+		1:
+			TranslationServer.set_locale("ru")
 
 
 

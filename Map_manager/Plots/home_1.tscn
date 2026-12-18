@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bcb75kwrseau0" path="res://Map_manager/Plots/plot.gd" id="1_chquc"]
 [ext_resource type="Material" uid="uid://chf0ywp7djeag" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128.tres" id="1_rolwg"]
+[ext_resource type="Texture2D" uid="uid://u5rt323qhbof" path="res://Aseprite/house_1.png" id="2_bqpwd"]
 [ext_resource type="Material" uid="uid://dxh6jkufi6xw2" path="res://Trenchbroom/textures/fcidade/PSX-Textures/A_classic/wood/WoodFloor040.tres" id="2_ict2h"]
 [ext_resource type="Shader" uid="uid://15swmnhc0ysb" path="res://Map_manager/snow/snow_overlay_shader.tres" id="2_rmv6o"]
 [ext_resource type="Material" uid="uid://nqsbce64d266" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_11-128x128.tres" id="3_chquc"]
@@ -13,6 +14,7 @@
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_ekvc2"]
 resource_local_to_scene = true
+seed = -1865103944
 frequency = 0.0031
 
 [sub_resource type="NoiseTexture2D" id="NoiseTexture2D_jlr0w"]
@@ -101,6 +103,7 @@ size = Vector3(9.941895, 9.689392, 15.4331665)
 script = ExtResource("1_chquc")
 power_connector = NodePath("Power_connector")
 plot_num = NodePath("Plot_number")
+plot_image = ExtResource("2_bqpwd")
 
 [node name="Home_1" type="StaticBody3D" parent="." unique_id=611773415]
 collision_mask = 0

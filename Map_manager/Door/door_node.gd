@@ -2,6 +2,10 @@
 
 class_name Door_node
 
+@export var open_time : float = 0.5
+@export var tween_ease : Tween.EaseType = Tween.EaseType.EASE_IN_OUT
+@export var tween_trans : Tween.TransitionType = Tween.TransitionType.TRANS_LINEAR
+
 @export_range(-180, 180, 1.0) var rot_y : float = 0.0:
 	set(value):
 		rot_y = value
@@ -45,6 +49,10 @@ func set_door_data():
 	door.locked = locked
 	door.lock_id = lock_id
 	door.powered = powered
+	door.switch_time = open_time
+	door.tween_ease = tween_ease
+	door.tween_trans = tween_trans
+
 
 func lock():
 	door.locked = true

@@ -2,6 +2,10 @@ extends Area3D
 
 class_name Note
 
+@warning_ignore("native_method_override")
+func get_class() -> String:
+	return "Note"
+
 @export var dialogue_data : DialogueResource
 @export var cue : String = ""
 

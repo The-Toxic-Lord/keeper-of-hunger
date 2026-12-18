@@ -112,6 +112,8 @@ func _notification(what: int) -> void:
 		var visible_ratio: float = dialogue_label.visible_ratio
 		if dialogue_line == null:
 			return
+		if !visible:
+			return
 		await dialogue_line.refresh()
 		if visible_ratio < 1:
 			dialogue_label.skip_typing()

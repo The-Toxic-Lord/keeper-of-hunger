@@ -63,6 +63,8 @@ func _ready() -> void:
 			DialogueBalloon.start(load("uid://bdydfhb7rxvsh"), "second_time")
 		_:
 			DialogueBalloon.start(load("uid://bdydfhb7rxvsh"), "more_time")
+	
+	draw_item_map()
 
 @export var fences_data : Array[Fence_data] = []
 @export var fence_gen : PackedScene
@@ -73,6 +75,9 @@ func load_fences():
 			if child.get_child(0) is not Plot:
 				continue
 			var plot : Plot = child.get_child(0)
+			var st := child.name
+			var v : Vector2i = Vector2i(st.substr(1,1).to_int(),\
+			 st.substr(4,1).to_int())
 			if !plot.has_fence:
 				continue
 			var fence_data : Fence_data
@@ -80,6 +85,7 @@ func load_fences():
 				fence_data = fences_data.pick_random()
 			else:
 				fence_data = plot.fence
+			selected_fence_data[v] = fence_data
 			var new_fence : Fence_generator = fence_gen.duplicate(true).instantiate()
 			new_fence.debug = false
 			plot.add_child(new_fence)
@@ -266,7 +272,11 @@ func load_empty_plots():
 		for node_pos in node.get_children():
 			if node_pos.get_children().size() > 0:
 				continue
+			var st := node_pos.name
+			var v : Vector2i = Vector2i(st.substr(1,1).to_int(),\
+			 st.substr(4,1).to_int())
 			var home : Plot = empty_houses.pick_random().duplicate(true).instantiate()
+			selected_plots_data[v] = home
 			place_plot(home, node_pos)
 			if node_pos.name == str(tr_v):
 				home.fence = load("res://Map_manager/Fence_generator/Fence_datas/Transformer_plot.tres")
@@ -280,12 +290,13 @@ func place_plot(home : Plot, node_pos : Node3D):
 @export var cab_l : Array[Cable_loader] = []
 
 @export_file_path() var story_plots : Array[String] = []
+var occupied : Array[String] = ["21", "19"]
 func load_story_plots():
-	var occupied : Array[String] = ["21"]
 	var v := get_plot_v(occupied)
 	var st : String = str(v.y * 6 + v.x + 1)
-	
+	print(st)
 	var plot : Plot = spawn_plot_path(v, 0)
+	selected_plots_data[v] = plot
 	plot.doors[0].keypad.keyword = st+st+st
 	var st_gr : String = "Transformator_switch_"
 	match v.y:
@@ -299,15 +310,32 @@ func load_story_plots():
 	plot.doors[0].add_to_group(st_gr)
 	
 	occupied.append(st)
-	v = get_plot_v(occupied)
+	v = get_plot_v(occupied, randi_range(1, 6))
 	st = str(v.y * 6 + v.x + 1)
-	
 	plot = spawn_plot_path(v, 1)
+	selected_plots_data[v] = plot
+	print(st)
+	match TranslationServer.get_locale():
+		"en":
+			match v.y:
+				1, 2:
+					ObjectLink.battle_plot_street = "second west street"
+				3, 4:
+					ObjectLink.battle_plot_street = "middle street"
+				5, 6:
+					ObjectLink.battle_plot_street = "east street"
+		"ru":
+			match v.y:
+				1, 2:
+					ObjectLink.battle_plot_street = "второй западной улице"
+				3, 4:
+					ObjectLink.battle_plot_street = "центральной улице"
+				5, 6:
+					ObjectLink.battle_plot_street = "восточной улице"
 
 
-func get_plot_v(occupied : Array[String]) -> Vector2i:
-	var x : int = randi_range(1, 5)
-	var y : int = randi_range(2, 4)
+func get_plot_v(occupied : Array[String], y : int = randi_range(2, 4),
+ x : int = randi_range(1, 5)) -> Vector2i:
 	var v := Vector2i(x, y)
 	var st : String = str(y * 6 + x + 1)
 	
@@ -382,6 +410,67 @@ func set_plot_num():
 			 st.substr(4,1).to_int())
 			var num : int = v.y * 6 + v.x + 1
 			plot.plot_num.set_num(num)
+
+@onready var map: MeshInstance3D = $Map
+var selected_fence_data : Dictionary[Vector2i, Fence_data] = {}
+var selected_plots_data : Dictionary[Vector2i, Plot] = {}
+
+func draw_item_map():
+	var _map : Texture2D = load("res://Aseprite/Map.png")
+	var map_image : Image = _map.get_image()
+	map_image.decompress()
+	
+	for v in selected_plots_data:
+		if selected_plots_data[v].plot_image == null:
+			continue
+		var image : Image = selected_plots_data[v].plot_image.get_image()
+		if v.y % 2 != 1:
+			image.rotate_180()
+		map_image.blend_rect(image, Rect2i(0,0,80,80), vec_to_image_coord(v))
+		if selected_plots_data[v].plot_image_name == null:
+			continue
+		image = selected_plots_data[v].plot_image_name.get_image()
+		image.decompress()
+		var vec := vec_to_image_coord(v)
+		vec += Vector2i(30,10)
+		if v.y % 2 != 1:
+			vec += Vector2i(-20, 50)
+		map_image.blend_rect(image, image.get_used_rect(), vec)
+	
+	for v in selected_fence_data:
+		if selected_fence_data[v].fence_image == null:
+			continue
+		map_image.blend_rect(selected_fence_data[v].fence_image.get_image(), Rect2i(0,0,80,80), vec_to_image_coord(v))
+	
+	var temp_image : Image = _map.get_image()
+	temp_image.decompress()
+	map_image.blend_rect(temp_image, temp_image.get_used_rect(), Vector2i(0,0))
+	
+	var mat : StandardMaterial3D = map.material_override
+	mat.albedo_texture = ImageTexture.create_from_image(map_image)
+
+func vec_to_image_coord(v : Vector2i) -> Vector2i:
+	var vec := Vector2i.ZERO
+	match v.y:
+		0,1:
+			vec = Vector2i(15, 12)
+		2,3:
+			vec = Vector2i(15, 180)
+		4,5:
+			vec = Vector2i(15, 348)
+		6,7:
+			vec = Vector2i(15, 516)
+	
+	match v.y:
+		1,3,5,7:
+			vec.y += 80
+	
+	vec.x = 15 + v.x * 80
+	return vec
+
+
+
+
 
 
 

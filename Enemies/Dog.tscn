@@ -100,6 +100,7 @@ radius = 7.0
 
 [node name="Dog_body" type="CharacterBody3D" unique_id=1825636428]
 script = ExtResource("1_y4tpp")
+sprint_speed = 9.0
 attack_distance = 3.0
 detect_distance = 35.0
 damage = 20.0
@@ -109,22 +110,22 @@ initial_state = "play_dead"
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
 [node name="Skeleton3D" parent="Dog/Armature" parent_id_path=PackedInt32Array(364429937, 1471892613) index="0" unique_id=1428801747]
-bones/0/position = Vector3(-3.1501367e-13, 6.0941014, -3.6503313)
+bones/0/position = Vector3(-3.404624e-14, 5.643223, -3.4499407)
 bones/0/rotation = Quaternion(0.7478973, -3.1653354e-07, -3.566278e-07, 0.6638144)
-bones/2/rotation = Quaternion(-0.15878856, -1.1692015e-07, 1.7507392e-07, 0.9873126)
-bones/3/rotation = Quaternion(0.015756313, 0.0029802893, -0.015315586, 0.9997542)
-bones/4/rotation = Quaternion(0.48027083, -0.010916758, 0.15184884, 0.86380714)
-bones/5/rotation = Quaternion(0.4802707, 0.010917576, -0.15184925, 0.86380714)
+bones/2/rotation = Quaternion(-0.08379963, -1.0355341e-07, 1.8228616e-07, 0.9964826)
+bones/3/rotation = Quaternion(0.01498415, 0.059117716, -0.30379146, 0.9507846)
+bones/4/rotation = Quaternion(0.47667494, -0.037093777, 0.18027508, 0.8595965)
+bones/5/rotation = Quaternion(0.47667468, 0.037094567, -0.18027546, 0.8595965)
 bones/6/rotation = Quaternion(0.9992315, 5.1537682e-14, -9.529557e-07, -0.039196398)
-bones/8/rotation = Quaternion(0.89253086, -0.070752546, 0.038695518, 0.44371802)
-bones/9/rotation = Quaternion(0.8925308, 0.07075296, -0.038696386, 0.44371775)
-bones/10/position = Vector3(-1.0529792, 2.4369962, -4.5866733)
+bones/8/rotation = Quaternion(0.92283255, -0.072432086, 0.046252567, 0.3754924)
+bones/9/rotation = Quaternion(0.9228325, 0.07243241, -0.046253424, 0.37549224)
+bones/10/position = Vector3(-1.0780517, 2.349411, -4.703985)
 bones/10/rotation = Quaternion(0.9982678, -0.03286022, -0.027197517, -0.040520098)
-bones/11/position = Vector3(1.052979, 2.4369953, -4.586674)
+bones/11/position = Vector3(1.0780513, 2.3494103, -4.7039847)
 bones/11/rotation = Quaternion(0.9982678, 0.03286022, 0.027197517, -0.040520098)
-bones/12/position = Vector3(-1.2177058, 2.2740216, 3.7700214)
+bones/12/position = Vector3(-1.3766911, 1.8704653, 3.9495535)
 bones/12/rotation = Quaternion(0.9844658, -0.03459276, 0.105427995, 0.13607149)
-bones/13/position = Vector3(1.217705, 2.274023, 3.7700207)
+bones/13/position = Vector3(1.3766905, 1.8704671, 3.9495528)
 bones/13/rotation = Quaternion(0.9844658, 0.03459276, -0.105427995, 0.13607149)
 bones/14/position = Vector3(-1.051414, 2.443919, -4.5799785)
 bones/14/rotation = Quaternion(-0.69832706, 0.02736213, -0.026733194, 0.7147559)

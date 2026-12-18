@@ -15,6 +15,9 @@ var item_spawn_nodes: Node3D
 
 @export var plot_num : Plot_number
 
+@export var plot_image : Texture2D
+@export var plot_image_name : Texture2D
+
 func _ready() -> void:
 	if find_child("Item_spawn_nodes") != null:
 		item_spawn_nodes = find_child("Item_spawn_nodes")

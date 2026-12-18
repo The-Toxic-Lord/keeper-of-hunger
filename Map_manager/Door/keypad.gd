@@ -2,6 +2,10 @@ extends Area3D
 
 class_name Keypad
 
+@warning_ignore("native_method_override")
+func get_class() -> String:
+	return "Keypad"
+
 @export var door_node: Door_node
 
 func _ready() -> void:

@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://cqdp773hsphtm"]
 
 [ext_resource type="Script" uid="uid://bcb75kwrseau0" path="res://Map_manager/Plots/plot.gd" id="1_utj8o"]
+[ext_resource type="Texture2D" uid="uid://px1qeaateyuu" path="res://Aseprite/house_3.png" id="2_146i2"]
 [ext_resource type="Material" uid="uid://chf0ywp7djeag" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Holiday Texture Pack - 128x128/128x128/Holiday Elements/Holiday_Snow_02-128x128.tres" id="2_hw3hn"]
 [ext_resource type="Material" uid="uid://ctn6tp8x36juk" path="res://Trenchbroom/textures/fcidade/PSX-Textures/C_soft/roofs-ceilings/RoofingTiles008.tres" id="3_nehdw"]
 [ext_resource type="Shader" uid="uid://15swmnhc0ysb" path="res://Map_manager/snow/snow_overlay_shader.tres" id="3_ojanm"]
@@ -17,6 +18,7 @@
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_ekvc2"]
 resource_local_to_scene = true
+seed = 1595021968
 frequency = 0.0031
 
 [sub_resource type="NoiseTexture2D" id="NoiseTexture2D_jlr0w"]
@@ -153,6 +155,7 @@ size = Vector3(12.520996, 7.9883423, 17.276611)
 script = ExtResource("1_utj8o")
 power_connector = NodePath("Power_connector")
 plot_num = NodePath("Plot_number")
+plot_image = ExtResource("2_146i2")
 
 [node name="Power_connector" parent="." unique_id=1368253104 instance=ExtResource("11_v7rsj")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.55668104, 5.433138, 12.862663)

@@ -11,3 +11,5 @@ var hand_right : Item_slot
 var weather_manager : Weather_manager
 
 var deth_num : int
+
+var battle_plot_street : String

@@ -2,6 +2,10 @@ extends StaticBody3D
 
 class_name Door_test
 
+@warning_ignore("native_method_override")
+func get_class() -> String:
+	return "Door_test"
+
 signal open
 signal close
 
@@ -17,6 +21,9 @@ signal close
 @export var locked := false
 @export var lock_id : int = 0
 @export var powered := true
+
+@export var tween_ease : Tween.EaseType = Tween.EaseType.EASE_IN_OUT
+@export var tween_trans : Tween.TransitionType = Tween.TransitionType.TRANS_LINEAR
 
 var tween : Tween
 
@@ -40,6 +47,8 @@ func switch():
 		delta = tween.get_total_elapsed_time()
 		tween.kill()
 	tween = create_tween()
+	tween.set_ease(tween_ease)
+	tween.set_trans(tween_trans)
 	var targ_q : Quaternion = q_closed if opened else q_open
 	var pos : Vector3 = Vector3.ZERO if opened else pos_open
 	tween.set_parallel()

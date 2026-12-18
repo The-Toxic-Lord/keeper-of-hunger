@@ -43,6 +43,8 @@ points = PackedVector3Array(1.875, 3, 0.125, 1.875, 2.875, 0.125, 1.375, 3, 0.12
 
 [node name="Node3D" type="Node3D" unique_id=1482814314]
 script = ExtResource("1_82quh")
+tween_ease = 3
+tween_trans = 6
 door_open_pos = Vector3(-4, 0, 0)
 
 [node name="Door" type="StaticBody3D" parent="." unique_id=1346472587]
