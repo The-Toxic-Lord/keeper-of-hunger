@@ -294,7 +294,7 @@ var occupied : Array[String] = ["21", "19"]
 func load_story_plots():
 	var v := get_plot_v(occupied)
 	var st : String = str(v.y * 6 + v.x + 1)
-	print(st)
+	#print(st)
 	var plot : Plot = spawn_plot_path(v, 0)
 	selected_plots_data[v] = plot
 	plot.doors[0].keypad.keyword = st+st+st
@@ -314,7 +314,7 @@ func load_story_plots():
 	st = str(v.y * 6 + v.x + 1)
 	plot = spawn_plot_path(v, 1)
 	selected_plots_data[v] = plot
-	print(st)
+	#print(st)
 	match TranslationServer.get_locale():
 		"en":
 			match v.y:

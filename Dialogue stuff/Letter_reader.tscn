@@ -113,6 +113,7 @@ _data = {
 
 [node name="ExampleBalloon" type="CanvasLayer" unique_id=38036521]
 layer = 100
+visible = false
 script = ExtResource("1_csosc")
 will_block_other_input = false
 

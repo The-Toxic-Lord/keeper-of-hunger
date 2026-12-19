@@ -116,6 +116,7 @@ _data = {
 
 [node name="ExampleBalloon" type="CanvasLayer" unique_id=38036521]
 layer = 100
+visible = false
 script = ExtResource("1_36de5")
 tag_to_font = Dictionary[String, FontFile]({
 "Gravity": ExtResource("4_uu184"),

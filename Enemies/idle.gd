@@ -7,7 +7,7 @@ extends BTState
 func _enter() -> void:
 	print("idling")
 	enemy.rest_time_left = enemy.rest_time
-	animation_tree.set("parameters/walk_blend/blend_amount", 0)
+	#animation_tree.set("parameters/walk_blend/blend_amount", 0)
 	enemy.idling = true
 
 func _exit() -> void:

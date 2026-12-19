@@ -66,6 +66,9 @@ animation = &"Play_dead"
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_lytl8"]
 animation = &"Attack"
 
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_lv5m6"]
+animation = &"Walk"
+
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_5pw88"]
 animation = &"Idle"
 
@@ -73,17 +76,19 @@ animation = &"Idle"
 
 [sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_ryij8"]
 
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_a0pj5"]
+
 [sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_0b7qh"]
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_vwy4y"]
-graph_offset = Vector2(85.40753, 316.47253)
+graph_offset = Vector2(-329.42493, 288.11166)
 nodes/output/position = Vector2(920, 480)
 nodes/walk_blend/node = SubResource("AnimationNodeBlend2_0b7qh")
-nodes/walk_blend/position = Vector2(12.079079, 83.48458)
+nodes/walk_blend/position = Vector2(-400, -80)
 nodes/Animation/node = SubResource("AnimationNodeAnimation_5pw88")
-nodes/Animation/position = Vector2(-260, 20)
+nodes/Animation/position = Vector2(-680, -160)
 "nodes/Animation 2/node" = SubResource("AnimationNodeAnimation_y4tpp")
-"nodes/Animation 2/position" = Vector2(-260, 240)
+"nodes/Animation 2/position" = Vector2(-680, 60)
 nodes/play_dead/node = SubResource("AnimationNodeBlend2_ryij8")
 nodes/play_dead/position = Vector2(354.17264, 278.70047)
 "nodes/Animation 3/node" = SubResource("AnimationNodeAnimation_31o5x")
@@ -92,7 +97,11 @@ nodes/OneShot/node = SubResource("AnimationNodeOneShot_lv5m6")
 nodes/OneShot/position = Vector2(621.29486, 445.25092)
 "nodes/Animation 4/node" = SubResource("AnimationNodeAnimation_lytl8")
 "nodes/Animation 4/position" = Vector2(320, 620)
-node_connections = [&"output", 0, &"OneShot", &"walk_blend", 0, &"Animation", &"walk_blend", 1, &"Animation 2", &"play_dead", 0, &"walk_blend", &"play_dead", 1, &"Animation 3", &"OneShot", 0, &"play_dead", &"OneShot", 1, &"Animation 4"]
+nodes/run/node = SubResource("AnimationNodeBlend2_a0pj5")
+nodes/run/position = Vector2(-40, 60)
+"nodes/Animation 5/node" = SubResource("AnimationNodeAnimation_lv5m6")
+"nodes/Animation 5/position" = Vector2(-420, 280)
+node_connections = [&"output", 0, &"OneShot", &"walk_blend", 0, &"Animation", &"walk_blend", 1, &"Animation 2", &"play_dead", 0, &"run", &"play_dead", 1, &"Animation 3", &"OneShot", 0, &"play_dead", &"OneShot", 1, &"Animation 4", &"run", 0, &"walk_blend", &"run", 1, &"Animation 5"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_vwy4y"]
 height = 1.5
@@ -110,22 +119,22 @@ initial_state = "play_dead"
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
 [node name="Skeleton3D" parent="Dog/Armature" parent_id_path=PackedInt32Array(364429937, 1471892613) index="0" unique_id=1428801747]
-bones/0/position = Vector3(-2.3339317e-13, 5.8890944, -3.6482463)
+bones/0/position = Vector3(-7.088011e-14, 6.0382423, -3.6255052)
 bones/0/rotation = Quaternion(0.7478973, -3.1653354e-07, -3.566278e-07, 0.6638144)
-bones/2/rotation = Quaternion(-0.1296432, -1.1171349e-07, 1.7844134e-07, 0.9915607)
-bones/3/rotation = Quaternion(0.015227045, -0.049192302, 0.2527861, 0.9661509)
-bones/4/rotation = Quaternion(0.46181443, -0.019801702, 0.15950184, 0.87229264)
-bones/5/rotation = Quaternion(0.4618141, 0.019802544, -0.15950218, 0.87229276)
+bones/2/rotation = Quaternion(-0.14954473, -1.152771e-07, 1.7616014e-07, 0.98875505)
+bones/3/rotation = Quaternion(0.01573665, 0.009981778, -0.051294453, 0.9985097)
+bones/4/rotation = Quaternion(0.47991693, -0.0135518685, 0.15471715, 0.86345744)
+bones/5/rotation = Quaternion(0.47991675, 0.013552666, -0.15471752, 0.8634575)
 bones/6/rotation = Quaternion(0.9992315, 5.1537682e-14, -9.529557e-07, -0.039196398)
-bones/8/rotation = Quaternion(0.9023922, -0.07337001, 0.04211362, 0.42253023)
-bones/9/rotation = Quaternion(0.9023921, 0.07337038, -0.04211447, 0.42253003)
-bones/10/position = Vector3(-1.0767136, 2.3423977, -4.688042)
+bones/8/rotation = Quaternion(0.89639074, -0.070972785, 0.039603986, 0.43575013)
+bones/9/rotation = Quaternion(0.89639074, 0.070973165, -0.039604824, 0.43574998)
+bones/10/position = Vector3(-1.0565698, 2.421702, -4.6022506)
 bones/10/rotation = Quaternion(0.9982678, -0.03286022, -0.027197517, -0.040520098)
-bones/11/position = Vector3(1.0767133, 2.3423963, -4.688042)
+bones/11/position = Vector3(1.0565693, 2.421701, -4.6022506)
 bones/11/rotation = Quaternion(0.9982678, 0.03286022, 0.027197517, -0.040520098)
-bones/12/position = Vector3(-1.2698122, 2.1201835, 3.8445787)
+bones/12/position = Vector3(-1.2338703, 2.2224243, 3.792972)
 bones/12/rotation = Quaternion(0.9844658, -0.03459276, 0.105427995, 0.13607149)
-bones/13/position = Vector3(1.2698119, 2.1201847, 3.8445778)
+bones/13/position = Vector3(1.2338697, 2.222425, 3.7929716)
 bones/13/rotation = Quaternion(0.9844658, 0.03459276, -0.105427995, 0.13607149)
 bones/14/position = Vector3(-1.051414, 2.443919, -4.5799785)
 bones/14/rotation = Quaternion(-0.69832706, 0.02736213, -0.026733194, 0.7147559)
@@ -171,6 +180,7 @@ parameters/play_dead/blend_amount = 0.0
 parameters/OneShot/active = false
 parameters/OneShot/internal_active = false
 parameters/OneShot/request = 0
+parameters/run/blend_amount = 0.0
 
 [node name="play_dead" type="Area3D" parent="." unique_id=1853849316]
 process_mode = 3

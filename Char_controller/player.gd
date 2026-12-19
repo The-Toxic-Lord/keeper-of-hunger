@@ -154,7 +154,6 @@ func _physics_process(delta: float) -> void:
 		if !int_target:
 			return
 		var target_class : String = int_target.get_class()
-		print(target_class)
 		if target_class in ["Door_test", "Switch", "Note", "Keypad", "Item_scene"]:
 			player_ui.highlight_cross()
 		else:

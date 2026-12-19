@@ -8,10 +8,10 @@ func _enter() -> void:
 	enemy.target = ObjectLink.player
 	enemy.set_target(enemy.target.global_position)
 	enemy.chasing = true
-	animation_tree.set("parameters/walk_blend/blend_amount", 1)
+	animation_tree.set("parameters/run/blend_amount", 1)
 
 func _exit() -> void:
-	
+	animation_tree.set("parameters/run/blend_amount", 0)
 	enemy.player_detected = false
 	enemy.chasing = false
 

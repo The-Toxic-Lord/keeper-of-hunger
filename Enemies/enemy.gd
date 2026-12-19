@@ -158,6 +158,8 @@ func stun(time : float = 5.0):
 	set_physics_process(false)
 	await get_tree().create_timer(time).timeout
 	set_physics_process(true)
+	if !rise:
+		start()
 
 @export var dies_on_hit := true
 @warning_ignore("unused_parameter")
@@ -166,11 +168,14 @@ func hit(value := 0.0):
 	if dies_on_hit:
 		var tween := create_tween()
 		tween.tween_property(animation_tree, "parameters/play_dead/blend_amount", 1.0, 0.5)
-		await stun(30)
-		tween = create_tween()
-		tween.tween_property(animation_tree, "parameters/play_dead/blend_amount", 0.0, 0.5)
+		await stun(1)
+		if rise:
+			tween = create_tween()
+			tween.tween_property(animation_tree, "parameters/play_dead/blend_amount", 0.0, 0.5)
+		else:
+			start()
 	else:
-		stun(10)
+		await stun(10)
 
 
 

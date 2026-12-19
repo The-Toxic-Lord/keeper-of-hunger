@@ -9,7 +9,7 @@ func _enter() -> void:
 	animation_tree.set("parameters/walk_blend/blend_amount", 1)
 
 func _exit() -> void:
-	pass
+	animation_tree.set("parameters/walk_blend/blend_amount", 0)
 
 func patrol_end():
 	dispatch(&"patrol_idle")

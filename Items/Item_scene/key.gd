@@ -22,3 +22,9 @@ func activate():
 	if target is Door_test:
 		target.switch_lock_id(id)
 		sfx_player.play()
+
+func write_data():
+	item_data.charge = id
+
+func load_data():
+	id = item_data.charge as int
