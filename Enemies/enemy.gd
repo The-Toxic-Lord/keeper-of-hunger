@@ -42,6 +42,10 @@ var chasing := false
 
 
 func _ready() -> void:
+	stunned_timer = Timer.new()
+	add_child(stunned_timer)
+	stunned_timer.one_shot = true
+	stunned_timer.start(0.1)
 	set_physics_process(false)
 	while ObjectLink.map_manager == null:
 		await get_tree().process_frame
@@ -153,22 +157,35 @@ func do_attack():
 	await get_tree().create_timer(0.1).timeout
 	ObjectLink.player.hit(damage)
 
+var stunned_timer : Timer
 func stun(time : float = 5.0):
+	if stunned_timer.time_left != 0:
+		stunned_timer.start(time)
+		return
 	#print("stunned")
 	set_physics_process(false)
-	await get_tree().create_timer(time).timeout
+	var tween := create_tween()
+	tween.tween_property(animation_tree, "parameters/stun/blend_amount", 1.0, 0.5)
+	stunned_timer.start(time)
+	await stunned_timer.timeout
+	tween = create_tween()
+	tween.tween_property(animation_tree, "parameters/stun/blend_amount", 0.0, 0.5)
 	set_physics_process(true)
 	if !rise:
 		start()
 
 @export var dies_on_hit := true
+var killed := false
 @warning_ignore("unused_parameter")
 func hit(value := 0.0):
+	if killed:
+		return
+	killed = true
 	#print("Ouch!")
 	if dies_on_hit:
 		var tween := create_tween()
 		tween.tween_property(animation_tree, "parameters/play_dead/blend_amount", 1.0, 0.5)
-		await stun(1)
+		await stun(30)
 		if rise:
 			tween = create_tween()
 			tween.tween_property(animation_tree, "parameters/play_dead/blend_amount", 0.0, 0.5)
@@ -176,6 +193,7 @@ func hit(value := 0.0):
 			start()
 	else:
 		await stun(10)
+	killed = false
 
 
 
