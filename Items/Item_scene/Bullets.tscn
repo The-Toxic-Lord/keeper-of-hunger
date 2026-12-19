@@ -45,7 +45,7 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_p6dhb")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vwy4y"]
-size = Vector3(0.23703003, 0.13922119, 0.1394043)
+size = Vector3(0.27251434, 0.16189575, 0.19281006)
 
 [node name="Bullets" type="Area3D" unique_id=1409939893 node_paths=PackedStringArray("meshs_inst")]
 script = ExtResource("1_01n4v")
@@ -57,5 +57,5 @@ transform = Transform3D(5.443962, 0, 0, 0, -6.4897085e-07, 5.4439616, 0, -5.4439
 mesh = SubResource("ArrayMesh_01n4v")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1068919792]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04096985, 0.057589754, 0.00061035156)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.045879364, 0.068927035, -0.0030822754)
 shape = SubResource("BoxShape3D_vwy4y")

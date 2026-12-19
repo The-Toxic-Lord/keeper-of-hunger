@@ -52,7 +52,7 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_1khft")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vwy4y"]
-size = Vector3(0.4128418, 0.18532714, 0.4041196)
+size = Vector3(0.5391846, 0.2350525, 0.49104455)
 
 [node name="Sandwiche" type="Area3D" unique_id=858463651 node_paths=PackedStringArray("meshs_inst")]
 script = ExtResource("1_1khft")
@@ -65,7 +65,7 @@ transform = Transform3D(0.070710674, 0, 0.07071068, 0, 0.003, 0, -0.07071068, 0,
 mesh = SubResource("ArrayMesh_3smyq")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=188736824]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0018310547, -0.008630367, -0.0055266097)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0022583008, 0.034487933, -0.0026801154)
 shape = SubResource("BoxShape3D_vwy4y")
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=1258766064]

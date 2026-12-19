@@ -7,7 +7,7 @@
 [ext_resource type="AudioStream" uid="uid://c7a5e06igj153" path="res://Sound/SFX/switch_01.ogg" id="5_241fd"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vwy4y"]
-size = Vector3(0.5220947, 0.12973022, 0.20178223)
+size = Vector3(0.5917053, 0.16225433, 0.2381897)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_27rgm"]
 resource_local_to_scene = true
@@ -65,7 +65,7 @@ meshs_inst = [NodePath("Lantern")]
 item_data = ExtResource("2_5l15b")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1131187052]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.019958494, -0.019180296, 0.014831543)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.031143185, 0.024570467, -0.0033721924)
 shape = SubResource("BoxShape3D_vwy4y")
 
 [node name="Lantern" type="MeshInstance3D" parent="." unique_id=478953226]

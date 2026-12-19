@@ -195,6 +195,8 @@ var rise := false
 func play_dead_stop(body: Node3D) -> void:
 	if rise:
 		return
+	if ObjectLink.player.save.deaths_num == 0:
+		return
 	if body is not Player:
 		return
 	start()

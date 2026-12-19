@@ -58,8 +58,8 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_xfyja")
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vwy4y"]
-radius = 0.029296875
-height = 0.16244507
+radius = 0.037597656
+height = 0.19710541
 
 [node name="Bullet" type="Area3D" unique_id=219634991 node_paths=PackedStringArray("meshs_inst")]
 script = ExtResource("1_0wit1")
@@ -70,5 +70,5 @@ item_data = SubResource("Resource_oepj1")
 mesh = SubResource("ArrayMesh_2xh3l")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1601716916]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, -4.0485892e-10, 0.009262085)
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, -3.0164332e-10, 0.0069007874)
 shape = SubResource("CapsuleShape3D_vwy4y")

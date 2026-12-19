@@ -307,7 +307,7 @@ charges = 0
 trans = Transform3D(0.8660255, 0.50000006, 2.1855696e-08, 0, -4.3711395e-08, 1, 0.50000006, -0.8660255, -3.7855177e-08, -0.6387969, 0.05448152, -2.020312)
 
 [node name="Dog_body" parent="." unique_id=1825636428 instance=ExtResource("4_0pjf1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.422335, 0, 12.654504)
+transform = Transform3D(0.6667505, 0, 0.74528104, 0, 1, 0, -0.74528104, 0, 0.6667505, 0.32512343, 0, -2.8829548)
 
 [node name="Key" parent="." unique_id=2076369958 instance=ExtResource("5_qjf1i")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.61968875, 0.0009104907, -1.430452)

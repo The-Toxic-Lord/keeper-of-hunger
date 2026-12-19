@@ -153,7 +153,7 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_nkbvn")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vwy4y"]
-size = Vector3(0.35803223, 0.39471436, 0.20391846)
+size = Vector3(0.4210968, 0.39471436, 0.25898743)
 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_1jx4l"]
 data = PackedVector3Array(-5.000001, 15, -8.660254, -10, 15, 1.4901161e-06, 0, 0, 0, -10, 15, 1.4901161e-06, -5.000001, 15, -8.660254, 0, 15, 0, 4.9999995, 15, -8.6602545, -5.000001, 15, -8.660254, 0, 0, 0, -5.000001, 15, -8.660254, 4.9999995, 15, -8.6602545, 0, 15, 0, -10, 15, 1.4901161e-06, -4.9999986, 15, 8.660255, 0, 0, 0, -4.9999986, 15, 8.660255, -10, 15, 1.4901161e-06, 0, 15, 0, 10, 15, 0, 4.9999995, 15, -8.6602545, 0, 0, 0, 4.9999995, 15, -8.6602545, 10, 15, 0, 0, 15, 0, -4.9999986, 15, 8.660255, 5.0000024, 15, 8.660254, 0, 0, 0, 5.0000024, 15, 8.660254, -4.9999986, 15, 8.660255, 0, 15, 0, 5.0000024, 15, 8.660254, 10, 15, 0, 0, 0, 0, 10, 15, 0, 5.0000024, 15, 8.660254, 0, 15, 0)
@@ -172,7 +172,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.123868145, 0)
 mesh = SubResource("ArrayMesh_run06")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1553269990]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0022583008, 0.20700073, -0.04348755)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.006462097, 0.20700073, -0.04485321)
 shape = SubResource("BoxShape3D_vwy4y")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=1268188339]

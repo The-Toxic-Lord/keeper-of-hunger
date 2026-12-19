@@ -118,7 +118,7 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_so4fg")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vwy4y"]
-size = Vector3(2.0913086, 0.399292, 0.25805664)
+size = Vector3(2.2618408, 0.42523193, 0.41281128)
 
 [node name="Rifle" type="Area3D" unique_id=1903158362 node_paths=PackedStringArray("meshs_inst")]
 transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0, 0, 0)
@@ -142,7 +142,7 @@ transform = Transform3D(0.08222711, 0, 0, 0, -3.3951897e-09, 0.0822271, 0, -0.02
 mesh = SubResource("ArrayMesh_fjwqv")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1131187052]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21362306, -0.036193844, 0.015991211)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20037842, -0.023223873, -0.0063934326)
 shape = SubResource("BoxShape3D_vwy4y")
 
 [node name="Trail_start" type="Node3D" parent="." unique_id=1300708720]

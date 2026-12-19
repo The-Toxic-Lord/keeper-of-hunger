@@ -110,22 +110,22 @@ initial_state = "play_dead"
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
 [node name="Skeleton3D" parent="Dog/Armature" parent_id_path=PackedInt32Array(364429937, 1471892613) index="0" unique_id=1428801747]
-bones/0/position = Vector3(-3.404624e-14, 5.643223, -3.4499407)
+bones/0/position = Vector3(-2.3339317e-13, 5.8890944, -3.6482463)
 bones/0/rotation = Quaternion(0.7478973, -3.1653354e-07, -3.566278e-07, 0.6638144)
-bones/2/rotation = Quaternion(-0.08379963, -1.0355341e-07, 1.8228616e-07, 0.9964826)
-bones/3/rotation = Quaternion(0.01498415, 0.059117716, -0.30379146, 0.9507846)
-bones/4/rotation = Quaternion(0.47667494, -0.037093777, 0.18027508, 0.8595965)
-bones/5/rotation = Quaternion(0.47667468, 0.037094567, -0.18027546, 0.8595965)
+bones/2/rotation = Quaternion(-0.1296432, -1.1171349e-07, 1.7844134e-07, 0.9915607)
+bones/3/rotation = Quaternion(0.015227045, -0.049192302, 0.2527861, 0.9661509)
+bones/4/rotation = Quaternion(0.46181443, -0.019801702, 0.15950184, 0.87229264)
+bones/5/rotation = Quaternion(0.4618141, 0.019802544, -0.15950218, 0.87229276)
 bones/6/rotation = Quaternion(0.9992315, 5.1537682e-14, -9.529557e-07, -0.039196398)
-bones/8/rotation = Quaternion(0.92283255, -0.072432086, 0.046252567, 0.3754924)
-bones/9/rotation = Quaternion(0.9228325, 0.07243241, -0.046253424, 0.37549224)
-bones/10/position = Vector3(-1.0780517, 2.349411, -4.703985)
+bones/8/rotation = Quaternion(0.9023922, -0.07337001, 0.04211362, 0.42253023)
+bones/9/rotation = Quaternion(0.9023921, 0.07337038, -0.04211447, 0.42253003)
+bones/10/position = Vector3(-1.0767136, 2.3423977, -4.688042)
 bones/10/rotation = Quaternion(0.9982678, -0.03286022, -0.027197517, -0.040520098)
-bones/11/position = Vector3(1.0780513, 2.3494103, -4.7039847)
+bones/11/position = Vector3(1.0767133, 2.3423963, -4.688042)
 bones/11/rotation = Quaternion(0.9982678, 0.03286022, 0.027197517, -0.040520098)
-bones/12/position = Vector3(-1.3766911, 1.8704653, 3.9495535)
+bones/12/position = Vector3(-1.2698122, 2.1201835, 3.8445787)
 bones/12/rotation = Quaternion(0.9844658, -0.03459276, 0.105427995, 0.13607149)
-bones/13/position = Vector3(1.3766905, 1.8704671, 3.9495528)
+bones/13/position = Vector3(1.2698119, 2.1201847, 3.8445778)
 bones/13/rotation = Quaternion(0.9844658, 0.03459276, -0.105427995, 0.13607149)
 bones/14/position = Vector3(-1.051414, 2.443919, -4.5799785)
 bones/14/rotation = Quaternion(-0.69832706, 0.02736213, -0.026733194, 0.7147559)
@@ -174,6 +174,8 @@ parameters/OneShot/request = 0
 
 [node name="play_dead" type="Area3D" parent="." unique_id=1853849316]
 process_mode = 3
+collision_layer = 8
+collision_mask = 8
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="play_dead" unique_id=925332788]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)

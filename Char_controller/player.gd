@@ -151,8 +151,11 @@ func _physics_process(delta: float) -> void:
 	handle_survival(delta)
 	if interact_check.is_colliding():
 		var int_target = interact_check.get_collider()
-		if int_target is Door_test or int_target is Switch or\
-		 int_target is Note or int_target is Keypad or int_target is Item_scene:
+		if !int_target:
+			return
+		var target_class : String = int_target.get_class()
+		print(target_class)
+		if target_class in ["Door_test", "Switch", "Note", "Keypad", "Item_scene"]:
 			player_ui.highlight_cross()
 		else:
 			player_ui.shadow_cross()
