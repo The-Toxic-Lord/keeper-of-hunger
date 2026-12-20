@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://xu1twlcs58a3"]
+
+[ext_resource type="Script" uid="uid://chg2h7kghvqam" path="res://Labyrinth/Cell/cell_mk_4.gd" id="1_hp3pq"]
+[ext_resource type="Material" uid="uid://gvdyot6fkvhc" path="res://Labyrinth/Cell/new_standard_material_3d.tres" id="2_oc02e"]
+
+[sub_resource type="Curve" id="Curve_yyrtm"]
+_data = [Vector2(0, 0), 0.0, -0.0049581043, 0, 0, Vector2(0.7481203, 0.0139911175), 0.07191007, 0.07191007, 0, 0, Vector2(0.99664426, 1), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_yyrtm"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_oc02e"]
+
+[node name="Cell_mk4" type="StaticBody3D" unique_id=1019317347 groups=["nav"]]
+script = ExtResource("1_hp3pq")
+elevation_line = SubResource("Curve_yyrtm")
+
+[node name="Floor" type="MeshInstance3D" parent="." unique_id=1240989478]
+unique_name_in_owner = true
+mesh = SubResource("PlaneMesh_yyrtm")
+surface_material_override/0 = ExtResource("2_oc02e")
+
+[node name="Ceiling" type="MeshInstance3D" parent="." unique_id=1379194567]
+unique_name_in_owner = true
+mesh = SubResource("PlaneMesh_oc02e")
+surface_material_override/0 = ExtResource("2_oc02e")
+
+[node name="Floor_collision" type="CollisionShape3D" parent="." unique_id=1701303221]
+unique_name_in_owner = true
+
+[node name="Ceiling_collision" type="CollisionShape3D" parent="." unique_id=1956092757]
+unique_name_in_owner = true

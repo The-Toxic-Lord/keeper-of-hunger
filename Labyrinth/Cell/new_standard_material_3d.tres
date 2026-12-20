@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://gvdyot6fkvhc"]
+
+[ext_resource type="Texture2D" uid="uid://bd8hab6qy1638" path="res://Labyrinth/Cell/mesh_check.png" id="1_lquvc"]
+
+[resource]
+albedo_texture = ExtResource("1_lquvc")

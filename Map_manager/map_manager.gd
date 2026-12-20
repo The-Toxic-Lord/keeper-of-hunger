@@ -14,6 +14,10 @@ class_name Map_manager
 
 @export var patrol_nodes : Array[Node3D] = []
 
+@onready var cave_map: Cave_map = %Cave_map
+@onready var labyrinth: Labyrinth = $Labyrinth
+
+
 func _ready() -> void:
 	if Engine.is_editor_hint():
 		return
@@ -65,6 +69,11 @@ func _ready() -> void:
 			DialogueBalloon.start(load("uid://bdydfhb7rxvsh"), "more_time")
 	
 	draw_item_map()
+	
+	await cave_map.start()
+	await cave_map.load_map_data()
+	await labyrinth.prep(cave_map.entry_v, cave_map.labyrinth_map, cave_map.flat_zones)
+	labyrinth.start()
 
 @export var fences_data : Array[Fence_data] = []
 @export var fence_gen : PackedScene

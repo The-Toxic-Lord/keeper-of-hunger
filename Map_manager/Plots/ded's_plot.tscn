@@ -11,6 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://crt87tvegr41" path="res://Enemies/Ded.tscn" id="9_iskn1"]
 [ext_resource type="Texture2D" uid="uid://cmsukardwliyj" path="res://Blender/skeleton33_albedo_indexed.webp" id="10_u6u4s"]
 [ext_resource type="Script" uid="uid://bve03l2ckjh5f" path="res://Map_manager/Plots/win_zone.gd" id="11_pt6ss"]
+[ext_resource type="Script" uid="uid://c3wh87rajo7ot" path="res://Sound/reverb_data.gd" id="12_hs7eu"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_iskn1"]
 _surfaces = [{
@@ -1260,6 +1261,24 @@ _data = {
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vwy4y"]
 height = 1.3479004
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_rxtug"]
+size = Vector3(17.644897, 32.961773, 21.955078)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hs7eu"]
+size = Vector3(3.7273407, 5.021779, 4.0998535)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4xqkt"]
+size = Vector3(1.3986931, 2.9521127, 3.0020752)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7twx4"]
+size = Vector3(13.873459, 7.549246, 4.7143555)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cejtm"]
+size = Vector3(13.556065, 13.177658, 15.160024)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ovotl"]
+size = Vector3(25.10326, 13.177658, 15.160024)
+
 [node name="Ded\'s plot" type="Node3D" unique_id=1503011395 node_paths=PackedStringArray("power_connector")]
 script = ExtResource("1_xohyb")
 power_connector = NodePath("Power_connector")
@@ -2468,5 +2487,48 @@ script = ExtResource("11_pt6ss")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Win_zone" unique_id=926703631]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.881784e-16, 0.27770996, -0.23180199)
 shape = SubResource("CapsuleShape3D_vwy4y")
+
+[node name="sound" type="Node3D" parent="." unique_id=1205179484]
+
+[node name="Wood" type="Area3D" parent="sound" unique_id=393704906 groups=["WOOD"]]
+collision_layer = 16
+collision_mask = 16
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="sound/Wood" unique_id=2004531872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.90618515, -1.1435118, 1.012434)
+shape = SubResource("BoxShape3D_rxtug")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="sound/Wood" unique_id=1701889485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.0022774, 2.7196438, -11.990862)
+shape = SubResource("BoxShape3D_hs7eu")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="sound/Wood" unique_id=116191138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.005147, 1.6848106, 13.495036)
+shape = SubResource("BoxShape3D_4xqkt")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="sound/Wood" unique_id=908143106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.569683, -13.849775, 5.467268)
+shape = SubResource("BoxShape3D_7twx4")
+
+[node name="reverb_2" type="Area3D" parent="sound" unique_id=1495349753]
+collision_layer = 16
+collision_mask = 16
+script = ExtResource("12_hs7eu")
+room_size = 0.15
+wet = 0.15
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="sound/reverb_2" unique_id=134522433]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.770854, 8.156138, 1.00882)
+shape = SubResource("BoxShape3D_cejtm")
+
+[node name="reverb_3" type="Area3D" parent="sound" unique_id=292399334]
+collision_layer = 16
+collision_mask = 16
+script = ExtResource("12_hs7eu")
+wet = 0.5
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="sound/reverb_3" unique_id=1463181195]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0027442, -10.382543, 1.00882)
+shape = SubResource("BoxShape3D_ovotl")
 
 [connection signal="body_entered" from="Teleport" to="Teleport" method="_on_body_entered"]

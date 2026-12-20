@@ -40,6 +40,8 @@
 [ext_resource type="Texture2D" uid="uid://c5gyvo28m36xn" path="res://Blender/Vegetation/Textures/BarkPine.png" id="38_pcuwa"]
 [ext_resource type="Texture2D" uid="uid://ru38jng54n5q" path="res://Blender/Vegetation/Textures/Branch_T4.png" id="39_1xg14"]
 [ext_resource type="Texture2D" uid="uid://dti02wms024k6" path="res://Blender/Vegetation/Textures/Branch_T.png" id="40_8or8f"]
+[ext_resource type="PackedScene" uid="uid://chkn43itsc057" path="res://Labyrinth/labyrinth.tscn" id="41_pcuwa"]
+[ext_resource type="PackedScene" uid="uid://r0s3igm0ijyc" path="res://Labyrinth/cave_map.tscn" id="42_1xg14"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2ea6k"]
 ground_bottom_color = Color(0.89363503, 0.859194, 0.8207843, 1)
@@ -2490,5 +2492,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6779423, 1.771842, 43.10173
 [node name="CollisionShape3D" type="CollisionShape3D" parent="props/Tree_18/StaticBody3D" unique_id=1740382057]
 transform = Transform3D(1, 0, 0, 0, 1, 1.4210358e-14, 0, -1.4210358e-14, 1, -1.5559578, -1.7874343, -28.085384)
 shape = SubResource("BoxShape3D_8nxx6")
+
+[node name="Labyrinth" parent="." unique_id=1292713417 instance=ExtResource("41_pcuwa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -20, 0)
+visible = true
+
+[node name="Cave_map" parent="." unique_id=658480044 instance=ExtResource("42_1xg14")]
+unique_name_in_owner = true
 
 [connection signal="stage_change" from="Managers/Weather_manager" to="." method="_on_weather_manager_stage_change"]

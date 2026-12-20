@@ -26,6 +26,7 @@
 [ext_resource type="Script" uid="uid://3ka35ykxowgl" path="res://Items/Item_data.gd" id="23_1ovih"]
 [ext_resource type="PackedScene" uid="uid://bd5baa0ari1k7" path="res://Items/Item_scene/Sandwiche.tscn" id="25_by64d"]
 [ext_resource type="PackedScene" uid="uid://b6bs3nyemnieg" path="res://Blender/PSX-Derelict-Furniture-Standard/glb/couch.glb" id="26_o05rg"]
+[ext_resource type="Script" uid="uid://c3wh87rajo7ot" path="res://Sound/reverb_data.gd" id="27_1ovih"]
 
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_1xg14"]
 points = PackedVector3Array(15, 0.5, 21, 15, -0.5, 21, -15, 0.5, 21, -15, -0.5, 21, 15, 0.5, -19, 15, -0.5, -19, -15, 0.5, -19, -15, -0.5, -19)
@@ -851,6 +852,15 @@ nodes/fragment/connections = PackedInt32Array(3, 0, 4, 0, 2, 0, 5, 1, 6, 0, 5, 0
 render_priority = 0
 shader = SubResource("VisualShader_o05rg")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_y7awv"]
+size = Vector3(11.079102, 10.434651, 9.001099)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0mko1"]
+size = Vector3(8.986816, 10.434651, 23.516312)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1ovih"]
+size = Vector3(1.5328369, 4.138936, 3.0048466)
+
 [node name="Hunter\'s plot" type="Node3D" unique_id=1393205963 node_paths=PackedStringArray("nav", "power_connector")]
 script = ExtResource("1_kylbx")
 nav = NodePath("NavigationRegion3D")
@@ -1443,7 +1453,7 @@ shape = SubResource("ConvexPolygonShape3D_hpcbi")
 shape = SubResource("ConvexPolygonShape3D_oagv2")
 
 [node name="Door_node" parent="." unique_id=272476652 instance=ExtResource("8_ishvi")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8.038712, 1.5, -5.75)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8.038712, 1.5114559, -5.75)
 rot_y = 90.0
 locked = true
 lock_id = 1
@@ -1548,17 +1558,17 @@ item_data = SubResource("Resource_y7awv")
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.37692928, 0.1408416, -0.30224073)
 trans = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.37692928, 0.1408416, -0.30224073)
 
-[node name="Area3D" type="Area3D" parent="." unique_id=1533759721]
+[node name="Note" type="Area3D" parent="." unique_id=1533759721]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1970072, 3.6327064, 8.582583)
 script = ExtResource("17_1ljd1")
 dialogue_data = ExtResource("18_1ljd1")
 cue = "hunter_note"
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=4638815]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Note" unique_id=4638815]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2122973, -1.9872708, 0.021240234)
 shape = SubResource("BoxShape3D_f81p6")
 
-[node name="Plane" type="MeshInstance3D" parent="Area3D" unique_id=986254326]
+[node name="Plane" type="MeshInstance3D" parent="Note" unique_id=986254326]
 transform = Transform3D(-6.5567085e-09, 0, -0.2, 0, 1, 0, 0.15, 0, -8.742278e-09, 1.2459133, -2, 0.11904621)
 mesh = SubResource("ArrayMesh_1u514")
 surface_material_override/0 = SubResource("ShaderMaterial_bclh5")
@@ -1577,6 +1587,39 @@ trans = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0138543, 3.0250876, 1.8165729)
 [node name="Sandwiche3" parent="." unique_id=660129565 instance=ExtResource("25_by64d")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9591026, 3.09345, 2.4522822)
 trans = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9591026, 3.09345, 2.4522822)
+
+[node name="sound" type="Node3D" parent="." unique_id=1771535828]
+
+[node name="Wood" type="Area3D" parent="sound" unique_id=574035887 groups=["WOOD"]]
+collision_layer = 16
+collision_mask = 16
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="sound/Wood" unique_id=730710656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8748112, 6.251356, 11.511011)
+shape = SubResource("BoxShape3D_y7awv")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="sound/Wood" unique_id=1898476841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.3085604, 6.251356, 3.9861612)
+shape = SubResource("BoxShape3D_0mko1")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="sound/Wood" unique_id=961456642]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.237088, 2.5786371, -7.993349)
+shape = SubResource("BoxShape3D_1ovih")
+
+[node name="reverb_2" type="Area3D" parent="sound" unique_id=721728908]
+collision_layer = 16
+collision_mask = 16
+script = ExtResource("27_1ovih")
+room_size = 0.1
+wet = 0.1
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="sound/reverb_2" unique_id=1842796071]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.3085604, 6.251356, 3.9861612)
+shape = SubResource("BoxShape3D_0mko1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="sound/reverb_2" unique_id=264108338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8748112, 6.251356, 11.511011)
+shape = SubResource("BoxShape3D_y7awv")
 
 [connection signal="close" from="NavigationRegion3D/Fence_gate" to="." method="rebake_nav_mesh"]
 [connection signal="open" from="NavigationRegion3D/Fence_gate" to="." method="rebake_nav_mesh"]

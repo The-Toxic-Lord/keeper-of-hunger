@@ -3,7 +3,6 @@ extends AudioStreamPlayer3D
 class_name Player_Footsteps
 
 var _audio_bus_idx = null
-var _audio_bus_name = ""
 
 var _reverb_effect : AudioEffectReverb
 var _collision_mask

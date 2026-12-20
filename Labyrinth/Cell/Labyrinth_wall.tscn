@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://di43dl3hpqy0l"]
+
+[ext_resource type="Script" uid="uid://dmwyj00stp7gm" path="res://Labyrinth/Cell/Labirynth_wall.gd" id="1_r2c8b"]
+[ext_resource type="Material" uid="uid://gvdyot6fkvhc" path="res://Labyrinth/Cell/new_standard_material_3d.tres" id="2_7g1w3"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_2tk4d"]
+
+[node name="Wall" type="StaticBody3D" unique_id=1032713345]
+script = ExtResource("1_r2c8b")
+
+[node name="wall_mesh" type="MeshInstance3D" parent="." unique_id=226236864]
+unique_name_in_owner = true
+mesh = SubResource("PlaneMesh_2tk4d")
+surface_material_override/0 = ExtResource("2_7g1w3")
+
+[node name="wall_collision" type="CollisionShape3D" parent="." unique_id=575851678]
+unique_name_in_owner = true
