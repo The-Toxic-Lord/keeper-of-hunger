@@ -9,3 +9,6 @@ luenis - Low Poly Wooden Fence Bundle
 onlyhooks - Low poly Food
 daniel-jurys - PSX Derelict Furniture
 LonesomeDucky - Low-poly Retro PSX Skeleton
+dryoma - Footsteps sounds
+trade-a-chest\Anton Z. - Footstep Sound Effects
+Blekoh - Spatial Audio Player

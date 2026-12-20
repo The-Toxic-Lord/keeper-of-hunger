@@ -1,0 +1,19 @@
+[gd_resource type="AudioStreamRandomizer" format=3 uid="uid://cpr70ha1j62rb"]
+
+[ext_resource type="AudioStream" uid="uid://dl5njx5w1o6v6" path="res://Sound/Anton Z's Footsteps Sound Pack/Antons_Footsteps_FS_Stone/Antons_Footsteps_FS_Stone_Walk_01.wav" id="1_k5jc2"]
+[ext_resource type="AudioStream" uid="uid://bn0v6rfqjgb1r" path="res://Sound/Anton Z's Footsteps Sound Pack/Antons_Footsteps_FS_Stone/Antons_Footsteps_FS_Stone_Walk_02.wav" id="2_v1u55"]
+[ext_resource type="AudioStream" uid="uid://bqnok56mewgkk" path="res://Sound/Anton Z's Footsteps Sound Pack/Antons_Footsteps_FS_Stone/Antons_Footsteps_FS_Stone_Walk_03.wav" id="3_8usfc"]
+[ext_resource type="AudioStream" uid="uid://dk5g5hc3t8o8v" path="res://Sound/Anton Z's Footsteps Sound Pack/Antons_Footsteps_FS_Stone/Antons_Footsteps_FS_Stone_Walk_04.wav" id="4_ibmyi"]
+[ext_resource type="AudioStream" uid="uid://bi6hdyfq82pap" path="res://Sound/Anton Z's Footsteps Sound Pack/Antons_Footsteps_FS_Stone/Antons_Footsteps_FS_Stone_Walk_05.wav" id="5_curqu"]
+[ext_resource type="AudioStream" uid="uid://cdvite1dr7eia" path="res://Sound/Anton Z's Footsteps Sound Pack/Antons_Footsteps_FS_Stone/Antons_Footsteps_FS_Stone_Walk_06.wav" id="6_64yh8"]
+[ext_resource type="AudioStream" uid="uid://bwc3vw2rkxup3" path="res://Sound/Anton Z's Footsteps Sound Pack/Antons_Footsteps_FS_Stone/Antons_Footsteps_FS_Stone_Walk_07.wav" id="7_wg6ac"]
+
+[resource]
+streams_count = 7
+stream_0/stream = ExtResource("1_k5jc2")
+stream_1/stream = ExtResource("2_v1u55")
+stream_2/stream = ExtResource("3_8usfc")
+stream_3/stream = ExtResource("4_ibmyi")
+stream_4/stream = ExtResource("5_curqu")
+stream_5/stream = ExtResource("6_64yh8")
+stream_6/stream = ExtResource("7_wg6ac")

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://xi7ap7c8le3l"
+path="res://.godot/imported/Antons_Footsteps_FS_Water_Walk_04.wav-7c549851948a126660efced3547fd42a.sample"
+
+[deps]
+
+source_file="res://Sound/Anton Z's Footsteps Sound Pack/Antons_Footsteps_FS_Water/Antons_Footsteps_FS_Water_Walk_04.wav"
+dest_files=["res://.godot/imported/Antons_Footsteps_FS_Water_Walk_04.wav-7c549851948a126660efced3547fd42a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cib1omea7ffpy"
+path="res://.godot/imported/Antons_Footsteps_FS_Grass_Walk_05.wav-831a45002ae7dc32d24cb04e9f07f901.sample"
+
+[deps]
+
+source_file="res://Sound/Anton Z's Footsteps Sound Pack/Antons_Footsteps_FS_Grass/Antons_Footsteps_FS_Grass_Walk_05.wav"
+dest_files=["res://.godot/imported/Antons_Footsteps_FS_Grass_Walk_05.wav-831a45002ae7dc32d24cb04e9f07f901.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

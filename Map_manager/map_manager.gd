@@ -292,7 +292,7 @@ func place_plot(home : Plot, node_pos : Node3D):
 @export_file_path() var story_plots : Array[String] = []
 var occupied : Array[String] = ["21", "19"]
 func load_story_plots():
-	var v := get_plot_v(occupied)
+	var v := get_plot_v()
 	var st : String = str(v.y * 6 + v.x + 1)
 	#print(st)
 	var plot : Plot = spawn_plot_path(v, 0)
@@ -310,7 +310,7 @@ func load_story_plots():
 	plot.doors[0].add_to_group(st_gr)
 	
 	occupied.append(st)
-	v = get_plot_v(occupied, randi_range(1, 6))
+	v = get_plot_v(randi_range(1, 6))
 	st = str(v.y * 6 + v.x + 1)
 	plot = spawn_plot_path(v, 1)
 	selected_plots_data[v] = plot
@@ -334,7 +334,7 @@ func load_story_plots():
 					ObjectLink.battle_plot_street = "восточной улице"
 
 
-func get_plot_v(occupied : Array[String], y : int = randi_range(2, 4),
+func get_plot_v(y : int = randi_range(2, 4),
  x : int = randi_range(1, 5)) -> Vector2i:
 	var v := Vector2i(x, y)
 	var st : String = str(y * 6 + x + 1)

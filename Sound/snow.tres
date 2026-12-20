@@ -1,0 +1,13 @@
+[gd_resource type="AudioStreamRandomizer" format=3 uid="uid://coxy32ge66v3g"]
+
+[ext_resource type="AudioStream" uid="uid://ws4hkpfx8bb0" path="res://Sound/FreeSteps/Snow/Steps_snow-002.ogg" id="1_rjbhf"]
+[ext_resource type="AudioStream" uid="uid://bsla2p11esnfy" path="res://Sound/FreeSteps/Snow/Steps_snow-003.ogg" id="2_wkh7u"]
+[ext_resource type="AudioStream" uid="uid://d1rtr0wyy0ol8" path="res://Sound/FreeSteps/Snow/Steps_snow-005.ogg" id="3_t8h8u"]
+[ext_resource type="AudioStream" uid="uid://k23e2uvrymgb" path="res://Sound/FreeSteps/Snow/Steps_snow-006.ogg" id="4_65aac"]
+
+[resource]
+streams_count = 4
+stream_0/stream = ExtResource("1_rjbhf")
+stream_1/stream = ExtResource("2_wkh7u")
+stream_2/stream = ExtResource("3_t8h8u")
+stream_3/stream = ExtResource("4_65aac")

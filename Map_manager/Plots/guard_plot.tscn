@@ -38,6 +38,7 @@
 [ext_resource type="Texture2D" uid="uid://cwv6wonh87jus" path="res://Blender/Vegetation/Textures/Documents.png" id="28_mnh3h"]
 [ext_resource type="Texture2D" uid="uid://cgo5ns680x8y6" path="res://Blender/Vegetation/Textures/toolbox.png" id="29_h6c68"]
 [ext_resource type="Texture2D" uid="uid://3tk7et0x2f5q" path="res://Blender/Vegetation/Textures/oven.png" id="30_mnh3h"]
+[ext_resource type="Script" uid="uid://c3wh87rajo7ot" path="res://Sound/reverb_data.gd" id="39_rxrvr"]
 
 [sub_resource type="NavigationMesh" id="NavigationMesh_vwy4y"]
 vertices = PackedVector3Array(-14.75, 0.5, -8.75, -8.5, 0.5, -8.5, -8.25, 0.5, -10.25, -6, 0.5, -10.25, -6, 0.5, -19.75, -14.75, 0.5, -19.75, -1.5, 0.75, -3, -1.5, 0.75, -1.25, -0.25, 0.75, -1, 4.75, 0.75, -1, 5.5, 0.75, -1.25, 5.75, 0.75, -3.25, -7.5, 0.5, -4, -4.5, 0.5, -4, -4.5, 0.5, -7, -7.5, 0.5, -9.5, 6.5, 0.5, -3, 6.5, 0.5, -1.5, 14.75, 0.5, -1.75, -3.5, 0.5, -9.75, -3.75, 0.5, -7.25, -3.75, 0.5, -10.25, 14.75, 0.5, -19.75, -3.75, 0.5, -3.25, -0.25, 0.75, 0.5, 4.75, 0.75, 0.5, -8.5, 4, -10, -8.5, 4, -3.5, -8.25, 4, -3.5, -3.5, 3.5, -3.5, -3.5, 3.5, -10, -14.75, 0.5, 12, -8.5, 0.5, 11.75, -8.25, 4.25, -3, -8.75, 4, 13, 5.75, 3.75, 12.75, 5.75, 3.75, -2.75, -4.3999996, 4.75, 12.924999, -0.049999237, 3.75, 12.849998, 0.15000057, 3.75, -2.8500004, -5.45, 4.75, -2.9500008, -6.014084, 4.75, 11.510019, -4.4790707, 4.75, 11.521008, -1.5, 1.5, 0.25, -1.5, 0.75, 2, -1, 0.75, 2, -1, 1.5, -0.25, -3, 1.5, 3, -2.75, 1.5, 0.5, -3.5, 1.5, 3, -2.5, 1.5, -0.5, -2.25, 1.5, 0, -7.5, 1.5, 3.5, -7.5, 1.5, 8.5, -6.25, 1.5, 8.75, -3.75, 1.5, 3.5, -2.5, 1.5, -2, -7.5, 1.5, -2, -7.5, 1.5, 2.75, -6.25, 1.5, 11.75, -6.75, 1.5, 12.25, -2.5, 1.5, 12.25, -2.5, 1.5, 3.5, 6.5, 0.5, 11.5, 14.75, 0.5, 11.75, 5.25, 1.5, -0.75, 5.25, 1.5, 10.75, 5.75, 1.5, 10.75, 5.75, 1.5, -0.75, -0.25, 0.75, 2, -1.5, 0.75, 10, 4.75, 0.75, 9.75, 5.75, 0.5, 13.5, 5.5, 0.75, 11.5, 4.75, 0.75, 11.25, -2, 0.5, 13.5, -3.5, 0.5, 13.5, -3.25, 0.5, 19.75, -1.5, 0.75, 13, 6, 0.5, 19.75, 6.5, 0.5, 13, 14.75, 0.5, 19.75, -8.25, 0.5, 13.5, -14.75, 0.5, 19.75)
@@ -802,9 +803,6 @@ _surfaces = [{
 "vertex_data": PackedByteArray("AAAQwAAASEAAADA/AAAUwAAASEAAADA/AAAUwAAA2D8AADA/AAAQwAAA2D8AADA/AAAUwAAA2D8AACRAAAAUwAAA2D8AADA/AAAUwAAASEAAADA/AAAUwAAASEAAACRAAAAUwAAA2D8AACRAAAAQwAAA2D8AACRAAAAQwAAA2D8AADA/AAAUwAAA2D8AADA/AAAUwAAASEAAACRAAAAUwAAASEAAADA/AAAQwAAASEAAADA/AAAQwAAASEAAACRAAAAQwAAASEAAACRAAAAQwAAASEAAADA/AAAQwAAA2D8AADA/AAAQwAAA2D8AACRAAAAQwAAA2D8AACRAAAAUwAAA2D8AACRAAAAUwAAASEAAACRAAAAQwAAASEAAACRA/////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD///+//38AAP///7//fwAA////v/9/AAD///+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+/")
 }]
 
-[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_mnh3h"]
-points = PackedVector3Array(15, 0, 20, 15, -1, 20, -15, 0, 20, -15, -1, 20, 15, 0, -20, 15, -1, -20, -15, 0, -20, -15, -1, -20)
-
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_h6c68"]
 points = PackedVector3Array(-2, 1, 13, -2, 0, 13, -8.25, 1, 13, -8.25, 0, 13, -2, 1, -3, -2, 0, -3, -8.25, 1, -3, -8.25, 0, -3)
 
@@ -1015,6 +1013,27 @@ points = PackedVector3Array(2.25, 0, 20, 2, 0.24999991, 19, 2, 0.24999991, 19, 2
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_d8xty"]
 points = PackedVector3Array(2.25, 0, 19, 2, 0.24999994, 19, 2, 0, 19, 2.25, 0, 13.25, 2, 0.24999994, 13.25, 2, 0, 13.25)
 
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_mnh3h"]
+points = PackedVector3Array(15, 0, 20, 15, -1, 20, -15, 0, 20, -15, -1, 20, 15, 0, -20, 15, -1, -20, -15, 0, -20, -15, -1, -20)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m8u4e"]
+size = Vector3(13.291474, 2.934204, 15.630524)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rxrvr"]
+size = Vector3(1.1091461, 2.934204, 7.136841)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3qbib"]
+size = Vector3(1.3395312, 2.934204, 2.73946)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1cnv5"]
+size = Vector3(2.0207934, 1.56427, 0.9697771)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lisct"]
+size = Vector3(0.96358883, 2.934204, 11.986989)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tvbnu"]
+size = Vector3(6.2344933, 2.934204, 15.630524)
+
 [node name="Guard plot" type="Node3D" unique_id=1710766497 node_paths=PackedStringArray("plot_num")]
 script = ExtResource("1_eenqj")
 has_fence = false
@@ -1165,13 +1184,11 @@ transform = Transform3D(0.13270926, 0, 0, 0, -1.5820177e-08, 0.13270925, 0, -0.1
 mesh = SubResource("ArrayMesh_wnod0")
 
 [node name="entity_0_worldspawn" type="StaticBody3D" parent="." unique_id=424848836]
+collision_layer = 17
 collision_mask = 0
 
 [node name="entity_0_mesh_instance" type="MeshInstance3D" parent="entity_0_worldspawn" unique_id=796522609]
 mesh = SubResource("ArrayMesh_b7uml")
-
-[node name="entity_0_brush_0_collision_shape" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=1817734363]
-shape = SubResource("ConvexPolygonShape3D_mnh3h")
 
 [node name="entity_0_brush_1_collision_shape" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=431186597]
 shape = SubResource("ConvexPolygonShape3D_h6c68")
@@ -1382,5 +1399,53 @@ shape = SubResource("ConvexPolygonShape3D_8ccko")
 
 [node name="entity_0_brush_70_collision_shape" type="CollisionShape3D" parent="entity_0_worldspawn" unique_id=129254816]
 shape = SubResource("ConvexPolygonShape3D_d8xty")
+
+[node name="snow" type="StaticBody3D" parent="." unique_id=1008790000]
+collision_layer = 17
+
+[node name="entity_0_brush_0_collision_shape" type="CollisionShape3D" parent="snow" unique_id=1817734363]
+shape = SubResource("ConvexPolygonShape3D_mnh3h")
+
+[node name="sound" type="Node3D" parent="." unique_id=1489389754]
+visible = false
+
+[node name="Stone" type="Area3D" parent="sound" unique_id=1989812282 groups=["STONE"]]
+collision_layer = 16
+collision_mask = 16
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="sound/Stone" unique_id=585618850]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6037164, 1.6757538, 5.164627)
+shape = SubResource("BoxShape3D_m8u4e")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="sound/Stone" unique_id=1336599337]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5270615, 1.6757538, 16.534851)
+shape = SubResource("BoxShape3D_rxrvr")
+
+[node name="Wood" type="Area3D" parent="sound" unique_id=313960828 groups=["WOOD"]]
+collision_layer = 16
+collision_mask = 16
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="sound/Wood" unique_id=638213205]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3101768, 1.6757538, 0.37278557)
+shape = SubResource("BoxShape3D_3qbib")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="sound/Wood" unique_id=681233413]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.6337385, 0.9907868, -0.2277751)
+shape = SubResource("BoxShape3D_1cnv5")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="sound/Wood" unique_id=1240939783]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5302677, 1.6757538, 4.99655)
+shape = SubResource("BoxShape3D_lisct")
+
+[node name="reverb_2" type="Area3D" parent="sound" unique_id=1580684662]
+collision_layer = 16
+collision_mask = 16
+script = ExtResource("39_rxrvr")
+room_size = 0.1
+wet = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="sound/reverb_2" unique_id=684425106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.132207, 1.6757538, 5.164627)
+shape = SubResource("BoxShape3D_tvbnu")
 
 [editable path="Base"]

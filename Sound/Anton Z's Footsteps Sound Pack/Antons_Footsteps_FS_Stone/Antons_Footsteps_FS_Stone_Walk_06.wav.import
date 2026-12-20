@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cdvite1dr7eia"
+path="res://.godot/imported/Antons_Footsteps_FS_Stone_Walk_06.wav-81f969fd165c551c298e5ab11803d59a.sample"
+
+[deps]
+
+source_file="res://Sound/Anton Z's Footsteps Sound Pack/Antons_Footsteps_FS_Stone/Antons_Footsteps_FS_Stone_Walk_06.wav"
+dest_files=["res://.godot/imported/Antons_Footsteps_FS_Stone_Walk_06.wav-81f969fd165c551c298e5ab11803d59a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

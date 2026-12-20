@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cdgq1fromubsx"
+path="res://.godot/imported/Antons_Footsteps_FS_Wood_Walk_03.wav-b9aa818137b2dd9ac6d4a724a0804204.sample"
+
+[deps]
+
+source_file="res://Sound/Anton Z's Footsteps Sound Pack/Antons_Footsteps_FS_Wood/Antons_Footsteps_FS_Wood_Walk_03.wav"
+dest_files=["res://.godot/imported/Antons_Footsteps_FS_Wood_Walk_03.wav-b9aa818137b2dd9ac6d4a724a0804204.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

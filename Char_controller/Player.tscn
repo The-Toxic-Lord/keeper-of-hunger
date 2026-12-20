@@ -3,10 +3,14 @@
 [ext_resource type="Script" uid="uid://q556ux7fcud4" path="res://Char_controller/player.gd" id="1_nkjqh"]
 [ext_resource type="PackedScene" uid="uid://bxykg1ridp3js" path="res://Char_controller/UI/Player_UI.tscn" id="2_lywrd"]
 [ext_resource type="Shader" uid="uid://cljpn27rf5det" path="res://addons/psx_screen.gdshader" id="3_g1iia"]
-[ext_resource type="AudioStream" uid="uid://b1pth318fhc8d" path="res://Sound/qubodup-snow_steps_dry/snow_step_dry-01.ogg" id="4_so4fg"]
-[ext_resource type="AudioStream" uid="uid://cmk1mies0ocdd" path="res://Sound/qubodup-snow_steps_dry/snow_step_dry-02.ogg" id="5_fjwqv"]
-[ext_resource type="AudioStream" uid="uid://da7dpiwvpgb8y" path="res://Sound/qubodup-snow_steps_dry/snow_step_dry-03.ogg" id="6_tfjlv"]
-[ext_resource type="AudioStream" uid="uid://b14kolp55qv57" path="res://Sound/qubodup-snow_steps_dry/snow_step_dry-04.ogg" id="7_umlv1"]
+[ext_resource type="AudioStream" uid="uid://csuwcy0mdjhgl" path="res://Sound/new_audio_stream_randomizer.tres" id="4_74beo"]
+[ext_resource type="Script" uid="uid://mgtxemfl0fj8" path="res://Char_controller/footsteps.gd" id="5_ap3uk"]
+[ext_resource type="AudioStream" uid="uid://coxy32ge66v3g" path="res://Sound/snow.tres" id="7_jh1ey"]
+[ext_resource type="AudioStream" uid="uid://cpr70ha1j62rb" path="res://Sound/stone.tres" id="8_tfjlv"]
+[ext_resource type="AudioStream" uid="uid://wgv5pr552al0" path="res://Sound/FreeSteps/Wood/Steps_wood-003.ogg" id="8_v3xnu"]
+[ext_resource type="AudioStream" uid="uid://45copcm0rw8u" path="res://Sound/FreeSteps/Wood/Steps_wood-005.ogg" id="9_y38rt"]
+[ext_resource type="AudioStream" uid="uid://dn1y6jila74j" path="res://Sound/FreeSteps/Wood/Steps_wood-007.ogg" id="10_jh1ey"]
+[ext_resource type="AudioStream" uid="uid://d1jvcajod1aj0" path="res://Sound/FreeSteps/Wood/Steps_wood-008.ogg" id="11_4ov2h"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vwy4y"]
 radius = 0.4
@@ -21,12 +25,15 @@ shader_parameter/screen_dither = 1.0
 shader_parameter/grain = 0.0
 shader_parameter/vignette = 0.0
 
-[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_np8x3"]
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_vrhms"]
 streams_count = 4
-stream_0/stream = ExtResource("4_so4fg")
-stream_1/stream = ExtResource("5_fjwqv")
-stream_2/stream = ExtResource("6_tfjlv")
-stream_3/stream = ExtResource("7_umlv1")
+stream_0/stream = ExtResource("8_v3xnu")
+stream_1/stream = ExtResource("9_y38rt")
+stream_2/stream = ExtResource("10_jh1ey")
+stream_3/stream = ExtResource("11_4ov2h")
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_vwy4y"]
+radius = 0.2
 
 [node name="Node3D" type="CharacterBody3D" unique_id=1427418035]
 collision_layer = 9
@@ -78,11 +85,30 @@ mouse_filter = 2
 
 [node name="Footsteps" type="AudioStreamPlayer3D" parent="." unique_id=990882488]
 unique_name_in_owner = true
-stream = SubResource("AudioStreamRandomizer_np8x3")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+stream = ExtResource("4_74beo")
 volume_db = -12.0
 max_polyphony = 2
-bus = &"Sfx"
+bus = &"Footsteps"
+area_mask = 16
+script = ExtResource("5_ap3uk")
+sound_dict = Dictionary[String, AudioStreamRandomizer]({
+"SNOW": ExtResource("7_jh1ey"),
+"STONE": ExtResource("8_tfjlv"),
+"WOOD": SubResource("AudioStreamRandomizer_vrhms")
+})
+
+[node name="material_change" type="Area3D" parent="Footsteps" unique_id=1707328493]
+collision_layer = 16
+collision_mask = 16
+monitorable = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Footsteps/material_change" unique_id=1194918990]
+shape = SubResource("SphereShape3D_vwy4y")
 
 [node name="AudioListener3D" type="AudioListener3D" parent="." unique_id=1864510456]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5759255, 0)
 current = true
+
+[connection signal="area_entered" from="Footsteps/material_change" to="Footsteps" method="_on_material_change_area_entered"]
+[connection signal="area_exited" from="Footsteps/material_change" to="Footsteps" method="_on_material_change_area_exited"]
