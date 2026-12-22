@@ -7,7 +7,7 @@ Critical:
 	
 	\\\\
 	
-	labirynth
+	+- labirynth
 	
 	Coprpses models
 	Sfx:

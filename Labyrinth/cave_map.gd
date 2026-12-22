@@ -33,7 +33,7 @@ var room_cells : Dictionary[Vector2i, Room_Data] = {}
 var path_cells : Dictionary[Vector2i, Path_Data] = {}
 var paths : Array[Path_Data] = []
 
-@onready var labyrinth_map: TileMapLayer = %Labyrinth_map
+@onready var labyrinth_map: Labyrinth_map = %Labyrinth_map
 
 func prepare():
 	lab_size = %Labyrinth_map.get_used_cells().max() + Vector2i(1,1)
@@ -89,16 +89,17 @@ func pick_entry_exit_points():
 	#%Entry_lb.position = Vector2(cell_size*1.5 + (cell_size-%Entry_lb.size.x)/2,cell_size*0.5+v.y*cell_size + (cell_size-%Entry_lb.size.y)/2)
 	entry_v = v
 	#%Entry_lb.show()
-	make_room(v, 15)
+	make_room(v, 50, true, true)
+	
 
 	@warning_ignore("integer_division")
 	v = Vector2i(int(lab_size.x * 0.75), 
 	randi_range(int(lab_size.y * 0.3),int(lab_size.y * 0.7)))
-	make_room(v, 30)
+	make_room(v, 30, true)
 	#%Exit_lb.position = Vector2(cell_size*0.5+v.x*cell_size + (cell_size-%Exit_lb.size.x)/2,cell_size*0.5+v.y*cell_size + (cell_size-%Exit_lb.size.y)/2)
 	exit_v = v
 
-func make_room(cell : Vector2i, size : int):
+func make_room(cell : Vector2i, size : int, make_flat_zone := false, forse_main := false):
 	var room : Array[Vector2i] = [cell]
 	var border_cells : Array[Vector2i] = []
 	var border_cells_weight : Dictionary[Vector2i, float] = {}
@@ -129,6 +130,18 @@ func make_room(cell : Vector2i, size : int):
 		border_cells_weight.erase(next_cell)
 		border_cells = border_cells_weight.keys().duplicate(true)
 	
+	if forse_main:
+		for v in [Vector2i.RIGHT, Vector2i.RIGHT * 2, Vector2i.RIGHT * 3, 
+		Vector2i.RIGHT * 4, Vector2i.RIGHT * 5, Vector2i.RIGHT * 6,\
+		Vector2i.RIGHT * 2 + Vector2i.UP, Vector2i.RIGHT * 2 + Vector2i.DOWN,\
+		Vector2i.RIGHT * 3 + Vector2i.UP, Vector2i.RIGHT * 3 + Vector2i.DOWN,\
+		Vector2i.RIGHT * 4 + Vector2i.UP, Vector2i.RIGHT * 4 + Vector2i.DOWN,\
+		Vector2i.RIGHT * 5 + Vector2i.UP, Vector2i.RIGHT * 5 + Vector2i.DOWN,
+		Vector2i.RIGHT * 6 + Vector2i.UP, Vector2i.RIGHT * 6 + Vector2i.DOWN]:
+			if room.has(v+cell):
+				continue
+			room.append(v+cell)
+	
 	var max_length : float = Vector2i(max_dist, max_dist).length() * 2
 	var room_data := Room_Data.new()
 	room_data.cells = room.duplicate()
@@ -137,7 +150,10 @@ func make_room(cell : Vector2i, size : int):
 	for v in room:
 		set_cell(v, (max_length - (cell - v).length()) / max_length)
 	set_cell(cell, 1.0)
-	flat_zones[cell] = max_length / 2 + 1
+	if make_flat_zone:
+		flat_zones[cell] = max_length / 2 + 1
+		if forse_main:
+			flat_zones[cell] = max_length / 2 + 5
 
 func set_cell(cell : Vector2i, value : float, player_input := false):
 	nodes_hardness[cell] = clamp(value, -1.0, 1.0)
@@ -665,6 +681,7 @@ func better_connect_rooms_path(room_1 : Room_Data, room_2 : Room_Data):
 
 func load_map_data() -> void:
 	await %Labyrinth_map.transfer(nodes_hardness)
+	labyrinth_map.rooms = rooms
 
 
 

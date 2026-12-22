@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://sp0sumyt6l1y"]
+
+[ext_resource type="AudioStream" uid="uid://csuwcy0mdjhgl" path="res://Sound/new_audio_stream_randomizer.tres" id="1_ssmci"]
+[ext_resource type="Script" uid="uid://mgtxemfl0fj8" path="res://Char_controller/footsteps.gd" id="2_57pf8"]
+[ext_resource type="AudioStream" uid="uid://coxy32ge66v3g" path="res://Sound/snow.tres" id="3_b5vwr"]
+[ext_resource type="AudioStream" uid="uid://cpr70ha1j62rb" path="res://Sound/stone.tres" id="4_kp7p5"]
+[ext_resource type="AudioStream" uid="uid://clyndq1xe2rul" path="res://Sound/wood.tres" id="5_ka7pt"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_vwy4y"]
+radius = 0.2
+
+[node name="Footsteps" type="AudioStreamPlayer3D" unique_id=1636443004]
+stream = ExtResource("1_ssmci")
+volume_db = -12.0
+max_polyphony = 2
+bus = &"Sfx"
+area_mask = 16
+script = ExtResource("2_57pf8")
+sound_dict = Dictionary[String, AudioStreamRandomizer]({
+"SNOW": ExtResource("3_b5vwr"),
+"STONE": ExtResource("4_kp7p5"),
+"WOOD": ExtResource("5_ka7pt")
+})
+
+[node name="material_change" type="Area3D" parent="." unique_id=2106621985]
+collision_layer = 16
+collision_mask = 16
+monitorable = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="material_change" unique_id=252987900]
+shape = SubResource("SphereShape3D_vwy4y")
+
+[connection signal="area_entered" from="material_change" to="." method="_on_material_change_area_entered"]
+[connection signal="area_exited" from="material_change" to="." method="_on_material_change_area_exited"]

@@ -32,8 +32,8 @@ func activate():
 		return
 	if result["collider"] is Enemy:
 		result["collider"].hit()
-	elif result["collider"] is Win:
-		result["collider"].start()
+	#elif result["collider"] is Win:
+	#	result["collider"].start()
 	
 	var shot_trail: GPUTrail3D = trail_scene.instantiate()
 	ObjectLink.map_manager.add_child(shot_trail)

@@ -98,6 +98,8 @@ func _physics_process(delta: float) -> void:
 		look_at(Vector3(next_path_position.x, global_position.y, next_path_position.z))
 	
 	var speed : float = walk_speed if !chasing else sprint_speed
+	handle_step_sfx(delta, speed)
+	
 	
 	velocity = current_agent_position.direction_to(next_path_position) * speed
 	move_and_slide()
@@ -109,6 +111,7 @@ func set_target(target_pos : Vector3):
 	target_distance = (target_pos - global_position).length()
 
 func detect_player():
+	return false
 	if !rise:
 		return false
 	if player_detected:
@@ -185,7 +188,7 @@ func hit(value := 0.0):
 	if dies_on_hit:
 		var tween := create_tween()
 		tween.tween_property(animation_tree, "parameters/play_dead/blend_amount", 1.0, 0.5)
-		await stun(30)
+		await stun(1)
 		if rise:
 			tween = create_tween()
 			tween.tween_property(animation_tree, "parameters/play_dead/blend_amount", 0.0, 0.5)
@@ -225,7 +228,22 @@ func play_dead_stop(body: Node3D) -> void:
 	start()
 
 
-
+@onready var footsteps: Player_Footsteps = %Footsteps
+var until_next_step := 0.5
+@export var step_delay := 0.5
+func handle_step_sfx(delta : float, speed := 0.0):
+	if !is_on_floor():
+		return
+	if speed == 0.0:
+		return
+	var value := 1.0
+	if speed == sprint_speed:
+			value = 2
+	
+	until_next_step -= delta * value
+	if until_next_step <= 0.0:
+		until_next_step = step_delay
+		footsteps.play()
 
 
 

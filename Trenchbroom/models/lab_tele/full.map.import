@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://bdix1e0nicarb"
+path="res://.godot/imported/full.map-59351f7fcae77feda0144b1271750875.tres"
+
+[deps]
+
+source_file="res://Trenchbroom/models/lab_tele/full.map"
+dest_files=["res://.godot/imported/full.map-59351f7fcae77feda0144b1271750875.tres"]
+
+[params]
+

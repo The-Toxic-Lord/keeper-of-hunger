@@ -9,3 +9,4 @@ shader = ExtResource("1_t0c0q")
 shader_parameter/Cable_length = 2.0
 shader_parameter/power = 20.0
 shader_parameter/wind = Vector2(0, 0)
+shader_parameter/Time_shift = 0.0

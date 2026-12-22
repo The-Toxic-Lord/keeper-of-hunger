@@ -2,5 +2,5 @@
 
 [ext_resource type="Script" uid="uid://dv8lc3kk8cw0y" path="res://Sound/SpatialAudioPlayer3D/SpatialAudioPlayer3D.gd" id="1_dnlde"]
 
-[node name="SpatialAudioPlayer3D" type="AudioStreamPlayer3D"]
+[node name="SpatialAudioPlayer3D" type="AudioStreamPlayer3D" unique_id=1970240668]
 script = ExtResource("1_dnlde")

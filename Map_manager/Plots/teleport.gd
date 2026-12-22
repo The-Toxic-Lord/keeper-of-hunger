@@ -11,3 +11,4 @@ func _on_body_entered(body: Node3D) -> void:
 	body.global_position += teleport_vector
 	ObjectLink.weather_manager.disable()
 	enemy.start()
+	ObjectLink.map_manager.teleport_skip()

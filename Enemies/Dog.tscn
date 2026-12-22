@@ -10,6 +10,7 @@
 [ext_resource type="Script" uid="uid://bi67wxv55p71x" path="res://Enemies/chase_bt.gd" id="7_64q3d"]
 [ext_resource type="AudioStream" uid="uid://k1qr1dk01vju" path="res://Sound/Horror Sound Library/Horror Sound Library/Wav/Monster_00.wav" id="9_ryij8"]
 [ext_resource type="AudioStream" uid="uid://bay774xoyxm3u" path="res://Sound/Horror Sound Library/Horror Sound Library/Wav/Monster_01.wav" id="10_lytl8"]
+[ext_resource type="PackedScene" uid="uid://sp0sumyt6l1y" path="res://Sound/footsteps.tscn" id="11_lv5m6"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vwy4y"]
 radius = 0.6230469
@@ -123,28 +124,29 @@ attack_distance = 3.0
 detect_distance = 35.0
 damage = 20.0
 initial_state = "play_dead"
+step_delay = 0.25
 
 [node name="Dog" parent="." unique_id=364429937 instance=ExtResource("1_w30k1")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
-[node name="Skeleton3D" parent="Dog/Armature" parent_id_path=PackedInt32Array(364429937, 1588233528) index="0" unique_id=1744308963]
-bones/0/position = Vector3(-7.655141e-15, 5.7319407, -3.6395156)
+[node name="Skeleton3D" parent="Dog/Armature" parent_id_path=PackedInt32Array(364429937, 1255540747) index="0" unique_id=1143547479]
+bones/0/position = Vector3(-5.075058e-13, 5.97886, -3.599113)
 bones/0/rotation = Quaternion(0.7478973, -3.1653354e-07, -3.566278e-07, 0.6638144)
 bones/1/rotation = Quaternion(-8.568168e-08, 3.280709e-12, 7.993328e-14, 1)
-bones/2/rotation = Quaternion(-0.10683353, -1.1994334e-07, 1.0603685e-07, 0.994277)
-bones/3/rotation = Quaternion(0.014877846, -0.062967174, 0.3235716, 0.9439891)
-bones/4/rotation = Quaternion(0.44665956, -0.02785363, 0.16658516, 0.87861764)
-bones/5/rotation = Quaternion(0.44665936, 0.027854452, -0.16658549, 0.87861764)
+bones/2/rotation = Quaternion(-0.13969828, -1.2991815e-07, 7.7871626e-08, 0.9901942)
+bones/3/rotation = Quaternion(0.015534952, 0.03202731, -0.16458082, 0.9857212)
+bones/4/rotation = Quaternion(0.4795175, -0.016508492, 0.15793355, 0.8630455)
+bones/5/rotation = Quaternion(0.47951722, 0.01650931, -0.15793394, 0.8630455)
 bones/6/rotation = Quaternion(0.9992315, 5.1537682e-14, -9.529557e-07, -0.039196398)
-bones/8/rotation = Quaternion(0.91049856, -0.07534674, 0.044915896, 0.40410128)
-bones/9/rotation = Quaternion(0.91049856, 0.07534714, -0.044916764, 0.40410125)
-bones/10/position = Vector3(-1.094442, 2.2839277, -4.764467)
+bones/8/rotation = Quaternion(0.90047044, -0.07120378, 0.040579356, 0.4271257)
+bones/9/rotation = Quaternion(0.90047044, 0.071204156, -0.04058021, 0.42712554)
+bones/10/position = Vector3(-1.0602615, 2.4068408, -4.6186514)
 bones/10/rotation = Quaternion(0.9982678, -0.03286022, -0.027197517, -0.040520098)
-bones/11/position = Vector3(1.0944417, 2.283927, -4.764467)
+bones/11/position = Vector3(1.0602612, 2.40684, -4.6186514)
 bones/11/rotation = Quaternion(0.9982678, 0.03286022, 0.027197517, -0.040520098)
-bones/12/position = Vector3(-1.3159585, 2.0087657, 3.9093475)
+bones/12/position = Vector3(-1.2519674, 2.167955, 3.817201)
 bones/12/rotation = Quaternion(0.9844658, -0.03459276, 0.105427995, 0.13607149)
-bones/13/position = Vector3(1.3159579, 2.0087674, 3.9093473)
+bones/13/position = Vector3(1.2519668, 2.1679559, 3.8172)
 bones/13/rotation = Quaternion(0.9844658, 0.03459276, -0.105427995, 0.13607149)
 bones/14/position = Vector3(-1.051414, 2.443919, -4.5799785)
 bones/14/rotation = Quaternion(-0.69832706, 0.02736213, -0.026733194, 0.7147559)
@@ -162,6 +164,7 @@ shape = SubResource("CapsuleShape3D_vwy4y")
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=554840498]
 path_height_offset = 0.5
 avoidance_enabled = true
+debug_enabled = true
 
 [node name="Enemy_SM" type="LimboHSM" parent="." unique_id=1077966147]
 blackboard_plan = SubResource("BlackboardPlan_2w7mt")
@@ -190,6 +193,7 @@ parameters/play_dead/blend_amount = 0.0
 parameters/OneShot/active = false
 parameters/OneShot/internal_active = false
 parameters/OneShot/request = 0
+parameters/OneShot/observer = null
 parameters/run/blend_amount = 0.0
 parameters/stun/blend_amount = 0.0
 
@@ -215,6 +219,14 @@ volume_db = -6.0
 bus = &"Sfx"
 
 [node name="Timer" type="Timer" parent="." unique_id=451963815]
+
+[node name="Footsteps" parent="." unique_id=1636443004 instance=ExtResource("11_lv5m6")]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+volume_db = 0.0
+unit_size = 30.0
+max_distance = 30.0
+max_polyphony = 4
 
 [connection signal="body_exited" from="play_dead" to="." method="play_dead_stop"]
 

@@ -16,7 +16,7 @@
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_ekvc2"]
 resource_local_to_scene = true
-seed = -505714505
+seed = -1221835830
 frequency = 0.0031
 
 [sub_resource type="NoiseTexture2D" id="NoiseTexture2D_jlr0w"]

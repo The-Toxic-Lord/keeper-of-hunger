@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://bpblyi8xrk5u" path="res://Blender/my stuff/Ded/Ded.glb" id="8_refg7"]
 [ext_resource type="AudioStream" uid="uid://byy2b2g6jvpkr" path="res://Sound/Horror Sound Library/Horror Sound Library/Wav/Monster_03.wav" id="9_d5h06"]
 [ext_resource type="AudioStream" uid="uid://b6vxj6pjxkv8a" path="res://Sound/Horror Sound Library/Horror Sound Library/Wav/Stab_Knife_00.wav" id="10_adwtk"]
+[ext_resource type="PackedScene" uid="uid://sp0sumyt6l1y" path="res://Sound/footsteps.tscn" id="11_rdh5d"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vwy4y"]
 radius = 0.3935547
@@ -83,7 +84,6 @@ filters = ["Armature/Skeleton3D:Arm-IK.L", "Armature/Skeleton3D:Arm-IK.R", "Arma
 [sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_0b7qh"]
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_vwy4y"]
-graph_offset = Vector2(-273.4811, 88.64583)
 nodes/output/position = Vector2(1060, 380)
 nodes/walk_blend/node = SubResource("AnimationNodeBlend2_0b7qh")
 nodes/walk_blend/position = Vector2(-460, -180)
@@ -155,58 +155,59 @@ parameters/walk_blend/blend_amount = 0.0
 parameters/OneShot/active = false
 parameters/OneShot/internal_active = false
 parameters/OneShot/request = 0
+parameters/OneShot/observer = null
 parameters/run/blend_amount = 0.0
 parameters/stun/blend_amount = 0.0
 
 [node name="Ded" parent="." unique_id=1650315908 instance=ExtResource("8_refg7")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
-[node name="Skeleton3D" parent="Ded/Armature" parent_id_path=PackedInt32Array(1650315908, 1797753951) index="0" unique_id=665240668]
-bones/0/position = Vector3(0.8645525, -0.06665051, -1.0012751)
+[node name="Skeleton3D" parent="Ded/Armature" parent_id_path=PackedInt32Array(1650315908, 1597537013) index="0" unique_id=956161955]
+bones/0/position = Vector3(0.90717286, -0.029357553, -0.97730106)
 bones/0/rotation = Quaternion(-0.5057127, 0.49422133, -0.49422133, 0.5057126)
-bones/1/position = Vector3(-0.8645525, -0.06665051, -1.0012751)
+bones/1/position = Vector3(-0.90717286, -0.029357553, -0.97730106)
 bones/1/rotation = Quaternion(-0.5057127, -0.49422133, 0.49422133, 0.5057126)
-bones/2/position = Vector3(0, -0.305676, -0.91105664)
-bones/2/rotation = Quaternion(0.0070239953, 0, 0, 0.9999753)
+bones/2/position = Vector3(0, -0.27926952, -0.91369724)
+bones/2/rotation = Quaternion(0.00024572076, 0, 0, 1)
 bones/3/rotation = Quaternion(7.2561456e-08, -1.4041031e-08, 0.0026454756, 0.9999965)
-bones/5/rotation = Quaternion(-0.038438432, 0.21015854, 0.012560037, 0.97683066)
-bones/6/rotation = Quaternion(-0.0040747803, 0.009933465, -0.9885791, 0.15032011)
+bones/5/rotation = Quaternion(-0.04084839, 0.00035982498, 0.0071427966, 0.99913985)
+bones/6/rotation = Quaternion(0.004828663, 0.0010973782, -0.9862455, 0.16521348)
 bones/7/rotation = Quaternion(0.00030757472, 0.004873715, -0.002998622, 0.9999836)
 bones/8/rotation = Quaternion(-0.038942832, -0.00018953126, -0.02923779, 0.99881357)
 bones/9/rotation = Quaternion(0.06871565, 0.0010649137, -0.02954248, 0.9971983)
-bones/10/rotation = Quaternion(0.0071894038, 0.0008479709, -0.117169105, 0.9930857)
-bones/11/rotation = Quaternion(0.0038038362, 0.0007962617, -0.19635995, 0.98052424)
+bones/10/rotation = Quaternion(0.0072322837, 0.00031728137, -0.04386399, 0.99901134)
+bones/11/rotation = Quaternion(0.003852074, 0.0005145399, -0.12376387, 0.9923041)
 bones/12/rotation = Quaternion(0.06238138, 0.002459515, -0.04398384, 0.99707973)
-bones/13/rotation = Quaternion(-0.030362038, -0.003581155, -0.10254358, 0.99425864)
-bones/14/rotation = Quaternion(-0.0013341863, -0.00015735353, -0.11713053, 0.99311566)
+bones/13/rotation = Quaternion(-0.030543126, -0.0013399683, -0.029191783, 0.9991063)
+bones/14/rotation = Quaternion(-0.001342142, -5.8870584e-05, -0.0438233, 0.99903846)
 bones/15/rotation = Quaternion(-0.06355732, -0.0026170905, -0.029482, 0.99753916)
-bones/16/rotation = Quaternion(0.0606583, 0.007154422, -0.1167632, 0.99127984)
-bones/17/rotation = Quaternion(0.002469228, 0.00043848297, -0.17867225, 0.9839055)
+bones/16/rotation = Quaternion(0.06102007, 0.002676903, -0.043591868, 0.99718064)
+bones/17/rotation = Quaternion(0.002494777, 0.0002558197, -0.10587551, 0.99437624)
 bones/18/rotation = Quaternion(-0.08119553, -0.0018211432, -0.029126182, 0.9962709)
-bones/19/rotation = Quaternion(0.06653536, 0.007831722, -0.11695261, 0.99087536)
-bones/20/rotation = Quaternion(-0.014484555, -0.0028766566, -0.19252098, 0.98118174)
-bones/25/rotation = Quaternion(-0.004127257, -0.0099117635, 0.9877699, 0.15554857)
+bones/19/rotation = Quaternion(0.06693101, 0.002920431, -0.0438105, 0.99679106)
+bones/20/rotation = Quaternion(-0.0146568, -0.0018043115, -0.11988698, 0.9926777)
+bones/25/rotation = Quaternion(0.0048228083, -0.0011229089, 0.98535746, 0.17042935)
 bones/26/rotation = Quaternion(0.00030757466, -0.004873719, 0.0029986424, 0.9999836)
 bones/27/rotation = Quaternion(-0.038942836, 0.00018952967, 0.029237758, 0.99881357)
 bones/28/rotation = Quaternion(0.06871565, -0.0010649151, 0.029542495, 0.9971983)
-bones/29/rotation = Quaternion(0.0071894024, -0.00084797054, 0.117169105, 0.9930857)
-bones/30/rotation = Quaternion(0.0038038343, -0.0007962608, 0.19635996, 0.98052424)
+bones/29/rotation = Quaternion(0.0072322814, -0.00031728295, 0.043863975, 0.99901134)
+bones/30/rotation = Quaternion(0.0038520673, -0.0005145371, 0.12376387, 0.9923041)
 bones/31/rotation = Quaternion(0.06238137, -0.0024595163, 0.043983858, 0.9970798)
-bones/32/rotation = Quaternion(-0.030362038, 0.0035811558, 0.10254357, 0.99425864)
-bones/33/rotation = Quaternion(-0.0013341783, 0.0001573531, 0.11713055, 0.99311566)
+bones/32/rotation = Quaternion(-0.03054312, 0.0013399678, 0.029191777, 0.9991062)
+bones/33/rotation = Quaternion(-0.0013421339, 5.886955e-05, 0.043823306, 0.99903846)
 bones/34/rotation = Quaternion(-0.06355732, 0.0026170898, 0.029482022, 0.99753916)
-bones/35/rotation = Quaternion(0.0606583, -0.0071544223, 0.116763175, 0.9912799)
-bones/36/rotation = Quaternion(0.0024692179, -0.00043847965, 0.17867225, 0.9839055)
+bones/35/rotation = Quaternion(0.06102007, -0.002676904, 0.04359187, 0.99718064)
+bones/36/rotation = Quaternion(0.002494767, -0.00025581958, 0.10587551, 0.99437624)
 bones/37/rotation = Quaternion(-0.08119553, 0.0018211409, 0.029126175, 0.9962709)
-bones/38/rotation = Quaternion(0.06653535, -0.00783172, 0.11695261, 0.99087536)
-bones/39/rotation = Quaternion(-0.014484558, 0.00287666, 0.19252098, 0.98118174)
-bones/44/rotation = Quaternion(0.9940631, 0.027504887, 0.005567824, 0.105124876)
+bones/38/rotation = Quaternion(0.066930994, -0.0029204297, 0.04381049, 0.99679106)
+bones/39/rotation = Quaternion(-0.014656803, 0.0018043146, 0.11988697, 0.9926777)
+bones/44/rotation = Quaternion(0.9987315, 0.033510454, 0.0037584382, 0.037395634)
 bones/44/scale = Vector3(1.0000345, 0.99999905, 1.0000421)
-bones/45/rotation = Quaternion(0.19409882, 0.0068065403, -0.018591046, 0.9807823)
+bones/45/rotation = Quaternion(0.09599332, 0.006907408, -0.009194393, 0.99531555)
 bones/45/scale = Vector3(1.0000012, 1.000001, 0.99999905)
-bones/46/rotation = Quaternion(0.9940631, -0.027504902, -0.00556781, 0.10512486)
+bones/46/rotation = Quaternion(0.9987315, -0.03351046, -0.0037584247, 0.037395626)
 bones/46/scale = Vector3(1.0000345, 0.99999905, 1.0000421)
-bones/47/rotation = Quaternion(0.19409877, -0.0068065384, 0.01859104, 0.9807822)
+bones/47/rotation = Quaternion(0.09599332, -0.006907408, 0.009194392, 0.9953156)
 bones/47/scale = Vector3(1.0000012, 1.000001, 0.99999905)
 bones/48/position = Vector3(0.37081864, -2.1805, -1.0402814)
 bones/48/rotation = Quaternion(-0.70702475, 0.010771897, -0.010771897, 0.7070247)
@@ -248,6 +249,12 @@ unique_name_in_owner = true
 stream = ExtResource("10_adwtk")
 volume_db = -6.0
 bus = &"Sfx"
+
+[node name="Footsteps" parent="." unique_id=1636443004 instance=ExtResource("11_rdh5d")]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+volume_db = 0.0
+max_distance = 30.0
 
 [connection signal="body_entered" from="Hunger_3" to="." method="_on_hunger_3_body_entered"]
 [connection signal="body_exited" from="Hunger_3" to="." method="_on_hunger_3_body_exited"]

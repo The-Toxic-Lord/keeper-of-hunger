@@ -314,3 +314,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.61968875, 0.0009104907, -1
 id = 1
 trans = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.61968875, 0.0009104907, -1.430452)
 item_data = SubResource("Resource_n1veb")
+
+[node name="NavigationLink3D" type="NavigationLink3D" parent="." unique_id=1616091673]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -19)
+end_position = Vector3(0, 0, -3)
+
+[node name="NavigationLink3D2" type="NavigationLink3D" parent="." unique_id=532810166]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 19)
+end_position = Vector3(0, 0, 3)

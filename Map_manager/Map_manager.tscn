@@ -109,9 +109,6 @@ transparency = 1
 albedo_texture = SubResource("GradientTexture2D_h1fgi")
 billboard_mode = 3
 billboard_keep_scale = true
-particles_anim_h_frames = 1
-particles_anim_v_frames = 1
-particles_anim_loop = false
 
 [sub_resource type="QuadMesh" id="QuadMesh_eaa6k"]
 material = SubResource("StandardMaterial3D_is3ei")
@@ -800,14 +797,13 @@ shadow_mesh = SubResource("ArrayMesh_l1qes")
 [sub_resource type="BoxShape3D" id="BoxShape3D_8nxx6"]
 size = Vector3(1.9751997, 2.3498185, 31.059986)
 
-[node name="Map_manager" type="Node3D" unique_id=1434210154 node_paths=PackedStringArray("player", "targ", "cab_l")]
+[node name="Map_manager" type="Node3D" unique_id=1434210154 node_paths=PackedStringArray("player", "targ")]
 script = ExtResource("1_udo0b")
 player = NodePath("Player")
 fences_data = Array[ExtResource("2_ygofg")]([ExtResource("3_0t8j1")])
 fence_gen = ExtResource("9_ygofg")
 targ = NodePath("map_holder/Plots_holder_04")
 empty_houses = Array[PackedScene]([ExtResource("11_jsi5r"), ExtResource("9_sqa8t"), ExtResource("10_l4q85"), ExtResource("11_vbp46"), ExtResource("12_is3ei")])
-cab_l = [NodePath("Pole_holder/Pole_light_04/Cable_loader"), NodePath("Pole_holder/Pole_light_06/Cable_loader"), NodePath("Pole_holder/Pole_light_13/Cable_loader"), NodePath("Pole_holder/Pole_light_16/Cable_loader"), NodePath("Pole_holder/Pole_light_22/Cable_loader"), NodePath("Pole_holder/Pole_light_19/Cable_loader"), NodePath("Pole_holder/Just_poles/Pole12/Cable_loader"), NodePath("Pole_holder/Just_poles/Pole13/Cable_loader"), NodePath("Pole_holder/Just_poles/Pole14/Cable_loader"), NodePath("Pole_holder/Just_poles/Pole15/Cable_loader"), NodePath("Pole_holder/Just_poles/Pole15/Cable_loader2"), NodePath("Pole_holder/Just_poles/Pole15/Cable_loader3"), NodePath("Pole_holder/Just_poles/Pole14/Cable_loader2"), NodePath("Pole_holder/Just_poles/Pole14/Cable_loader3"), NodePath("Pole_holder/Just_poles/Pole12/Cable_loader2"), NodePath("Pole_holder/Just_poles/Pole12/Cable_loader3"), NodePath("Pole_holder/Just_poles/Pole13/Cable_loader2"), NodePath("Pole_holder/Just_poles/Pole13/Cable_loader3"), NodePath("Pole_holder/Just_poles/Pole16/Cable_loader"), NodePath("Pole_holder/Just_poles/Pole17/Cable_loader"), NodePath("Pole_holder/Pole_light_02/Cable_loader")]
 story_plots = Array[String](["res://Map_manager/Plots/Watcher's plot.tscn", "res://Map_manager/Plots/battle_plot.tscn"])
 amb = Array[String](["", "uid://bon3v3e24vx5a", "uid://d2exntiar1a06", "uid://dctorgwwasxh4", "uid://b0uvhact0ldx4"])
 ambients = Dictionary[String, float]({
@@ -840,6 +836,7 @@ cable_param_sets = Dictionary[String, Dictionary]({
 "wind": Vector2(-10, 0.6)
 }
 })
+stage_time = 150.0
 sun_angle = Array[float]([-140.0, -165.0, -179.0])
 sun_color = Array[Color]([Color(0.85490197, 0.61960787, 0.40784314, 1), Color(1, 0.39215687, 0.2901961, 1), Color(1, 0.21960784, 0.08627451, 1)])
 sun_power = Array[float]([1.0, 1.0, 0.0])
@@ -2494,10 +2491,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 1.4210358e-14, 0, -1.4210358e-14, 1, -1.5
 shape = SubResource("BoxShape3D_8nxx6")
 
 [node name="Labyrinth" parent="." unique_id=1292713417 instance=ExtResource("41_pcuwa")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -20, 0)
-visible = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -50, 0)
 
 [node name="Cave_map" parent="." unique_id=658480044 instance=ExtResource("42_1xg14")]
 unique_name_in_owner = true
+visible = false
 
 [connection signal="stage_change" from="Managers/Weather_manager" to="." method="_on_weather_manager_stage_change"]

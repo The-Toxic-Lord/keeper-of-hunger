@@ -3,6 +3,7 @@ extends TileMapLayer
 class_name Labyrinth_map
 
 var nodes_hardness : Dictionary[Vector2i, float] = {}
+var rooms : Array[Room_Data] = []
 
 func transfer(_nodes_hardness : Dictionary[Vector2i, float]):
 	nodes_hardness = _nodes_hardness

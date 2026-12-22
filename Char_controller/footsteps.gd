@@ -3,6 +3,7 @@ extends AudioStreamPlayer3D
 class_name Player_Footsteps
 
 var _audio_bus_idx = null
+var _audio_bus_name = ""
 
 var _reverb_effect : AudioEffectReverb
 var _collision_mask
@@ -12,18 +13,28 @@ var _collision_mask
 
 @onready var material_change: Area3D = $material_change
 
+
 func _ready() -> void:
 	#Create an audio bus to control the effects
-		_audio_bus_idx = AudioServer.get_bus_index("Footsteps")
+		
+		_audio_bus_idx = AudioServer.bus_count
+		_audio_bus_name = "SpatialBus#"+str(_audio_bus_idx)
+		AudioServer.add_bus(_audio_bus_idx)
+		AudioServer.set_bus_name(_audio_bus_idx,_audio_bus_name)
+		AudioServer.set_bus_send(_audio_bus_idx,bus)
+		self.bus = _audio_bus_name
 		
 		#Add the effects to the custom audio bus
+		AudioServer.add_bus_effect(_audio_bus_idx,AudioEffectReverb.new(),0)
 		_reverb_effect = AudioServer.get_bus_effect(_audio_bus_idx,0)
+		_reverb_effect.wet = 0.0
+		_reverb_effect.room_size = 0.0
 		set_material('SNOW')
 		_collision_mask = 0xFFFFFFFF
 		for layer in audio_collision_layers:
 			_collision_mask &= (1 << (layer-1)) 
 
-func _on_material_change_area_entered(area: Area3D) -> void:
+func _on_material_change_area_entered(area: Area3D) -> void:	
 	if area is not Reverb_data:
 		update_material(area, true)
 		return

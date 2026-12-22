@@ -70,10 +70,8 @@ func _ready() -> void:
 	
 	draw_item_map()
 	
-	await cave_map.start()
-	await cave_map.load_map_data()
-	await labyrinth.prep(cave_map.entry_v, cave_map.labyrinth_map, cave_map.flat_zones)
-	labyrinth.start()
+	generate_labyrinth()
+
 
 @export var fences_data : Array[Fence_data] = []
 @export var fence_gen : PackedScene
@@ -299,7 +297,7 @@ func place_plot(home : Plot, node_pos : Node3D):
 @export var cab_l : Array[Cable_loader] = []
 
 @export_file_path() var story_plots : Array[String] = []
-var occupied : Array[String] = ["21", "19"]
+var occupied : Array[String] = ["21", "19", "1", "42", "41", "47", "48"]
 func load_story_plots():
 	var v := get_plot_v()
 	var st : String = str(v.y * 6 + v.x + 1)
@@ -382,22 +380,32 @@ func _on_weather_manager_stage_change() -> void:
 	ambient.volume_db = ambients[amb[stage]]
 	ambient.play()
 	match stage:
-		2:
-			for enemy in enemies:
-				if enemy.initial_state != "frozen":
-					enemy.start()
 		3:
+			if ObjectLink.player.save.deaths_num != 0:
+				for enemy in enemies:
+					if enemy.initial_state != "frozen":
+						enemy.start()
+			else:
+				for enemy in enemies:
+					if enemy.name == "Ded":
+						return
+				var node_pos := find_patrol_node_closest()
+				spawn_ded(node_pos)
+		4:
 			for enemy in enemies:
 				if enemy.name == "Ded":
 					return
-			var dist := 999999.0
-			var node_pos : Node3D
-			for node in patrol_nodes:
-				var d : float = (player.global_position - node.global_position).length_squared()
-				if d < dist and d > 800:
-					dist = d
-					node_pos = node
+			var node_pos := find_patrol_node_closest()
 			spawn_ded(node_pos)
+
+func teleport_skip():
+	if weather_manager.prev_stage == 4:
+		return
+	ambient.stop()
+	$Bell.play()
+	ambient.stream = load(amb[4])
+	ambient.volume_db = ambients[amb[4]]
+	ambient.play()
 
 func spawn_ded(node_pos : Node3D):
 	var ded : Enemy = preload("res://Enemies/Ded.tscn").instantiate()
@@ -477,9 +485,22 @@ func vec_to_image_coord(v : Vector2i) -> Vector2i:
 	vec.x = 15 + v.x * 80
 	return vec
 
+func generate_labyrinth():
+	await get_tree().process_frame
+	await cave_map.start()
+	await cave_map.load_map_data()
+	await labyrinth.prep(cave_map.entry_v, cave_map.labyrinth_map, cave_map.flat_zones)
+	labyrinth.start()
 
-
-
+func find_patrol_node_closest() -> Node3D:
+	var dist := 999999.0
+	var node_pos : Node3D
+	for node in patrol_nodes:
+		var d : float = (player.global_position - node.global_position).length_squared()
+		if d < dist and d > 800:
+			dist = d
+			node_pos = node
+	return node_pos
 
 
 

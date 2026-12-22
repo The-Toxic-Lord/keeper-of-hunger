@@ -1051,7 +1051,7 @@ cue = "guard_note"
 [node name="Base" parent="." unique_id=1390599865 instance=ExtResource("16_xf8t5")]
 transform = Transform3D(0.5542972, 0, -0.83231896, 0, 1, 0, 0.83231896, 0, 0.5542972, -6.5566664, 1.0000001, 10.366541)
 
-[node name="Skeleton3D" parent="Base/Armature" parent_id_path=PackedInt32Array(1390599865, 862275625) index="0" unique_id=129268011]
+[node name="Skeleton3D" parent="Base/Armature" parent_id_path=PackedInt32Array(1390599865, 1338303025) index="0" unique_id=869467013]
 bones/0/position = Vector3(1.2477301, -2.4052832, 1.8299098)
 bones/0/rotation = Quaternion(1.2021086e-07, 0.6989345, 1.00582824e-07, 0.7151857)
 bones/1/position = Vector3(-1.6409025, -2.0990252, 1.345587)
@@ -1084,7 +1084,7 @@ bones/28/rotation = Quaternion(0.99882287, -1.7293545e-11, -0.048506252, -3.5610
 bones/29/position = Vector3(-1.9424644, -1.8769507, 2.09725)
 bones/29/rotation = Quaternion(0.6406764, 0.32156134, -0.33775252, 0.6099635)
 
-[node name="Arm_L" parent="Base/Armature/Skeleton3D" index="0" unique_id=2061183363]
+[node name="Arm_L" parent="Base/Armature/Skeleton3D" index="0" unique_id=1802409556]
 material_overlay = SubResource("ShaderMaterial_k2owy")
 
 [node name="Flashlight" parent="." unique_id=1903158362 instance=ExtResource("18_2f48w")]
