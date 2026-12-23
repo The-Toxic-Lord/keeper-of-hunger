@@ -89,6 +89,11 @@ func get_oposite_hand() -> Item_slot:
 		return ObjectLink.hand_right
 	return ObjectLink.hand_left
 
+func get_hand() -> Item_slot:
+	if item_data.item_slot == ObjectLink.hand_left:
+		return ObjectLink.hand_left
+	return ObjectLink.hand_right
+
 func write_data():
 	pass
 

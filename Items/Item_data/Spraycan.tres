@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Item_data" format=3 uid="uid://cbk1ritni4gox"]
+
+[ext_resource type="Texture2D" uid="uid://bptcfvtcmwuwg" path="res://Aseprite/Spray.png" id="1_weu0e"]
+[ext_resource type="Script" uid="uid://3ka35ykxowgl" path="res://Items/Item_data.gd" id="2_p5pne"]
+
+[resource]
+script = ExtResource("2_p5pne")
+name = "Spraycan"
+item_scene_path = "res://Items/Item_scene/Spraycan.tscn"
+ground_scene = Transform3D(1.0000001, 0, 0, 0, -4.3711392e-08, -1, 0, 1.0000001, -4.371139e-08, 0, 0, 0)
+hand_scene_r = Transform3D(1.9106855e-15, 7.1054274e-15, 1, -4.3711395e-08, 1.0000001, -7.1054274e-15, -1.0000001, -4.3711395e-08, 1.9106857e-15, 0.1, 0, 0)
+hand_scene_l = Transform3D(1.9106855e-15, 7.1054274e-15, 1, -4.3711395e-08, 1.0000001, -7.1054274e-15, -1.0000001, -4.3711395e-08, 1.9106857e-15, -0.1, 0, 0)
+icon = ExtResource("1_weu0e")
+metadata/_custom_type_script = "uid://3ka35ykxowgl"

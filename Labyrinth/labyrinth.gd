@@ -32,7 +32,7 @@ var corners : Array[Vector2i] = [
 @onready var entrance: Node3D = $Entrance
 @onready var skeleton: Node3D = $Entrance/skeleton33
 @onready var cell_holder: Node3D = $cell_holder
-
+var patrol_targets : Array[Node3D] = []
 
 func prep(e_v : Vector2i, _map : Labyrinth_map, _flat_zones : Dictionary[Vector2i, float]):
 	entry_v = e_v
@@ -47,6 +47,7 @@ func start():
 	var hardness : Dictionary[Vector2i, float] = map.get_hardness()
 	size = map.get_size()
 	
+	calculate_patrol_targets()
 	teleport_position = vec2_to_vec3_pos(entry_v + Vector2i(1, 0)) + global_position + Vector3(0, 0.125, 0)
 	entrance.global_position = teleport_position
 	
@@ -85,6 +86,9 @@ func start():
 		await get_tree().physics_frame
 	
 	for cell_s : Cell_mk4 in cells.values():
+		if cell_s == cells.values()[0]:
+			await cell_s.add_elevation(noise, 3, flat_zones, true)
+			continue
 		await cell_s.add_elevation(noise, 3, flat_zones)
 		await get_tree().physics_frame
 	
@@ -96,13 +100,29 @@ func start():
 func vec2_to_vec3_pos(v : Vector2) -> Vector3:
 	return Vector3((v.x - 0.5) * cell_size, 0, (v.y - 0.5) * cell_size)
 
-
-func activate_entrance():
+var ded : Enemy
+func activate(_ded : Enemy):
+	ded = _ded
 	entrance.show()
+	ObjectLink.patrol_targets = patrol_targets
 	for child in entrance.get_children():
 		child.set_physics_process(true)
+	ded.reparent(self)
+	ded.position = patrol_targets[1].position
+	ded.patrol_targets = patrol_targets
+	await get_tree().create_timer(5).timeout
+	ded.set_physics_process(true)
+	ded.walk_speed = 3
+	ded.sprint_speed = 8
 
-
+func calculate_patrol_targets():
+	patrol_targets = []
+	for room in map.rooms:
+		var pos : Vector3 = vec2_to_vec3_pos(room.center)
+		var node := Node3D.new()
+		add_child(node)
+		node.position = pos
+		patrol_targets.append(node)
 
 
 

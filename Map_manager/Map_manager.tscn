@@ -42,6 +42,8 @@
 [ext_resource type="Texture2D" uid="uid://dti02wms024k6" path="res://Blender/Vegetation/Textures/Branch_T.png" id="40_8or8f"]
 [ext_resource type="PackedScene" uid="uid://chkn43itsc057" path="res://Labyrinth/labyrinth.tscn" id="41_pcuwa"]
 [ext_resource type="PackedScene" uid="uid://r0s3igm0ijyc" path="res://Labyrinth/cave_map.tscn" id="42_1xg14"]
+[ext_resource type="PackedScene" uid="uid://bwa17rep83ng4" path="res://Items/Item_scene/Spraycan.tscn" id="43_8or8f"]
+[ext_resource type="PackedScene" uid="uid://drkvx5s237x6h" path="res://Items/Item_scene/flashlight.tscn" id="44_mikp7"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2ea6k"]
 ground_bottom_color = Color(0.89363503, 0.859194, 0.8207843, 1)
@@ -2390,6 +2392,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 183, 0, 172)
 [node name="Bell" type="AudioStreamPlayer" parent="." unique_id=672094729]
 stream = ExtResource("35_sqa8t")
 volume_db = -18.0
+bus = &"Music"
 
 [node name="Ambient" type="AudioStreamPlayer" parent="." unique_id=184516884]
 volume_db = -24.0
@@ -2496,5 +2499,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -50, 0)
 [node name="Cave_map" parent="." unique_id=658480044 instance=ExtResource("42_1xg14")]
 unique_name_in_owner = true
 visible = false
+
+[node name="Flashlight" parent="." unique_id=1903158362 instance=ExtResource("43_8or8f")]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 2.3304448, 0.0514645, -0.13799381)
+trans = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 2.3304448, 0.0514645, -0.13799381)
+
+[node name="Flashlight2" parent="." unique_id=2051779066 instance=ExtResource("44_mikp7")]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 4.09, 0.08281779, 0.131)
+trans = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 4.09, 0.08281779, 0.131)
 
 [connection signal="stage_change" from="Managers/Weather_manager" to="." method="_on_weather_manager_stage_change"]

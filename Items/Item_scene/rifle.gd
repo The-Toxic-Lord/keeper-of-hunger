@@ -25,9 +25,10 @@ func activate():
 	player.camera.add_child(ray_pos)
 	ray_pos.position = Vector3(0, 0, -100)
 	var query := PhysicsRayQueryParameters3D.create(player.camera.global_position, ray_pos.global_position)
-	query.collision_mask = 0x0001
+	query.collision_mask = 33
 	var space_state = ObjectLink.map_manager.get_world_3d().direct_space_state
 	var result = space_state.intersect_ray(query)
+	ray_pos.queue_free()
 	if !result.has("collider"):
 		return
 	if result["collider"] is Enemy:

@@ -4,9 +4,94 @@ class_name Labyrinth_Wall
 
 var vertex_array : PackedVector3Array
 var resolution : int
-func make_wall(_mesh : ArrayMesh):
+func make_wall(_mesh : ArrayMesh, wall, floor_vert):
 	%wall_mesh.mesh = _mesh
 	%wall_collision.shape = %wall_mesh.mesh.create_trimesh_shape()
+	
+	var v1 = floor_vert[wall[0]]
+	var v2 = floor_vert[wall.back()]
+	decal_pos = v1 + (v2 - v1) * 0.5
+	dir = -Vector2(floor_vert[wall[0]].x, floor_vert[wall[0]].z) +\
+	Vector2(floor_vert[wall.back()].x, floor_vert[wall.back()].z)
+	dec_l = dir.length()
+	dir = dir.rotated(deg_to_rad(90))
+	dir = -dir.normalized()
+	
+	var ab = _mesh.get_aabb()
+	dec_h = ab.size.y
+	
+	plane = Plane(Vector3(dir.x, 0.0, dir.y))
+
+var dir : Vector2
+var decal : Decal
+var dec_l : float
+var dec_h : float
+var decal_pos : Vector3
+var canvas : DrawableTexture2D
+var spray_texture : Texture2D
+var plane : Plane
+
+var query : PhysicsShapeQueryParameters3D
+var rid : RID
+
+func spawn_decal(collision_point : Vector3):
+	if decal:
+		decal.queue_free()
+	decal = Decal.new()
+	add_child(decal)
+	decal.size.x = dec_l
+	decal.size.z = dec_h
+	decal.size.y = 0.2
+	decal.global_position = collision_point
+	decal.look_at(collision_point - Vector3(dir.x , 0.0, dir.y), Vector3.UP)
+	decal.rotate_object_local(Vector3.RIGHT, PI / 2.0)
+	var pos : Vector3 = decal_pos
+	decal.position = pos
+	decal.position.y = decal.size.z * 0.5
+	
+	canvas = DrawableTexture2D.new()
+	var h : float = dec_h / 2.0
+	var l : float = dec_l / 2.0
+	
+	canvas.setup(roundi(1024.0 * l), roundi(1024.0 * h), DrawableTexture2D.DRAWABLE_FORMAT_RGBA8, Color(0.678, 0.0, 0.184, 0.0))
+	decal.texture_albedo = canvas
+	
+	#var area := Area3D.new()
+	#var shape := BoxShape3D.new()
+	#shape.size = decal.size
+	#add_child(area)
+	#area.shape = shape
+	#area.transform = decal.transform
+
+func draw_spray(collision_point : Vector3):
+	if decal == null:
+		await spawn_decal(collision_point)
+		await set_mesh()
+		spray_texture = load("uid://bptcfvtcmwuwg")
+		await get_tree().process_frame
+	
+	var point : Vector3 = plane.project(collision_point - global_position)
+	var angle : float = Vector2.DOWN.angle_to(dir)
+	point = point.rotated(Vector3.UP, angle)
+	
+	var s := canvas.get_size()
+	var spr_size : Vector2i = spray_texture.get_size()
+	
+	var hor : int = roundi((dec_l * 0.5 + point.x) / dec_l * s.x)
+	var vert : int = roundi((dec_h - point.y) / dec_h * s.y)
+	
+	@warning_ignore("narrowing_conversion")
+	var pos : Vector2i = Vector2i(hor, vert) - Vector2i(spr_size * 0.5)
+	canvas.blit_rect(Rect2i(pos, spr_size), spray_texture)
+	
+	
+	#var space_state := get_world_3d().get_direct_space_state()
+	#print(space_state)
+	#space_state.intersect_point()
+
+
+
+
 
 func draw(collision_point : Vector3):
 	await set_mesh()
@@ -41,6 +126,9 @@ func draw(collision_point : Vector3):
 	mater.albedo_texture = ImageTexture.create_from_image(image_base)
 	mater.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
 	%wall_mesh.set_surface_override_material(0, mater)
+
+func get_overlay_mat() -> ShaderMaterial:
+	return %wall_mesh.material_overlay
 
 #region get uv vector
 

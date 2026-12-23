@@ -75,7 +75,7 @@ func get_borders(gen : Dungeon_Floor_Mesh_Generator):
 	gen.vertex_array = floor_vertex
 
 @export var elevation_line : Curve
-func add_elevation(noise : FastNoiseLite, height : float, flat_zones : Dictionary[Vector3, float]):
+func add_elevation(noise : FastNoiseLite, height : float, flat_zones : Dictionary[Vector3, float], print_wall := false):
 	var generator := Dungeon_Floor_Mesh_Generator.new()
 	get_borders(generator)
 	
@@ -105,7 +105,7 @@ func add_elevation(noise : FastNoiseLite, height : float, flat_zones : Dictionar
 			wall_vertex.append(generator.vertex_array)
 			new_wall.vertex_array = generator.vertex_array
 			new_wall.resolution = resolution
-			new_wall.make_wall(mesh)
+			new_wall.make_wall(mesh, wall, floor_vertex)
 			add_child(new_wall)
 
 func bake_nav():

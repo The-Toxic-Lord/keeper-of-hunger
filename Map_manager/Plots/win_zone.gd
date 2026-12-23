@@ -2,6 +2,8 @@ extends Area3D
 
 class_name Lab_tele
 
+@onready var ded_home: Enemy = $"../Ded_home"
+
 var active := false
 func start():
 	if active:
@@ -39,18 +41,21 @@ func _physics_process(_delta: float) -> void:
 		return
 	
 	if visible_on_screen_notifier_3d.is_on_screen():
+		
+		ded_home.set_to_idle()
 		set_physics_process(false)
 		var disp : Vector3 = player.global_position - skeleton_33.global_position
 		var new_pos : Vector3 = ObjectLink.map_manager.labyrinth.skeleton.global_position + disp
 		new_pos.y = ObjectLink.map_manager.labyrinth.teleport_position.y
 		player.global_position = new_pos
-		ObjectLink.map_manager.labyrinth.activate_entrance()
+		ObjectLink.map_manager.labyrinth.activate(ded_home)
 		
 		for enemy in ObjectLink.map_manager.enemies:
 			enemy.set_physics_process(false)
-			enemy.queue_free()
 		ObjectLink.map_manager.map_holder.hide()
 		ObjectLink.map_manager.pole_holder.hide()
+		
+		
 
 
 

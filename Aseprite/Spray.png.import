@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b4rkwqqyc1u0l"
-path="res://.godot/imported/Title.png-0fdbe37ca3e9f7d480ff038fa3ba23ab.ctex"
+uid="uid://bptcfvtcmwuwg"
+path="res://.godot/imported/Spray.png-daad270072fe6b3fa68cda4fd991e508.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Title.png"
-dest_files=["res://.godot/imported/Title.png-0fdbe37ca3e9f7d480ff038fa3ba23ab.ctex"]
+source_file="res://Aseprite/Spray.png"
+dest_files=["res://.godot/imported/Spray.png-daad270072fe6b3fa68cda4fd991e508.ctex"]
 
 [params]
 

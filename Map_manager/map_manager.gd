@@ -25,6 +25,7 @@ func _ready() -> void:
 	for child in $Patrol_nodes.get_children():
 		patrol_nodes.append(child)
 	
+	ObjectLink.patrol_targets = patrol_nodes
 	ObjectLink.map_manager = self
 	
 	move_poles_collisions()
@@ -36,8 +37,17 @@ func _ready() -> void:
 	await load_fences()
 	await connect_power_to_plots()
 	
-	for c_l in cab_l:
-		c_l.start()
+	for pole in %Just_poles.get_children():
+		for pole_child in pole.get_children():
+			if pole_child.name.find("Cable_loader") < 0:
+				continue
+			pole_child.start()
+	for pole in %Pole_holder.get_children():
+		for pole_child in pole.get_children():
+			if pole_child.name.find("Cable_loader") < 0:
+				continue
+			pole_child.start()
+	
 	
 	await populate_plots()
 	
@@ -294,8 +304,6 @@ func place_plot(home : Plot, node_pos : Node3D):
 	if row % 2 == 0:
 		home.rotation.y = PI
 
-@export var cab_l : Array[Cable_loader] = []
-
 @export_file_path() var story_plots : Array[String] = []
 var occupied : Array[String] = ["21", "19", "1", "42", "41", "47", "48"]
 func load_story_plots():
@@ -457,7 +465,9 @@ func draw_item_map():
 	for v in selected_fence_data:
 		if selected_fence_data[v].fence_image == null:
 			continue
-		map_image.blend_rect(selected_fence_data[v].fence_image.get_image(), Rect2i(0,0,80,80), vec_to_image_coord(v))
+		var im := selected_fence_data[v].fence_image.get_image()
+		im.decompress()
+		map_image.blend_rect(im, Rect2i(0,0,80,80), vec_to_image_coord(v))
 	
 	var temp_image : Image = _map.get_image()
 	temp_image.decompress()

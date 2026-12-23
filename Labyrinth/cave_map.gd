@@ -7,7 +7,7 @@ func start() -> void:
 	await generate_map()
 
 
-var lab_size : Vector2i
+var lab_size : Vector2i = Vector2i(80, 60)
 var lab_rect : Rect2i
 var lab_size_node : Vector2
 var border : Array[Vector2i] = []
@@ -36,7 +36,6 @@ var paths : Array[Path_Data] = []
 @onready var labyrinth_map: Labyrinth_map = %Labyrinth_map
 
 func prepare():
-	lab_size = %Labyrinth_map.get_used_cells().max() + Vector2i(1,1)
 	lab_rect = Rect2i(Vector2i.ZERO, lab_size)
 	lab_size_node = lab_size * 64
 	for v in %Labyrinth_map.get_used_cells():
@@ -70,6 +69,19 @@ func generate_map():
 			for cell in path_data.path:
 				if !path_cells.has(cell):
 					path_cells[cell] = path_data
+	
+	if !check_map_standarts():
+		nodes_connections.clear()
+		nodes_hardness.clear()
+		room_cells.clear()
+		path_cells.clear()
+		paths.clear()
+		flat_zones.clear()
+		border.clear()
+		rooms.clear()
+		passable_cells.clear()
+		await prepare()
+		await generate_map()
 
 func make_noise_generation():
 	var noise_map := FastNoiseLite.new()
@@ -682,6 +694,33 @@ func better_connect_rooms_path(room_1 : Room_Data, room_2 : Room_Data):
 func load_map_data() -> void:
 	await %Labyrinth_map.transfer(nodes_hardness)
 	labyrinth_map.rooms = rooms
+
+func check_map_standarts() -> bool:
+	var a := AStarGrid2D.new()
+	a.region = Rect2i(0,0,lab_size.x,lab_size.y)
+	a.cell_size = Vector2i(1,1)
+	a.default_compute_heuristic = AStarGrid2D.HEURISTIC_CHEBYSHEV
+	a.default_estimate_heuristic = AStarGrid2D.HEURISTIC_CHEBYSHEV
+	a.diagonal_mode = AStarGrid2D.DIAGONAL_MODE_ALWAYS
+	a.update()
+	a.fill_solid_region(a.region)
+	for v in nodes_hardness:
+		if nodes_hardness[v] <= 0:
+			a.set_point_solid(v, true)
+		else:
+			a.set_point_solid(v, false)
+	a.update()
+	
+	for room in rooms:
+		var path := a.get_id_path(room.center, entry_v)
+		if path.is_empty():
+			push_error("not all rooms are connected")
+			print("not all rooms are connected")
+			return false
+	
+	return true
+
+
 
 
 

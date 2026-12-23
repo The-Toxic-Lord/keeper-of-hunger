@@ -10,10 +10,18 @@ Critical:
 	+- labirynth
 	
 	Coprpses models
+		Hunter
 	Sfx:
 		- door stuck
 	Enemy model animations
 	battle plot
+
+hide item in hand when moving another item to that hand
+
+балончик:
+	моделька
+	звук
+	расход
 
 Pickup models:
 	Food

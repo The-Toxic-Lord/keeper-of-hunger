@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dk6n2imgvkjo3"]
+
+[ext_resource type="Shader" uid="uid://b46swqavxpb30" path="res://Labyrinth/Cell/Labyrinth_wall_drawing.tres" id="1_rngh8"]
+[ext_resource type="Texture2D" uid="uid://d2gdrhe61lfkv" path="res://Aseprite/full_fence.png" id="2_3vtky"]
+
+[resource]
+resource_local_to_scene = true
+render_priority = 0
+shader = ExtResource("1_rngh8")
+shader_parameter/Drawing_texture = ExtResource("2_3vtky")

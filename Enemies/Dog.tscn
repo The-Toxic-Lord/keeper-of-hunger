@@ -117,7 +117,12 @@ node_connections = [&"output", 0, &"OneShot", &"walk_blend", 0, &"Animation", &"
 height = 1.5
 radius = 7.0
 
+[sub_resource type="SphereShape3D" id="SphereShape3D_lv5m6"]
+radius = 0.1
+
 [node name="Dog_body" type="CharacterBody3D" unique_id=1825636428]
+collision_layer = 32
+collision_mask = 32
 script = ExtResource("1_y4tpp")
 sprint_speed = 9.0
 attack_distance = 3.0
@@ -130,23 +135,23 @@ step_delay = 0.25
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
 [node name="Skeleton3D" parent="Dog/Armature" parent_id_path=PackedInt32Array(364429937, 1255540747) index="0" unique_id=1143547479]
-bones/0/position = Vector3(-5.075058e-13, 5.97886, -3.599113)
+bones/0/position = Vector3(-3.1272096e-13, 6.1131177, -3.660692)
 bones/0/rotation = Quaternion(0.7478973, -3.1653354e-07, -3.566278e-07, 0.6638144)
 bones/1/rotation = Quaternion(-8.568168e-08, 3.280709e-12, 7.993328e-14, 1)
-bones/2/rotation = Quaternion(-0.13969828, -1.2991815e-07, 7.7871626e-08, 0.9901942)
-bones/3/rotation = Quaternion(0.015534952, 0.03202731, -0.16458082, 0.9857212)
-bones/4/rotation = Quaternion(0.4795175, -0.016508492, 0.15793355, 0.8630455)
-bones/5/rotation = Quaternion(0.47951722, 0.01650931, -0.15793394, 0.8630455)
+bones/2/rotation = Quaternion(-0.16203445, -1.2456434e-07, 1.3183042e-07, 0.9867852)
+bones/3/rotation = Quaternion(0.015758129, -0.0007960705, 0.0040902044, 0.9998672)
+bones/4/rotation = Quaternion(0.4800558, -0.010020879, 0.15083462, 0.8641152)
+bones/5/rotation = Quaternion(0.48005557, 0.010021686, -0.15083499, 0.8641151)
 bones/6/rotation = Quaternion(0.9992315, 5.1537682e-14, -9.529557e-07, -0.039196398)
-bones/8/rotation = Quaternion(0.90047044, -0.07120378, 0.040579356, 0.4271257)
-bones/9/rotation = Quaternion(0.90047044, 0.071204156, -0.04058021, 0.42712554)
-bones/10/position = Vector3(-1.0602615, 2.4068408, -4.6186514)
+bones/8/rotation = Quaternion(0.8911134, -0.0707134, 0.038387094, 0.4465906)
+bones/9/rotation = Quaternion(0.8911134, 0.07071381, -0.038387947, 0.44659033)
+bones/10/position = Vector3(-1.051943, 2.4415293, -4.582228)
 bones/10/rotation = Quaternion(0.9982678, -0.03286022, -0.027197517, -0.040520098)
-bones/11/position = Vector3(1.0602612, 2.40684, -4.6186514)
+bones/11/position = Vector3(1.051943, 2.4415286, -4.582228)
 bones/11/rotation = Quaternion(0.9982678, 0.03286022, 0.027197517, -0.040520098)
-bones/12/position = Vector3(-1.2519674, 2.167955, 3.817201)
+bones/12/position = Vector3(-1.212169, 2.2922947, 3.7618425)
 bones/12/rotation = Quaternion(0.9844658, -0.03459276, 0.105427995, 0.13607149)
-bones/13/position = Vector3(1.2519668, 2.1679559, 3.8172)
+bones/13/position = Vector3(1.2121685, 2.2922957, 3.761842)
 bones/13/rotation = Quaternion(0.9844658, 0.03459276, -0.105427995, 0.13607149)
 bones/14/position = Vector3(-1.051414, 2.443919, -4.5799785)
 bones/14/rotation = Quaternion(-0.69832706, 0.02736213, -0.026733194, 0.7147559)
@@ -227,6 +232,12 @@ volume_db = 0.0
 unit_size = 30.0
 max_distance = 30.0
 max_polyphony = 4
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=77271054]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=1341841228]
+transform = Transform3D(-4.371139e-08, 0, 1, -8.742278e-08, -1, -1.9106855e-15, 1, -8.742278e-08, 4.371139e-08, 5.293956e-23, 0.38700128, 0.0033033658)
+shape = SubResource("SphereShape3D_lv5m6")
 
 [connection signal="body_exited" from="play_dead" to="." method="play_dead_stop"]
 

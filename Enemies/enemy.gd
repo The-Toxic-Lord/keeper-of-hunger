@@ -70,7 +70,7 @@ func start():
 		var tween := create_tween()
 		tween.tween_property(animation_tree, "parameters/play_dead/blend_amount", 0.0, 0.5)
 		await tween.finished
-	patrol_targets = ObjectLink.map_manager.patrol_nodes
+	patrol_targets = ObjectLink.patrol_targets
 	enemy_hsm.initialize(self)
 	enemy_hsm.set_active(true)
 	set_physics_process(true)
@@ -141,8 +141,8 @@ func detect_player():
 	player_detected = false
 
 func set_new_patrol_target():
-	if target and (target.global_position - global_position).length() > 1.0 and target != ObjectLink.player:
-		return
+	#if target and (target.global_position - global_position).length() > 1.0 and target != ObjectLink.player:
+	#	return
 	target = patrol_targets.pick_random()
 	while true:
 		if (target.global_position - global_position).length() > 1.0:
@@ -245,7 +245,8 @@ func handle_step_sfx(delta : float, speed := 0.0):
 		until_next_step = step_delay
 		footsteps.play()
 
-
+func set_to_idle():
+	enemy_hsm.change_active_state(idle)
 
 
 
