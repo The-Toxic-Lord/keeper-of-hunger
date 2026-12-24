@@ -1,6 +1,4 @@
 
-крось на трупы можно добавить шейдером с зависимьстью от положения вертекса
-
 Critical:
 	
 	-- enemy light detect
@@ -13,15 +11,10 @@ Critical:
 		Hunter
 	Sfx:
 		- door stuck
-	Enemy model animations
 	battle plot
 
-Pickup models:
-	Food
-
-Char model
-
-Car models
+altars
+point arrows
 
 camera FOV sprint
 

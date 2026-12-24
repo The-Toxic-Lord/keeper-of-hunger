@@ -7,6 +7,7 @@
 [ext_resource type="Material" uid="uid://ctnc5iaf5g7wr" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_22-128x128.tres" id="4_nlamp"]
 [ext_resource type="Texture2D" uid="uid://k6763tvuy1mv" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Tiny Texture Pack - 128x128/128x128/Wood/Wood_22-128x128.png" id="5_61prd"]
 [ext_resource type="Texture2D" uid="uid://cmsukardwliyj" path="res://Blender/skeleton33_albedo_indexed.webp" id="6_lwxxa"]
+[ext_resource type="PackedScene" uid="uid://dedg4rx10gc2b" path="res://Labyrinth/Explorer.tscn" id="8_b5yc5"]
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_vrhms"]
 frequency = 0.0314
@@ -1000,3 +1001,5 @@ aabb = AABB(-0.26985264, -1.722913, -1.4274718, 0.5397053, 3.445826, 2.8549435)
 
 [node name="cell_holder" type="Node3D" parent="." unique_id=1061464457]
 visible = false
+
+[node name="Explorer" parent="." unique_id=1178513026 instance=ExtResource("8_b5yc5")]

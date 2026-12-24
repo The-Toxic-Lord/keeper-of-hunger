@@ -89,7 +89,16 @@ func draw_spray(collision_point : Vector3):
 	#print(space_state)
 	#space_state.intersect_point()
 
-
+func draw_decal(texture : Texture2D):
+	if decal == null:
+		await spawn_decal(global_position + decal_pos)
+		await set_mesh()
+		spray_texture = load("uid://bptcfvtcmwuwg")
+		await get_tree().process_frame
+	
+	var canv_size := canvas.get_size()
+	var text_size := texture.get_size()
+	canvas.blit_rect(Rect2(canv_size/2 - text_size/2, text_size), texture)
 
 
 

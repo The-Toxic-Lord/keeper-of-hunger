@@ -14,6 +14,7 @@ var mesh_changed := false
 var ceil_vertex : PackedVector3Array
 var wall_vertex : Array = []
 var resolution : int
+var walls : Array[Labyrinth_Wall] = []
 
 func make_mesh(corner_hardness : Dictionary[Vector2i, float], count : int,
  height : float, cell_size : float,
@@ -75,7 +76,7 @@ func get_borders(gen : Dungeon_Floor_Mesh_Generator):
 	gen.vertex_array = floor_vertex
 
 @export var elevation_line : Curve
-func add_elevation(noise : FastNoiseLite, height : float, flat_zones : Dictionary[Vector3, float], print_wall := false):
+func add_elevation(noise : FastNoiseLite, height : float, flat_zones : Dictionary[Vector3, float]):
 	var generator := Dungeon_Floor_Mesh_Generator.new()
 	get_borders(generator)
 	
@@ -107,6 +108,7 @@ func add_elevation(noise : FastNoiseLite, height : float, flat_zones : Dictionar
 			new_wall.resolution = resolution
 			new_wall.make_wall(mesh, wall, floor_vertex)
 			add_child(new_wall)
+			walls.append(new_wall)
 
 func bake_nav():
 	$NavigationRegion3D.bake_navigation_mesh()

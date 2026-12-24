@@ -237,8 +237,6 @@ func play_dead_stop(body: Node3D) -> void:
 var until_next_step := 0.5
 @export var step_delay := 0.5
 func handle_step_sfx(delta : float, speed := 0.0):
-	if !is_on_floor():
-		return
 	if speed == 0.0:
 		return
 	var value := 1.0

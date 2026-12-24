@@ -68,6 +68,7 @@ func start():
 				var cell_s : Cell_mk4 = cell.instantiate()
 				cell_holder.add_child(cell_s)
 				cells[Vector2i(x, y)] = cell_s
+				cell_s.name = str(Vector2i(x, y))
 				cell_s.position = Vector3(cell_size * x, 0, cell_size * y)
 				await cell_s.make_mesh(corner_hardness, count, max_height, cell_size, 4)
 				await get_tree().physics_frame
@@ -81,6 +82,7 @@ func start():
 		var cell_s : Cell_mk4 = cell.instantiate()
 		cell_holder.add_child(cell_s)
 		cells[Vector2i(v.x, v.y)] = cell_s
+		cell_s.name = str(Vector2i(v.x, v.y))
 		cell_s.position = Vector3(cell_size * v.x, 0, cell_size * v.y)
 		var neib : Dictionary[Vector2i, Cell_mk4] = {}
 		for vv in neighbours_side:
@@ -92,7 +94,7 @@ func start():
 	
 	for cell_s : Cell_mk4 in cells.values():
 		if cell_s == cells.values()[0]:
-			await cell_s.add_elevation(noise, 3, flat_zones, true)
+			await cell_s.add_elevation(noise, 3, flat_zones)
 			continue
 		await cell_s.add_elevation(noise, 3, flat_zones)
 		await get_tree().physics_frame
@@ -100,6 +102,7 @@ func start():
 	
 	nav.bake_navigation_mesh()
 	print("labirinth finished")
+	find_explorer_place()
 	#ObjectLink.player.global_position = teleport_position
 
 func vec2_to_vec3_pos(v : Vector2) -> Vector3:
@@ -110,12 +113,13 @@ func activate(_ded : Enemy):
 	ded = _ded
 	entrance.show()
 	ObjectLink.patrol_targets = patrol_targets
+	ObjectLink.map_manager.patrol_nodes = patrol_targets
 	for child in entrance.get_children():
 		child.set_physics_process(true)
 	ded.reparent(self)
 	ded.position = patrol_targets[1].position
 	ded.patrol_targets = patrol_targets
-	await get_tree().create_timer(5).timeout
+	await get_tree().create_timer(30).timeout
 	ded.set_physics_process(true)
 	ded.walk_speed = 3
 	ded.sprint_speed = 8
@@ -130,7 +134,44 @@ func calculate_patrol_targets():
 		patrol_targets.append(node)
 
 func find_explorer_place():
-	pass
+	var room : Room_Data = map.rooms[0]
+	var possible_cells := room.get_cell_border()
+	var center : Vector2i = room.center
+	
+	for v in [Vector2i.RIGHT, Vector2i.RIGHT * 2, Vector2i.RIGHT * 3, 
+		Vector2i.RIGHT * 4, Vector2i.RIGHT * 5, Vector2i.RIGHT * 6,\
+		Vector2i.RIGHT * 2 + Vector2i.UP, Vector2i.RIGHT * 2 + Vector2i.DOWN,\
+		Vector2i.RIGHT * 3 + Vector2i.UP, Vector2i.RIGHT * 3 + Vector2i.DOWN,\
+		Vector2i.RIGHT * 4 + Vector2i.UP, Vector2i.RIGHT * 4 + Vector2i.DOWN,\
+		Vector2i.RIGHT * 5 + Vector2i.UP, Vector2i.RIGHT * 5 + Vector2i.DOWN,
+		Vector2i.RIGHT * 6 + Vector2i.UP, Vector2i.RIGHT * 6 + Vector2i.DOWN]:
+			possible_cells.erase(center + v)
+	
+	var selected_cell : Vector2i
+	while true:
+		selected_cell = possible_cells.pick_random()
+		var cell_mk4 := cells[selected_cell]
+		if cell_mk4.walls.size() in [0, 2]:
+			possible_cells.erase(selected_cell)
+			continue
+		if cell_mk4.walls[0].dec_l < 1.0:
+			possible_cells.erase(selected_cell)
+			continue
+		break
+	
+	var _cell := cells[selected_cell]
+	var wall : Labyrinth_Wall = _cell.walls[0]
+	var pos := wall.decal_pos
+	var dir := wall.dir
+	
+	var angle : float = Vector2.RIGHT.angle_to(dir)
+	
+	var node : Node3D = $Explorer
+	node.reparent(_cell)
+	node.position = pos
+	node.rotate_y(-angle)
+	
+	wall.draw_decal(load("uid://vanhee2tvofe"))
 
 
 
