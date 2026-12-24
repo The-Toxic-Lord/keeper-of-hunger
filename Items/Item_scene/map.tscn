@@ -1,0 +1,75 @@
+[gd_scene format=4 uid="uid://dmfhvlw5xjshx"]
+
+[ext_resource type="Script" uid="uid://br3qffra5n7hp" path="res://Items/Item_scene/map.gd" id="1_fuqfo"]
+[ext_resource type="Resource" uid="uid://duvyipberxnbl" path="res://Items/Item_data/map.tres" id="2_5qm50"]
+[ext_resource type="Texture2D" uid="uid://blblthneksfw7" path="res://icon.svg" id="3_03jjm"]
+[ext_resource type="Shader" uid="uid://s0py1pqf2odx" path="res://Items/Item_scene/map.gdshader" id="3_5qm50"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_wm24q"]
+render_priority = 0
+shader = ExtResource("3_5qm50")
+shader_parameter/albedo = Color(1, 1, 1, 1)
+shader_parameter/texture_albedo = ExtResource("3_03jjm")
+shader_parameter/albedo_texture_size = Vector2i(128, 128)
+shader_parameter/point_size = 1.0
+shader_parameter/roughness = 1.0
+shader_parameter/metallic_texture_channel = Vector4(1, 0, 0, 0)
+shader_parameter/specular = 0.5
+shader_parameter/metallic = 0.0
+shader_parameter/emission = Color(0, 0, 0, 1)
+shader_parameter/emission_energy = 0.0
+shader_parameter/uv1_scale = Vector3(1, 1, 1)
+shader_parameter/uv1_offset = Vector3(0, 0, 0)
+shader_parameter/uv2_scale = Vector3(1, 1, 1)
+shader_parameter/uv2_offset = Vector3(0, 0, 0)
+shader_parameter/z_clip_scale = 1.0
+shader_parameter/angle = 1.571
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_5vpbi"]
+_surfaces = [{
+"aabb": AABB(-1, 0, -1, 2, 0.025415698, 2),
+"format": 34896613377,
+"index_count": 18,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAAAAIABAACAAUABgAEAAUABgAFAAcA"),
+"name": "Plane_1",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAD//1VVAAD//wAAAAAAAP////9VVQAAAAAAAAAAAAAAAAAAqaoAAP//AACpqgAAAAB9nv//AAD//32e//8AAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_1u514"]
+resource_name = "Note_Plane"
+_surfaces = [{
+"aabb": AABB(-1, 0, -1, 2, 0.025415698, 2),
+"attribute_data": PackedByteArray("AABVVf//AAD//1RVAAAAAAAA/////6mq/////wAAqqoAAKqq//9UVf//qaoAAFVV"),
+"format": 34896613399,
+"index_count": 18,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkA"),
+"material": SubResource("ShaderMaterial_wm24q"),
+"name": "Plane_1",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 12,
+"vertex_data": PackedByteArray("AAD//1VVjMH//wAAAACMwf////9VVYzBAAAAAAAAjMEAAH2e///1wP//AACpqvXA//99nv//9cAAAAAAqar1wAAAAACpqnG+/////1VVcb7//wAAqapxvgAA//9VVXG+////f////3////9/////f////3////9/////f////3////9/////f////3////9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_5vpbi")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fuqfo"]
+size = Vector3(0.33306885, 0.04876709, 0.46679688)
+
+[node name="Item_scene" type="Area3D" unique_id=1203472965 node_paths=PackedStringArray("meshs_inst")]
+script = ExtResource("1_fuqfo")
+meshs_inst = [NodePath("Plane")]
+item_data = ExtResource("2_5qm50")
+metadata/_custom_type_script = "uid://dxp5vtsuxw5o6"
+
+[node name="Plane" type="MeshInstance3D" parent="." unique_id=979975420]
+transform = Transform3D(0.15, 0, 0, 0, 1, 0, 0, 0, 0.2, 0, 0, 0)
+mesh = SubResource("ArrayMesh_1u514")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1461590048]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.001373291, 0.0128479, 0.0009765625)
+shape = SubResource("BoxShape3D_fuqfo")

@@ -16,7 +16,7 @@ class_name Map_manager
 
 @onready var cave_map: Cave_map = %Cave_map
 @onready var labyrinth: Labyrinth = $Labyrinth
-
+@onready var map_viewport: SubViewport = $SubViewport
 
 func _ready() -> void:
 	if Engine.is_editor_hint():
@@ -81,7 +81,6 @@ func _ready() -> void:
 	draw_item_map()
 	
 	generate_labyrinth()
-
 
 @export var fences_data : Array[Fence_data] = []
 @export var fence_gen : PackedScene

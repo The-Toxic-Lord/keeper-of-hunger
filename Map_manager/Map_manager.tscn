@@ -44,6 +44,7 @@
 [ext_resource type="PackedScene" uid="uid://r0s3igm0ijyc" path="res://Labyrinth/cave_map.tscn" id="42_1xg14"]
 [ext_resource type="PackedScene" uid="uid://bwa17rep83ng4" path="res://Items/Item_scene/Spraycan.tscn" id="43_8or8f"]
 [ext_resource type="PackedScene" uid="uid://drkvx5s237x6h" path="res://Items/Item_scene/flashlight.tscn" id="44_mikp7"]
+[ext_resource type="PackedScene" uid="uid://dmfhvlw5xjshx" path="res://Items/Item_scene/map.tscn" id="45_tt2e8"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2ea6k"]
 ground_bottom_color = Color(0.89363503, 0.859194, 0.8207843, 1)
@@ -2496,10 +2497,6 @@ shape = SubResource("BoxShape3D_8nxx6")
 [node name="Labyrinth" parent="." unique_id=1292713417 instance=ExtResource("41_pcuwa")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -50, 0)
 
-[node name="Cave_map" parent="." unique_id=658480044 instance=ExtResource("42_1xg14")]
-unique_name_in_owner = true
-visible = false
-
 [node name="Flashlight" parent="." unique_id=1903158362 instance=ExtResource("43_8or8f")]
 transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 2.3304448, 0.0514645, -0.13799381)
 trans = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 2.3304448, 0.0514645, -0.13799381)
@@ -2507,5 +2504,16 @@ trans = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 2.3304448, 0.0514
 [node name="Flashlight2" parent="." unique_id=2051779066 instance=ExtResource("44_mikp7")]
 transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 4.09, 0.08281779, 0.131)
 trans = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 4.09, 0.08281779, 0.131)
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=863250279]
+size = Vector2i(1920, 1080)
+render_target_update_mode = 4
+
+[node name="Cave_map" parent="SubViewport" unique_id=658480044 instance=ExtResource("42_1xg14")]
+unique_name_in_owner = true
+
+[node name="Item_scene" parent="." unique_id=1203472965 instance=ExtResource("45_tt2e8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0288544, 0, 0.2134515)
+trans = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0288544, 0, 0.2134515)
 
 [connection signal="stage_change" from="Managers/Weather_manager" to="." method="_on_weather_manager_stage_change"]

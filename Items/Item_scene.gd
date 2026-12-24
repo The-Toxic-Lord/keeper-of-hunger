@@ -66,16 +66,24 @@ func drop():
 	for mesh_inst in meshs_inst:
 		var mesh : ArrayMesh = mesh_inst.mesh
 		for i in mesh.get_surface_count():
-			var mat : StandardMaterial3D = mesh.surface_get_material(i)
-			mat.use_z_clip_scale = false
+			if mesh.surface_get_material(i) is StandardMaterial3D:
+				var mat : StandardMaterial3D = mesh.surface_get_material(i)
+				mat.use_z_clip_scale = false
+			else:
+				var mat : ShaderMaterial = mesh.surface_get_material(i)
+				mat.set_shader_parameter("z_clip_scale", 1.0)
 
 func pick_up():
 	for mesh_inst in meshs_inst:
 		var mesh : ArrayMesh = mesh_inst.mesh
 		for i in mesh.get_surface_count():
-			var mat : StandardMaterial3D = mesh.surface_get_material(i)
-			mat.use_z_clip_scale = true
-			mat.z_clip_scale = 0.9
+			if mesh.surface_get_material(i) is StandardMaterial3D:
+				var mat : StandardMaterial3D = mesh.surface_get_material(i)
+				mat.use_z_clip_scale = true
+				mat.z_clip_scale = 0.9
+			else:
+				var mat : ShaderMaterial = mesh.surface_get_material(i)
+				mat.set_shader_parameter("z_clip_scale", 0.9)
 
 func activate():
 	if sfx_player:

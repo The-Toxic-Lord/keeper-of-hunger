@@ -35,6 +35,12 @@ var paths : Array[Path_Data] = []
 
 @onready var labyrinth_map: Labyrinth_map = %Labyrinth_map
 
+#func _ready() -> void:
+	#await prepare()
+	#await generate_map()
+	#var node: map_drawer = $Node2D
+	#node.start(self)
+
 func prepare():
 	lab_rect = Rect2i(Vector2i.ZERO, lab_size)
 	lab_size_node = lab_size * 64
@@ -82,6 +88,8 @@ func generate_map():
 		passable_cells.clear()
 		await prepare()
 		await generate_map()
+	var node: map_drawer = $Node2D
+	node.start(self)
 
 func make_noise_generation():
 	var noise_map := FastNoiseLite.new()
