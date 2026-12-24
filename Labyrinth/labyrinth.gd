@@ -39,9 +39,14 @@ func prep(e_v : Vector2i, _map : Labyrinth_map, _flat_zones : Dictionary[Vector2
 	map = _map
 	#noise.frequency = 0.01
 	noise.seed = randi()
+	var i := 0
 	for v in _flat_zones:
+		if i not in [0,1, _flat_zones.size()-1]:
+			i += 1
+			continue
 		var v3 := vec2_to_vec3_pos(v)
 		flat_zones[v3] = _flat_zones[v]
+		i += 1
 
 func start():
 	var hardness : Dictionary[Vector2i, float] = map.get_hardness()
@@ -123,6 +128,17 @@ func calculate_patrol_targets():
 		add_child(node)
 		node.position = pos
 		patrol_targets.append(node)
+
+func find_explorer_place():
+	pass
+
+
+
+
+
+
+
+
 
 
 

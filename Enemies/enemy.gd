@@ -143,11 +143,16 @@ func detect_player():
 func set_new_patrol_target():
 	#if target and (target.global_position - global_position).length() > 1.0 and target != ObjectLink.player:
 	#	return
-	target = patrol_targets.pick_random()
-	while true:
-		if (target.global_position - global_position).length() > 1.0:
-			break
+	if dies_on_hit:
 		target = patrol_targets.pick_random()
+		while true:
+			if (target.global_position - global_position).length() > 1.0:
+				break
+			target = patrol_targets.pick_random()
+	else:
+		target = ObjectLink.map_manager.find_patrol_node_closest()
+		if (target.global_position - global_position).length() < 10.0:
+			target = patrol_targets.pick_random()
 	set_target(target.global_position)
 	nav_target_reached = false
 

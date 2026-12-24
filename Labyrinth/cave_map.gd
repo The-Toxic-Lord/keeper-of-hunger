@@ -36,10 +36,10 @@ var paths : Array[Path_Data] = []
 @onready var labyrinth_map: Labyrinth_map = %Labyrinth_map
 
 #func _ready() -> void:
-	#await prepare()
-	#await generate_map()
-	#var node: map_drawer = $Node2D
-	#node.start(self)
+#	await prepare()
+#	await generate_map()
+#	var node: map_drawer = $Node2D
+#	node.start(self)
 
 func prepare():
 	lab_rect = Rect2i(Vector2i.ZERO, lab_size)
@@ -51,6 +51,10 @@ func prepare():
 func generate_map():
 	await make_noise_generation()
 	await pick_entry_exit_points()
+	
+	var main_room_border : Array[Vector2i] = rooms[1].get_outer_border()
+	for v in main_room_border:
+		set_cell(v, -1)
 	
 	await make_main_path()
 	
@@ -119,7 +123,7 @@ func pick_entry_exit_points():
 	#%Exit_lb.position = Vector2(cell_size*0.5+v.x*cell_size + (cell_size-%Exit_lb.size.x)/2,cell_size*0.5+v.y*cell_size + (cell_size-%Exit_lb.size.y)/2)
 	exit_v = v
 
-func make_room(cell : Vector2i, size : int, make_flat_zone := false, forse_main := false):
+func make_room(cell : Vector2i, size : int, make_flat_zone := true, forse_main := false):
 	var room : Array[Vector2i] = [cell]
 	var border_cells : Array[Vector2i] = []
 	var border_cells_weight : Dictionary[Vector2i, float] = {}
