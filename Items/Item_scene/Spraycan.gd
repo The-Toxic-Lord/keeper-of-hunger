@@ -9,9 +9,9 @@ var ray : RayCast3D
 func _ready() -> void:
 	super()
 	set_physics_process(false)
-	ray = ObjectLink.player.interact_check
 	if Engine.is_editor_hint():
 		return
+	ray = ObjectLink.player.interact_check
 	if item_data.loaded:
 		return
 	item_data.charge = energy
@@ -26,8 +26,11 @@ func load_data():
 	energy = item_data.charge
 	discharge_speed = item_data.rate
 
+@onready var animation_player: AnimationPlayer = $Spraycan/AnimationPlayer
+
 func activate():
 	super()
+	animation_player.play("Start")
 	set_physics_process(true)
 	var hand := get_hand()
 	match hand:
@@ -41,6 +44,8 @@ func _input(event: InputEvent) -> void:
 	if event_check == "":
 		return
 	if event.is_action_released(event_check):
+		sfx_player.stop()
+		animation_player.play("Stop")
 		set_physics_process(false)
 		event_check = ""
 

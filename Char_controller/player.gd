@@ -270,6 +270,8 @@ func item_moved(item_slot_from : Item_slot, item_slot_to : Item_slot, item : Ite
 	if item_slot_from in [ObjectLink.hand_left, ObjectLink.hand_right]:
 		# if item moved to other hand
 		if item_slot_to in [ObjectLink.hand_left, ObjectLink.hand_right]:
+			if !item_slot_to.item_data.is_empty():
+				item_slot_to.item_data.back().item_node.hide()
 			var hand_to : Node3D = get_hand_from_slot(item_slot_to)
 			await pick_up_item(hand_to, item.item_node)
 		# if item moved to bag
@@ -281,7 +283,10 @@ func item_moved(item_slot_from : Item_slot, item_slot_to : Item_slot, item : Ite
 		# from bag to hand
 		if item_slot_to in [ObjectLink.hand_left, ObjectLink.hand_right]:
 			var hand_to : Node3D = get_hand_from_slot(item_slot_to)
-			await remove_item(hand_to)
+			if !item_slot_to.item_data.is_empty():
+				await remove_item(hand_to, item_slot_to.item_data.back())
+			else:
+				await remove_item(hand_to)
 			await hand_back(hand_to, item)
 	can_move_items = true
 

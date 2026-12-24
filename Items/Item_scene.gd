@@ -25,6 +25,7 @@ func _ready() -> void:
 		set_collision_mask_value(3, true)
 		if find_child("AudioStreamPlayer3D") != null:
 			sfx_player = find_child("AudioStreamPlayer3D")
+			sfx_player.bus = "Sfx"
 		if get_parent().name.find("Hand") >= 0:
 			item_data.item_node = self
 			return
