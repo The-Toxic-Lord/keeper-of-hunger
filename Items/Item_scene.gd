@@ -90,8 +90,8 @@ func activate():
 		sfx_player.play()
 
 func remove_item():
-	item_data.item_slot.remove_item()
-	queue_free()
+	var hand := get_hand()
+	ObjectLink.player.hand_remove_item(hand)
 
 func get_oposite_hand() -> Item_slot:
 	if item_data.item_slot == ObjectLink.hand_left:

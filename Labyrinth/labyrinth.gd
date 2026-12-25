@@ -41,7 +41,7 @@ func prep(e_v : Vector2i, _map : Labyrinth_map, _flat_zones : Dictionary[Vector2
 	noise.seed = randi()
 	var i := 0
 	for v in _flat_zones:
-		if i not in [0,1, _flat_zones.size()-1]:
+		if i not in [0,1]:#_flat_zones.size()-1
 			i += 1
 			continue
 		var v3 := vec2_to_vec3_pos(v)
@@ -51,7 +51,6 @@ func prep(e_v : Vector2i, _map : Labyrinth_map, _flat_zones : Dictionary[Vector2
 func start():
 	var hardness : Dictionary[Vector2i, float] = map.get_hardness()
 	size = map.get_size()
-	
 	calculate_patrol_targets()
 	teleport_position = vec2_to_vec3_pos(entry_v + Vector2i(1, 0)) + global_position + Vector3(0, 0.125, 0)
 	entrance.global_position = teleport_position
@@ -71,7 +70,7 @@ func start():
 				cell_s.name = str(Vector2i(x, y))
 				cell_s.position = Vector3(cell_size * x, 0, cell_size * y)
 				await cell_s.make_mesh(corner_hardness, count, max_height, cell_size, 4)
-				await get_tree().physics_frame
+				await get_tree().process_frame
 			elif count == 3:
 				three_hollow_cells.append(Vector2i(x, y))
 	
@@ -90,19 +89,21 @@ func start():
 				if cells[v+vv].mesh_changed:
 					neib[vv] = cells[v+vv]
 		await cell_s.make_mesh(corner_hardness, 3, max_height, cell_size, 4, neib)
-		await get_tree().physics_frame
+		await get_tree().process_frame
 	
 	for cell_s : Cell_mk4 in cells.values():
 		if cell_s == cells.values()[0]:
 			await cell_s.add_elevation(noise, 3, flat_zones)
 			continue
 		await cell_s.add_elevation(noise, 3, flat_zones)
-		await get_tree().physics_frame
+		await get_tree().process_frame
 	
 	
 	nav.bake_navigation_mesh()
 	print("labirinth finished")
-	find_explorer_place()
+	await find_explorer_place()
+	await move_altars()
+	#await place_arrows()
 	#ObjectLink.player.global_position = teleport_position
 
 func vec2_to_vec3_pos(v : Vector2) -> Vector3:
@@ -123,6 +124,16 @@ func activate(_ded : Enemy):
 	ded.set_physics_process(true)
 	ded.walk_speed = 3
 	ded.sprint_speed = 8
+	ded.stun_time = 5.0
+	ObjectLink.map_manager.ambient.stop()
+	ObjectLink.map_manager.ambient.stream = preload("uid://djlwcpsrvl0pn")
+	ObjectLink.map_manager.ambient.play()
+	
+	var player : Player = ObjectLink.player
+	player.walk_speed = 2.0
+	player.sprint_speed = 6.0
+	player.crouch_speed = 1.0
+	
 
 func calculate_patrol_targets():
 	patrol_targets = []
@@ -173,10 +184,80 @@ func find_explorer_place():
 	
 	wall.draw_decal(load("uid://vanhee2tvofe"))
 
+func move_altars():
+	var a := AStarGrid2D.new()
+	a.region = Rect2i(0,0,map.lab_size.x,map.lab_size.y)
+	a.cell_size = Vector2i(1,1)
+	a.default_compute_heuristic = AStarGrid2D.HEURISTIC_CHEBYSHEV
+	a.default_estimate_heuristic = AStarGrid2D.HEURISTIC_CHEBYSHEV
+	a.diagonal_mode = AStarGrid2D.DIAGONAL_MODE_ALWAYS
+	a.update()
+	for v in map.nodes_hardness:
+		if map.nodes_hardness[v] <= 0:
+			a.set_point_solid(v, true)
+		else:
+			a.set_point_solid(v, false)
+	a.update()
+	
+	var altar_positions : Array[Vector2i] = [map.rooms[0].center]
+	var altars : Array[Altar] = []
+	for alt in $Altars.get_children():
+		altars.append(alt)
+		var dist : Dictionary[Vector2i, Dictionary] = {}
+		for pos in altar_positions:
+			dist[pos] = {}
+			for room in map.rooms:
+				if room.center in altar_positions:
+					continue
+				var path := a.get_id_path(pos, room.center)
+				dist[pos][room.center] = path.size()
+		
+		var selected_cell : Vector2i
+		var max_sum := 0
+		for room in map.rooms:
+			if room.center in altar_positions:
+				continue
+			var sum_dist := 0
+			for pos in altar_positions:
+				sum_dist += dist[pos][room.center]
+			
+			if sum_dist > max_sum:
+				max_sum = sum_dist
+				selected_cell = room.center
+		
+		altar_positions.append(selected_cell)
+	
+	for i in altar_positions.size()-1:
+		var altar := altars[i]
+		altar_cells.append(altar_positions[i+1])
+		altar.global_position = cells[altar_positions[i+1]].global_position
+		altar.global_position.y += cells[altar_positions[i+1]].cell_height
 
+var altar_cells : Array[Vector2i] = []
 
-
-
+func place_arrows():
+	for room in map.rooms:
+		if room.center in altar_cells:
+			continue
+		var pos_cells := room.get_cell_border()
+		var exits := room.get_exits()
+		neighbours_side.shuffle()
+		for n_v in neighbours_side:
+			if !pos_cells.has(n_v + exits[0]):
+				continue
+			var _cell : Cell_mk4 = cells[n_v + exits[0]]
+			if _cell.walls.is_empty():
+				continue
+			var dir : Vector2 = - n_v
+			var wall_dir := _cell.walls[0].dir
+			print(exits[0])
+			print(n_v + exits[0])
+			print(dir)
+			print(wall_dir)
+			print(dir.angle_to(wall_dir))
+			print()
+			break
+	
 
 
 

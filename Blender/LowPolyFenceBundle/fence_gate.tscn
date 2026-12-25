@@ -26,10 +26,3 @@ mesh = ExtResource("4_jutpf")
 [node name="entity_0_brush_0_collision_shape" type="CollisionShape3D" parent="Door" unique_id=709173979]
 transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -2.0075922, 0.7441406, -0.009210153)
 shape = SubResource("BoxShape3D_vbp46")
-
-[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="Door" unique_id=1211516531]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 0)
-height = 2.0
-vertices = PackedVector3Array(2, 0, 0.1, 2, 0, -0.1, -2, 0, -0.1, -2, 0, 0.1)
-affect_navigation_mesh = true
-carve_navigation_mesh = true

@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://bhldqf2fua223" path="res://Map_manager/Door/Door_test.gd" id="2_pick3"]
 [ext_resource type="Material" uid="uid://cab7ohkhttkrr" path="res://Trenchbroom/textures/fcidade/PSX-Textures/C_soft/metal/Metal011.tres" id="2_teuvo"]
 [ext_resource type="AudioStream" uid="uid://cdt5le2uuwggo" path="res://Sound/Horror Sound Library/Horror Sound Library/Wav/Gate_Open_00.wav" id="4_pick3"]
+[ext_resource type="AudioStream" uid="uid://df7kk8sqgkahm" path="res://Sound/SFX/metal_09.ogg" id="5_mj5np"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_pick3"]
 _surfaces = [{
@@ -79,4 +80,10 @@ shape = SubResource("ConvexPolygonShape3D_vjgut")
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Door" unique_id=763893203]
 stream = ExtResource("4_pick3")
 volume_db = -12.0
+bus = &"Sfx"
+
+[node name="stuck" type="AudioStreamPlayer3D" parent="Door" unique_id=501335079]
+stream = ExtResource("5_mj5np")
+volume_db = -12.0
+max_polyphony = 2
 bus = &"Sfx"

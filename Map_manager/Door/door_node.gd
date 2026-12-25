@@ -34,8 +34,8 @@ func _ready() -> void:
 	set_door_data()
 	door.open.connect(open_pass)
 	door.close.connect(close_pass)
-	if keypad != null and keyword != "":
-		set_keyword()
+	if keyword != "":
+		set_keyword(keyword)
 
 func set_rot(value : float):
 	if !Engine.is_editor_hint() or !door:
@@ -79,10 +79,15 @@ func open_pass():
 func close_pass():
 	close.emit()
 
-@export var keypad : Keypad
+@export var keypads : Array[Keypad] = []
 @export var keyword : String
-func set_keyword():
+func set_keypad(keypad : Keypad):
 	keypad.keyword = keyword
+
+func set_keyword(key : String):
+	keyword = key
+	for keypad in keypads:
+		set_keypad(keypad)
 
 
 

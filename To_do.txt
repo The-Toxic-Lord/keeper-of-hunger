@@ -5,16 +5,16 @@ Critical:
 	
 	\\\\
 	
-	+- labirynth
-	
 	Coprpses models
 		Hunter
 	Sfx:
 		- door stuck
 	battle plot
 
-altars
-point arrows
+-- point arrows
+
++- выбивание дверей
+jump sound
 
 camera FOV sprint
 

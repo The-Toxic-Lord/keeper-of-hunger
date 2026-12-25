@@ -311,7 +311,7 @@ func load_story_plots():
 	#print(st)
 	var plot : Plot = spawn_plot_path(v, 0)
 	selected_plots_data[v] = plot
-	plot.doors[0].keypad.keyword = st+st+st
+	plot.doors[0].set_keyword(st+st+st)
 	var st_gr : String = "Transformator_switch_"
 	match v.y:
 		0,1,2:

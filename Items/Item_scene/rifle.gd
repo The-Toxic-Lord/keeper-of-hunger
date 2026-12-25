@@ -1,5 +1,7 @@
 @tool extends Item_scene
 
+class_name Rifle
+
 @export var charges := 5
 @onready var trail_start: Node3D = $Trail_start
 
@@ -31,7 +33,7 @@ func activate():
 	ray_pos.queue_free()
 	if !result.has("collider"):
 		return
-	if result["collider"] is Enemy:
+	if result["collider"] is Enemy or result["collider"] is Altar:
 		result["collider"].hit()
 	#elif result["collider"] is Win:
 	#	result["collider"].start()

@@ -11,6 +11,7 @@ func _enter() -> void:
 	enemy.idling = true
 
 func _exit() -> void:
+	await enemy.set_new_patrol_target()
 	enemy.until_attack = 0.0
 	enemy.energy_left = enemy.energy
 	enemy.idling = false

@@ -6,6 +6,7 @@
 [ext_resource type="Material" uid="uid://bs5nvn1xfwphm" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/DiamondPlate008C.tres" id="3_8im7v"]
 [ext_resource type="Texture2D" uid="uid://c3ic2c4l7eux0" path="res://Trenchbroom/textures/fcidade/PSX Textures Vol 2 Sampler/A_classic/metal-extra/MetalWalkway006.png" id="4_2aaha"]
 [ext_resource type="AudioStream" uid="uid://cdt5le2uuwggo" path="res://Sound/Horror Sound Library/Horror Sound Library/Wav/Gate_Open_00.wav" id="6_1ccxk"]
+[ext_resource type="AudioStream" uid="uid://df7kk8sqgkahm" path="res://Sound/SFX/metal_09.ogg" id="7_7h7l7"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_m8u4e"]
 size = Vector3(0.27716064, 0.79833984, 0.673584)
@@ -60,11 +61,11 @@ _surfaces = [{
 "vertex_data": PackedByteArray("AAAAAAAAQEAAAKC/AACAvgAAQEAAAKC/AACAvgAAAAAAAKC/AAAAAAAAAAAAAKC/AACAvgAAAAAAAEA/AACAvgAAAAAAAKC/AACAvgAAQEAAAKC/AACAvgAAQEAAAEA/AACAvgAAAAAAAEA/AAAAAAAAAAAAAEA/AAAAAAAAAAAAAKC/AACAvgAAAAAAAKC/AACAvgAAQEAAAEA/AACAvgAAQEAAAKC/AAAAAAAAQEAAAKC/AAAAAAAAQEAAAEA/AAAAAAAAQEAAAEA/AAAAAAAAQEAAAKC/AAAAAAAAAAAAAKC/AAAAAAAAAAAAAEA/AAAAAAAAAAAAAEA/AACAvgAAAAAAAEA/AACAvgAAQEAAAEA/AAAAAAAAQEAAAEA/AACAPgAAoD8AAEC/AAAAAAAAoD8AAEC/AAAAAAAAQD8AAEC/AACAPgAAQD8AAEC/AAAAAAAAQD8AAAC/AAAAAAAAQD8AAEC/AAAAAAAAoD8AAEC/AAAAAAAAoD8AAAC/AAAAAAAAQD8AAAC/AACAPgAAQD8AAAC/AACAPgAAQD8AAEC/AAAAAAAAQD8AAEC/AAAAAAAAoD8AAAC/AAAAAAAAoD8AAEC/AACAPgAAoD8AAEC/AACAPgAAoD8AAAC/AACAPgAAoD8AAAC/AACAPgAAoD8AAEC/AACAPgAAQD8AAEC/AACAPgAAQD8AAAC/AACAPgAAQD8AAAC/AAAAAAAAQD8AAAC/AAAAAAAAoD8AAAC/AACAPgAAoD8AAAC//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+//////wAA/7//////AAD/v/////8AAP+//////wAA/78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//v/9/AAD//////38AAP//////fwAA//////9/AAD//////3////9//7//f////3//v/9/////f/+//3////9//7////9//////////3//////////f/////////9///////9//3////+//3//f////7//f/9/////v/9//3////+/")
 }]
 
-[node name="Door_node" type="Node3D" unique_id=1382304924 node_paths=PackedStringArray("keypad")]
+[node name="Door_node" type="Node3D" unique_id=1382304924 node_paths=PackedStringArray("keypads")]
 script = ExtResource("1_uxmdf")
 powered = false
 locked = true
-keypad = NodePath("Area3D")
+keypads = [NodePath("Area3D"), NodePath("Area3D2")]
 metadata/_custom_type_script = "uid://sl5hr8a23wck"
 
 [node name="Area3D" type="Area3D" parent="." unique_id=889677661 node_paths=PackedStringArray("door_node")]
@@ -84,6 +85,7 @@ mesh = SubResource("ArrayMesh_1ccxk")
 
 [node name="Door" type="StaticBody3D" parent="." unique_id=1297357906]
 script = ExtResource("2_2aaha")
+lockes_on_close = true
 metadata/_custom_type_script = "uid://bhldqf2fua223"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Door" unique_id=1415963027]
@@ -98,3 +100,24 @@ mesh = SubResource("ArrayMesh_uxmdf")
 stream = ExtResource("6_1ccxk")
 volume_db = -12.0
 bus = &"Sfx"
+
+[node name="stuck" type="AudioStreamPlayer3D" parent="Door" unique_id=60961303]
+stream = ExtResource("7_7h7l7")
+volume_db = -12.0
+max_polyphony = 2
+bus = &"Sfx"
+
+[node name="Area3D2" type="Area3D" parent="." unique_id=2076424790 node_paths=PackedStringArray("door_node")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 1.678, 1.112)
+collision_layer = 4
+collision_mask = 4
+script = ExtResource("2_8im7v")
+door_node = NodePath("..")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D2" unique_id=405547680]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15628052, 0.0793457, 0.080444336)
+shape = SubResource("BoxShape3D_m8u4e")
+
+[node name="entity_0_mesh_instance" type="MeshInstance3D" parent="Area3D2" unique_id=1857529111]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6776631, 1.8882787)
+mesh = SubResource("ArrayMesh_1ccxk")

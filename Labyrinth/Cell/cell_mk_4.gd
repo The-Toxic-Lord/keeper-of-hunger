@@ -15,6 +15,7 @@ var ceil_vertex : PackedVector3Array
 var wall_vertex : Array = []
 var resolution : int
 var walls : Array[Labyrinth_Wall] = []
+var cell_height : float
 
 func make_mesh(corner_hardness : Dictionary[Vector2i, float], count : int,
  height : float, cell_size : float,
@@ -87,6 +88,8 @@ func add_elevation(noise : FastNoiseLite, height : float, flat_zones : Dictionar
 			zone_center = zone
 			zone_lenght = flat_zones[zone]
 			break
+	
+	cell_height = noise.get_noise_2d(position.x, position.z) * height
 	
 	%Floor.mesh = generator.change_floor_elevation(%Floor.mesh, noise, height, position, \
 	elevation_line, zone_center, zone_lenght)

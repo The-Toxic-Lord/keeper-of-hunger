@@ -8,4 +8,5 @@ name = "Cave map"
 item_scene_path = "res://Items/Item_scene/map.tscn"
 hand_scene_r = Transform3D(-0.12940955, -0.48296297, -0.8660254, -0.9659258, 0.25881907, 0, 0.22414389, 0.83651626, -0.50000006, 0.025401235, 0.03368652, -0.12946248)
 hand_scene_l = Transform3D(0.18301272, 0.68301266, -0.70710677, -0.9659258, 0.25881907, 0, 0.18301272, 0.68301266, 0.70710677, 0.016477704, 0.062951446, -0.10497549)
+used_on_activation = false
 metadata/_custom_type_script = "uid://3ka35ykxowgl"

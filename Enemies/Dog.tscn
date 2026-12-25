@@ -9,12 +9,15 @@
 [ext_resource type="BehaviorTree" uid="uid://cmwgxixujifdq" path="res://Enemies/Chase_bt.tres" id="7_31o5x"]
 [ext_resource type="Script" uid="uid://bi67wxv55p71x" path="res://Enemies/chase_bt.gd" id="7_64q3d"]
 [ext_resource type="AudioStream" uid="uid://k1qr1dk01vju" path="res://Sound/Horror Sound Library/Horror Sound Library/Wav/Monster_00.wav" id="9_ryij8"]
+[ext_resource type="BehaviorTree" uid="uid://cjtux2gbuj8qw" path="res://Enemies/Door_break_bt.tres" id="9_y363m"]
+[ext_resource type="Script" uid="uid://b150cfy5naqyr" path="res://Enemies/door_break_bt.gd" id="10_d8icv"]
 [ext_resource type="AudioStream" uid="uid://bay774xoyxm3u" path="res://Sound/Horror Sound Library/Horror Sound Library/Wav/Monster_01.wav" id="10_lytl8"]
 [ext_resource type="PackedScene" uid="uid://sp0sumyt6l1y" path="res://Sound/footsteps.tscn" id="11_lv5m6"]
+[ext_resource type="Script" uid="uid://ch78xjccti37" path="res://Enemies/hitbox.gd" id="12_a0pj5"]
 
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vwy4y"]
-radius = 0.6230469
-height = 2.6186523
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vrhms"]
+radius = 0.1
+height = 2.5
 
 [sub_resource type="BlackboardPlan" id="BlackboardPlan_2w7mt"]
 var/nav_target_reached/name = &"nav_target_reached"
@@ -58,6 +61,10 @@ binding/attack_cooldown = NodePath("../..:until_attack")
 binding/attack_distance = NodePath("../..:target_distance")
 binding/max_attack_dist = NodePath("../..:attack_distance")
 
+[sub_resource type="BlackboardPlan" id="BlackboardPlan_a0pj5"]
+binding/attack_cooldown = NodePath("../..:until_attack")
+binding/door_open = NodePath(".:door_open")
+
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_y4tpp"]
 animation = &"Walk"
 
@@ -87,7 +94,6 @@ animation = &"Idle"
 [sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_0b7qh"]
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_vwy4y"]
-graph_offset = Vector2(-362.5114, 63.570374)
 nodes/output/position = Vector2(1340, 640)
 nodes/walk_blend/node = SubResource("AnimationNodeBlend2_0b7qh")
 nodes/walk_blend/position = Vector2(-400, -80)
@@ -117,12 +123,11 @@ node_connections = [&"output", 0, &"OneShot", &"walk_blend", 0, &"Animation", &"
 height = 1.5
 radius = 7.0
 
-[sub_resource type="SphereShape3D" id="SphereShape3D_lv5m6"]
-radius = 0.1
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vwy4y"]
+radius = 0.6230469
+height = 2.6186523
 
 [node name="Dog_body" type="CharacterBody3D" unique_id=1825636428]
-collision_layer = 32
-collision_mask = 32
 script = ExtResource("1_y4tpp")
 sprint_speed = 9.0
 attack_distance = 3.0
@@ -131,27 +136,31 @@ damage = 20.0
 initial_state = "play_dead"
 step_delay = 0.25
 
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1341841228]
+transform = Transform3D(0, -4.371139e-08, 1, 1, -4.371139e-08, -3.5527137e-15, 4.3711392e-08, 1, 4.3711385e-08, 5.7750604e-09, 0.38700128, -0.12881462)
+shape = SubResource("CapsuleShape3D_vrhms")
+
 [node name="Dog" parent="." unique_id=364429937 instance=ExtResource("1_w30k1")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
 [node name="Skeleton3D" parent="Dog/Armature" parent_id_path=PackedInt32Array(364429937, 1255540747) index="0" unique_id=1143547479]
-bones/0/position = Vector3(1.192946e-13, 5.688847, -3.6371214)
+bones/0/position = Vector3(-2.233798e-13, 5.867747, -3.6470604)
 bones/0/rotation = Quaternion(0.7478973, -3.1653354e-07, -3.566278e-07, 0.6638144)
 bones/1/rotation = Quaternion(-8.568168e-08, 3.280709e-12, 7.993328e-14, 1)
-bones/2/rotation = Quaternion(-0.100571685, -1.1584185e-07, 1.2465674e-07, 0.9949299)
-bones/3/rotation = Quaternion(0.01465609, -0.07019513, 0.36071426, 0.9299157)
-bones/4/rotation = Quaternion(0.44210386, -0.030261416, 0.16869429, 0.88043785)
-bones/5/rotation = Quaternion(0.44210368, 0.03026218, -0.16869456, 0.8804378)
+bones/2/rotation = Quaternion(-0.12654787, -1.235176e-07, 1.0384397e-07, 0.9919606)
+bones/3/rotation = Quaternion(0.015386763, -0.041245475, 0.21194941, 0.97628874)
+bones/4/rotation = Quaternion(0.45988297, -0.0208315, 0.16041034, 0.8731222)
+bones/5/rotation = Quaternion(0.45988744, 0.020830134, -0.16040881, 0.87312007)
 bones/6/rotation = Quaternion(0.9992315, 5.1537682e-14, -9.529557e-07, -0.039196398)
-bones/8/rotation = Quaternion(0.91274256, -0.07590515, 0.04571224, 0.39881068)
-bones/9/rotation = Quaternion(0.91274244, 0.07590553, -0.04571311, 0.3988106)
-bones/10/position = Vector3(-1.0993387, 2.2696316, -4.7856784)
+bones/8/rotation = Quaternion(0.90348476, -0.07363294, 0.042484883, 0.42010537)
+bones/9/rotation = Quaternion(0.9034848, 0.073633336, -0.04248575, 0.4201052)
+bones/10/position = Vector3(-1.0790976, 2.3338392, -4.698281)
 bones/10/rotation = Quaternion(0.9982678, -0.03286022, -0.027197517, -0.040520098)
-bones/11/position = Vector3(1.0993383, 2.269631, -4.7856784)
+bones/11/position = Vector3(1.0790974, 2.3338377, -4.698281)
 bones/11/rotation = Quaternion(0.9982678, 0.03286022, 0.027197517, -0.040520098)
-bones/12/position = Vector3(-1.329562, 1.9798648, 3.9282215)
+bones/12/position = Vector3(-1.275722, 2.1045241, 3.852951)
 bones/12/rotation = Quaternion(0.9844658, -0.03459276, 0.105427995, 0.13607149)
-bones/13/position = Vector3(1.329561, 1.9798665, 3.9282205)
+bones/13/position = Vector3(1.2757217, 2.1045253, 3.8529499)
 bones/13/rotation = Quaternion(0.9844658, 0.03459276, -0.105427995, 0.13607149)
 bones/14/position = Vector3(-1.051414, 2.443919, -4.5799785)
 bones/14/rotation = Quaternion(-0.69832706, 0.02736213, -0.026733194, 0.7147559)
@@ -161,10 +170,6 @@ bones/16/position = Vector3(-1.2295842, 2.2356343, 3.7870982)
 bones/16/rotation = Quaternion(-0.7035344, 0.10545736, -0.106809326, 0.6946293)
 bones/17/position = Vector3(1.2295842, 2.2356343, 3.7870982)
 bones/17/rotation = Quaternion(-0.7035344, -0.10545736, 0.106809326, 0.6946293)
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=681834080]
-transform = Transform3D(-4.371139e-08, 0, 1, 1, -4.3711385e-08, 4.371139e-08, 4.371139e-08, 1, 0, 5.293956e-23, 0.603243, -0.19213507)
-shape = SubResource("CapsuleShape3D_vwy4y")
 
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=554840498]
 path_height_offset = 0.5
@@ -188,6 +193,11 @@ script = ExtResource("4_0b7qh")
 behavior_tree = ExtResource("7_31o5x")
 blackboard_plan = SubResource("BlackboardPlan_0b7qh")
 script = ExtResource("7_64q3d")
+
+[node name="Door_break_bt" type="BTState" parent="Enemy_SM" unique_id=1476567720]
+behavior_tree = ExtResource("9_y363m")
+blackboard_plan = SubResource("BlackboardPlan_a0pj5")
+script = ExtResource("10_d8icv")
 
 [node name="AnimationTree" type="AnimationTree" parent="." unique_id=904664360]
 root_node = NodePath("../Dog")
@@ -233,11 +243,20 @@ unit_size = 30.0
 max_distance = 30.0
 max_polyphony = 4
 
-[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=77271054]
+[node name="CharacterBody3D" type="Area3D" parent="." unique_id=1427158956 node_paths=PackedStringArray("enemy")]
+collision_layer = 32
+collision_mask = 32
+script = ExtResource("12_a0pj5")
+enemy = NodePath("..")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=1341841228]
-transform = Transform3D(-4.371139e-08, 0, 1, -8.742278e-08, -1, -1.9106855e-15, 1, -8.742278e-08, 4.371139e-08, 5.293956e-23, 0.38700128, 0.0033033658)
-shape = SubResource("SphereShape3D_lv5m6")
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="CharacterBody3D" unique_id=681834080]
+transform = Transform3D(-4.371139e-08, 0, 1, 1, -4.3711385e-08, 4.371139e-08, 4.371139e-08, 1, 0, 5.293956e-23, 0.603243, -0.19213507)
+shape = SubResource("CapsuleShape3D_vwy4y")
+
+[node name="Door_check" type="RayCast3D" parent="." unique_id=344562336]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78605616, 1.0049334)
+target_position = Vector3(0, 0, -3)
+collision_mask = 4
 
 [connection signal="body_exited" from="play_dead" to="." method="play_dead_stop"]
 

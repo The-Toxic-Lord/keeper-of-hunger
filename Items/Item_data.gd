@@ -11,7 +11,7 @@ class_name Item_data
 
 enum Size { MICRO, SMALL, MEDIUM, BIG }
 @export var size := Size.SMALL
-
+@export var used_on_activation := true
 var item_node : Item_scene
 var item_slot : Item_slot
 

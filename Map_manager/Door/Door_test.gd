@@ -25,9 +25,14 @@ signal close
 @export var tween_ease : Tween.EaseType = Tween.EaseType.EASE_IN_OUT
 @export var tween_trans : Tween.TransitionType = Tween.TransitionType.TRANS_LINEAR
 
+@export var door_health := 80.0
+@export var lockes_on_close := false
+@export var broken := false
+
 var tween : Tween
 
 var sfx_player : AudioStreamPlayer3D
+var stuck: AudioStreamPlayer3D
 
 func _ready() -> void:
 	position = Vector3.ZERO
@@ -36,11 +41,21 @@ func _ready() -> void:
 	set_collision_mask_value(3, true)
 	if find_child("AudioStreamPlayer3D") != null:
 		sfx_player = find_child("AudioStreamPlayer3D")
+	if find_child("stuck") != null:
+		stuck = find_child("stuck")
 
 func switch():
 	if !powered:
+		if stuck:
+			stuck.play()
 		return
 	if locked:
+		if stuck:
+			stuck.play()
+		return
+	if broken:
+		if stuck:
+			stuck.play()
 		return
 	var delta := switch_time
 	if tween and tween.is_running():
@@ -51,10 +66,11 @@ func switch():
 	tween.set_trans(tween_trans)
 	var targ_q : Quaternion = q_closed if opened else q_open
 	var pos : Vector3 = Vector3.ZERO if opened else pos_open
-	tween.set_parallel()
 	tween.tween_property(self, "quaternion", targ_q, delta)
-	tween.tween_property(self, "position", pos, delta)
+	tween.parallel().tween_property(self, "position", pos, delta)
 	opened = !opened
+	if !opened and lockes_on_close:
+		locked = true
 	tween.tween_callback(send_signal)
 	if sfx_player != null:
 		sfx_player.play()
@@ -68,6 +84,22 @@ func send_signal():
 		open.emit()
 	else:
 		close.emit()
+
+func hit(value : float):
+	if broken:
+		return
+	stuck.play()
+	door_health -= value
+	if door_health <= 0.0:
+		if opened:
+			broken = true
+			return
+		locked = false
+		powered = true
+		switch()
+		await get_tree().process_frame
+		broken = true
+
 
 
 

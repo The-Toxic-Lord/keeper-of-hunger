@@ -1,0 +1,63 @@
+[gd_resource type="BehaviorTree" format=3 uid="uid://cjtux2gbuj8qw"]
+
+[sub_resource type="BlackboardPlan" id="BlackboardPlan_y363m"]
+var/attack_cooldown/name = &"attack_cooldown"
+var/attack_cooldown/type = 3
+var/attack_cooldown/value = 0.0
+var/attack_cooldown/hint = 0
+var/attack_cooldown/hint_string = ""
+var/door_open/name = &"door_open"
+var/door_open/type = 1
+var/door_open/value = false
+var/door_open/hint = 0
+var/door_open/hint_string = ""
+
+[sub_resource type="BBVariant" id="BBVariant_464at"]
+type = 1
+saved_value = true
+resource_name = "true"
+
+[sub_resource type="BTCheckVar" id="BTCheckVar_1lfvj"]
+variable = &"door_open"
+value = SubResource("BBVariant_464at")
+
+[sub_resource type="BBNode" id="BBNode_464at"]
+saved_value = NodePath("Enemy_SM/Door_break_bt")
+resource_name = "Enemy_SM/Door_break_bt"
+
+[sub_resource type="BTCallMethod" id="BTCallMethod_8ul3l"]
+node = SubResource("BBNode_464at")
+method = &"door_broken"
+
+[sub_resource type="BTSequence" id="BTSequence_8ul3l"]
+custom_name = "Check_door_open"
+children = [SubResource("BTCheckVar_1lfvj"), SubResource("BTCallMethod_8ul3l")]
+
+[sub_resource type="BBVariant" id="BBVariant_8ul3l"]
+type = 3
+saved_value = 0.0
+resource_name = "<null>"
+
+[sub_resource type="BTCheckVar" id="BTCheckVar_464at"]
+variable = &"attack_cooldown"
+check_type = 2
+value = SubResource("BBVariant_8ul3l")
+
+[sub_resource type="BBNode" id="BBNode_8ul3l"]
+saved_value = NodePath(".")
+resource_name = "."
+
+[sub_resource type="BTCallMethod" id="BTCallMethod_464at"]
+node = SubResource("BBNode_8ul3l")
+method = &"do_attack"
+
+[sub_resource type="BTSequence" id="BTSequence_1lfvj"]
+custom_name = "Check_cooldown"
+children = [SubResource("BTCheckVar_464at"), SubResource("BTCallMethod_464at")]
+
+[sub_resource type="BTSelector" id="BTSelector_8ul3l"]
+children = [SubResource("BTSequence_8ul3l"), SubResource("BTSequence_1lfvj")]
+
+[resource]
+blackboard_plan = SubResource("BlackboardPlan_y363m")
+root_task = SubResource("BTSelector_8ul3l")

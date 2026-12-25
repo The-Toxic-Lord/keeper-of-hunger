@@ -97,7 +97,8 @@ func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("menu"):
 		if settings.visible:
 			get_tree().paused = false
-			settings.hide()
+			settings._on_back_pressed()
+			#settings.hide()
 			Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 		else:
 			get_tree().paused = true

@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://ik1mp0lyi7ed"]
+
+[ext_resource type="PackedScene" uid="uid://cjv685mw7jm1k" path="res://Blender/my stuff/Altar/Altar.glb" id="1_0f1aw"]
+[ext_resource type="Script" uid="uid://fwfaw2xpuge0" path="res://Labyrinth/altar.gd" id="1_xsc7a"]
+[ext_resource type="Texture2D" uid="uid://cjhws068qd67a" path="res://Trenchbroom/textures/screamingbrainstudios/SBS - Tiny Texture Pack 2 - 128x128/128x128/Stone/Stone_11-128x128.png" id="2_kjdg2"]
+[ext_resource type="Shader" uid="uid://tmgy67r1io2u" path="res://Labyrinth/black_hole.gdshader" id="3_wy0by"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5rrme"]
+albedo_color = Color(0.69135684, 0.6913568, 0.69135684, 1)
+albedo_texture = ExtResource("2_kjdg2")
+uv1_triplanar = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kjdg2"]
+size = Vector3(1, 1.4003296, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vrhms"]
+resource_local_to_scene = true
+render_priority = 0
+shader = ExtResource("3_wy0by")
+shader_parameter/scale = 1.0
+
+[sub_resource type="SphereMesh" id="SphereMesh_vrhms"]
+
+[sub_resource type="Animation" id="Animation_xsc7a"]
+resource_name = "collapse"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MeshInstance3D:material_override:shader_parameter/scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6, 0.8, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [1.0, 0.2, 1.5, 0.2, 1.5, 1.0, 0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0w13r"]
+_data = {
+&"collapse": SubResource("Animation_xsc7a")
+}
+
+[node name="Altar" type="StaticBody3D" unique_id=1001015962]
+collision_layer = 33
+collision_mask = 33
+script = ExtResource("1_xsc7a")
+
+[node name="Altar" parent="." unique_id=1295078616 instance=ExtResource("1_0f1aw")]
+
+[node name="Cube" parent="Altar" index="0" unique_id=1167911276]
+material_override = SubResource("StandardMaterial3D_5rrme")
+
+[node name="Cube_001" parent="Altar" index="1" unique_id=527195516]
+material_override = SubResource("StandardMaterial3D_5rrme")
+
+[node name="Cylinder" parent="Altar" index="2" unique_id=1771165335]
+material_override = SubResource("StandardMaterial3D_5rrme")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1679041793]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.70259786, 0)
+shape = SubResource("BoxShape3D_kjdg2")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=389824352]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.98927516, 0)
+material_override = SubResource("ShaderMaterial_vrhms")
+mesh = SubResource("SphereMesh_vrhms")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1426460005]
+libraries/ = SubResource("AnimationLibrary_0w13r")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=1869122823]
+bus = &"Altar"
+
+[editable path="Altar"]

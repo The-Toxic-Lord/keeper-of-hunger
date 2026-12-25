@@ -11,4 +11,5 @@ hand_scene_r = Transform3D(1.1302807e-08, -1.0000001, 6.232532e-09, -0.86602545,
 hand_scene_l = Transform3D(3.090862e-08, -1, 3.090862e-08, -0.70710677, -4.371139e-08, -0.70710677, 0.70710677, 0, -0.70710677, -0.3625077, -0.14288986, -0.21999675)
 icon = ExtResource("1_wk81v")
 size = 0
+used_on_activation = false
 metadata/_custom_type_script = "uid://3ka35ykxowgl"

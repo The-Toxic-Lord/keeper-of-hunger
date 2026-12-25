@@ -14,6 +14,7 @@ class_name Enemy
 @onready var idle: BTState = $Enemy_SM/Idle
 @onready var patrol_bt: BTState = $Enemy_SM/Patrol_bt
 @onready var chase_bt: BTState = $Enemy_SM/Chase_bt
+@onready var door_break_bt: Door_break_bt = $Enemy_SM/Door_break_bt
 
 @export var patrol_targets : Array[Node3D] = []
 
@@ -61,6 +62,11 @@ func _init_state_machine():
 	enemy_hsm.add_transition(patrol_bt, chase_bt, &"patrol_chase")
 	enemy_hsm.add_transition(chase_bt, idle, &"chase_rest")
 	enemy_hsm.add_transition(idle, chase_bt, &"idle_chase")
+	
+	enemy_hsm.add_transition(chase_bt, door_break_bt, &"chase_door")
+	enemy_hsm.add_transition(door_break_bt, chase_bt, &"door_chase")
+	enemy_hsm.add_transition(patrol_bt, door_break_bt, &"patrol_door")
+	enemy_hsm.add_transition(door_break_bt, patrol_bt, &"door_patrol")
 
 func start():
 	if rise:
@@ -81,8 +87,11 @@ func _physics_process(delta: float) -> void:
 		return
 	if chasing:
 		energy_left -= delta * energy_cost
+	if chasing or door != null:
 		if until_attack > 0:
 			until_attack -= delta
+	if door:
+		door_break_bt.door_open = door.opened
 	if nav.is_navigation_finished():
 		set_target(target.global_position)
 		nav_target_reached = true
@@ -103,6 +112,7 @@ func _physics_process(delta: float) -> void:
 	
 	velocity = current_agent_position.direction_to(next_path_position) * speed
 	move_and_slide()
+	check_for_doors()
 
 func set_target(target_pos : Vector3):
 	if (nav.target_position - target_pos).length() < 1.0:
@@ -151,7 +161,7 @@ func set_new_patrol_target():
 			target = patrol_targets.pick_random()
 	else:
 		target = ObjectLink.map_manager.find_patrol_node_closest()
-		if (target.global_position - global_position).length() < 10.0:
+		if (target.global_position - global_position).length() < 1.0:
 			target = patrol_targets.pick_random()
 	set_target(target.global_position)
 	nav_target_reached = false
@@ -163,7 +173,10 @@ func do_attack():
 	animation_tree.set("parameters/OneShot/request", 1)
 	until_attack = attack_cooldown
 	await get_tree().create_timer(0.1).timeout
-	ObjectLink.player.hit(damage)
+	if chasing:
+		ObjectLink.player.hit(damage)
+	elif door != null:
+		door.hit(damage)
 
 var stunned_timer : Timer
 func stun(time : float = 5.0):
@@ -193,17 +206,20 @@ func hit(value := 0.0):
 	if dies_on_hit:
 		var tween := create_tween()
 		tween.tween_property(animation_tree, "parameters/play_dead/blend_amount", 1.0, 0.5)
-		await stun(1)
+		await stun(30)
 		if rise:
 			tween = create_tween()
 			tween.tween_property(animation_tree, "parameters/play_dead/blend_amount", 0.0, 0.5)
 		else:
 			start()
 	else:
-		await stun(10)
+		if ObjectLink.altars_left != 0:
+			await stun(stun_time)
+		else:
+			die()
 	killed = false
 
-
+var stun_time := 10.0
 
 func _on_hunger_3_body_entered(body: Node3D) -> void:
 	if body is Player:
@@ -251,8 +267,48 @@ func handle_step_sfx(delta : float, speed := 0.0):
 func set_to_idle():
 	enemy_hsm.change_active_state(idle)
 
+func die():
+	set_physics_process(false)
+	animation_tree.active = false
+	var animation_player: AnimationPlayer = $Ded/AnimationPlayer
+	
+	#animation_player.play("")
+	detection.play()
+	
+	#await animation_player.animation_finished
+	ObjectLink.map_manager.ambient.stop()
+	DialogueBalloon.start(preload("res://Dialogue stuff/All_stuff.dialogue"), "win")
+	await DialogueManager.dialogue_ended
+	ObjectLink.player.win()
 
 
+@export var door : Door_test
+@onready var door_check: RayCast3D = $Door_check
+func check_for_doors():
+	if door != null:
+		return
+	if !door_check.is_colliding():
+		enable_collision()
+		return
+	var targ = door_check.get_collider()
+	if targ is Door_test:
+		if targ.opened:
+			disable_collision()
+			return
+		door = targ
+		enemy_hsm.change_active_state(door_break_bt)
+
+func disable_collision():
+	if collision_layer == 0:
+		return
+	collision_layer = 0
+	collision_mask = 0
+
+func enable_collision():
+	if collision_layer == 1:
+		return
+	collision_layer = 1
+	collision_mask = 1
 
 
 #

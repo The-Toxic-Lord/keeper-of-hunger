@@ -706,6 +706,7 @@ func better_connect_rooms_path(room_1 : Room_Data, room_2 : Room_Data):
 func load_map_data() -> void:
 	await %Labyrinth_map.transfer(nodes_hardness)
 	labyrinth_map.rooms = rooms
+	labyrinth_map.lab_size = lab_size
 
 func check_map_standarts() -> bool:
 	var a := AStarGrid2D.new()

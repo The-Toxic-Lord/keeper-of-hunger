@@ -410,6 +410,23 @@ func win():
 	ResourceSaver.save(save, save_path)
 	get_tree().quit()
 
+func hand_remove_item(hand : Item_slot):
+	can_move_items = false
+	var hand_node : Node3D
+	if hand == ObjectLink.hand_left:
+		hand_node = hand_left
+	else:
+		hand_node = hand_right
+	
+	await remove_item(hand_node, hand.item_data.back())
+	await hand.remove_item()
+	if hand.item_data.is_empty():
+		can_move_items = true
+		return
+	await hand_back(hand_node, hand.item_data.back())
+	can_move_items = true
+
+
 
 
 

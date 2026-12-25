@@ -2,6 +2,7 @@ extends TileMapLayer
 
 class_name Labyrinth_map
 
+var lab_size : Vector2i
 var nodes_hardness : Dictionary[Vector2i, float] = {}
 var rooms : Array[Room_Data] = []
 
