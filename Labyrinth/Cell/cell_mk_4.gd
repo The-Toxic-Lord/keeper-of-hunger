@@ -89,7 +89,11 @@ func add_elevation(noise : FastNoiseLite, height : float, flat_zones : Dictionar
 			zone_lenght = flat_zones[zone]
 			break
 	
+	
 	cell_height = noise.get_noise_2d(position.x, position.z) * height
+	if zone_center != Vector3.ZERO:
+		cell_height = 0.0
+	
 	
 	%Floor.mesh = generator.change_floor_elevation(%Floor.mesh, noise, height, position, \
 	elevation_line, zone_center, zone_lenght)

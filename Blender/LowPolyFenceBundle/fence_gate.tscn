@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://bhldqf2fua223" path="res://Map_manager/Door/Door_test.gd" id="2_jg28l"]
 [ext_resource type="Material" uid="uid://txht86wmjo5g" path="res://Map_manager/Fence_generator/snow_test_material.tres" id="3_0e8uu"]
 [ext_resource type="ArrayMesh" uid="uid://da40efl8hrs4b" path="res://Blender/LowPolyFenceBundle/gate.tres" id="4_jutpf"]
+[ext_resource type="AudioStream" uid="uid://bhywtumefkk2k" path="res://Sound/SFX/slam_04.ogg" id="5_0e8uu"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vbp46"]
 size = Vector3(3.9422607, 2.4882813, 0.25915527)
@@ -26,3 +27,9 @@ mesh = ExtResource("4_jutpf")
 [node name="entity_0_brush_0_collision_shape" type="CollisionShape3D" parent="Door" unique_id=709173979]
 transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -2.0075922, 0.7441406, -0.009210153)
 shape = SubResource("BoxShape3D_vbp46")
+
+[node name="stuck" type="AudioStreamPlayer3D" parent="Door" unique_id=710120276]
+stream = ExtResource("5_0e8uu")
+volume_db = -12.0
+max_polyphony = 2
+bus = &"Sfx"

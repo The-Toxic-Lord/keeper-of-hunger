@@ -19,8 +19,8 @@ shader_parameter/grain = 0.0
 shader_parameter/vignette = 0.0
 
 [node name="Node3D" type="CharacterBody3D" unique_id=1427418035]
-collision_layer = 9
-collision_mask = 9
+collision_layer = 393
+collision_mask = 393
 script = ExtResource("1_nkjqh")
 stamina_cooldown = 5.0
 

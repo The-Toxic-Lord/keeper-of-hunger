@@ -92,6 +92,7 @@ func _physics_process(delta: float) -> void:
 			until_attack -= delta
 	if door:
 		door_break_bt.door_open = door.opened
+		return
 	if nav.is_navigation_finished():
 		set_target(target.global_position)
 		nav_target_reached = true
@@ -150,17 +151,18 @@ func detect_player():
 	
 	player_detected = false
 
+var get_closest := false
 func set_new_patrol_target():
 	#if target and (target.global_position - global_position).length() > 1.0 and target != ObjectLink.player:
 	#	return
-	if dies_on_hit:
+	if dies_on_hit and !get_closest:
 		target = patrol_targets.pick_random()
 		while true:
 			if (target.global_position - global_position).length() > 1.0:
 				break
 			target = patrol_targets.pick_random()
 	else:
-		target = ObjectLink.map_manager.find_patrol_node_closest()
+		target = ObjectLink.map_manager.find_patrol_node_closest(get_closest)
 		if (target.global_position - global_position).length() < 1.0:
 			target = patrol_targets.pick_random()
 	set_target(target.global_position)
@@ -288,12 +290,12 @@ func check_for_doors():
 	if door != null:
 		return
 	if !door_check.is_colliding():
-		enable_collision()
+		#enable_collision()
 		return
 	var targ = door_check.get_collider()
 	if targ is Door_test:
 		if targ.opened:
-			disable_collision()
+			#disable_collision()
 			return
 		door = targ
 		enemy_hsm.change_active_state(door_break_bt)

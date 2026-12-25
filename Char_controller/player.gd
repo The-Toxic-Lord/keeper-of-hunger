@@ -421,6 +421,7 @@ func hand_remove_item(hand : Item_slot):
 	await remove_item(hand_node, hand.item_data.back())
 	await hand.remove_item()
 	if hand.item_data.is_empty():
+		await hand_back(hand_node)
 		can_move_items = true
 		return
 	await hand_back(hand_node, hand.item_data.back())

@@ -26,6 +26,7 @@ signal close
 @export var tween_trans : Tween.TransitionType = Tween.TransitionType.TRANS_LINEAR
 
 @export var door_health := 80.0
+@export var defence := 0.0
 @export var lockes_on_close := false
 @export var broken := false
 
@@ -89,7 +90,7 @@ func hit(value : float):
 	if broken:
 		return
 	stuck.play()
-	door_health -= value
+	door_health -= clampf(value - defence, 0, 9999)
 	if door_health <= 0.0:
 		if opened:
 			broken = true

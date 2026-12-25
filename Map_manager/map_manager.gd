@@ -400,10 +400,13 @@ func _on_weather_manager_stage_change() -> void:
 				spawn_ded(node_pos)
 		4:
 			for enemy in enemies:
+				if enemy.dies_on_hit:
+					enemy.get_closest = true
+			for enemy in enemies:
 				if enemy.name == "Ded":
 					return
 			var node_pos := find_patrol_node_closest()
-			spawn_ded(node_pos)
+			#spawn_ded(node_pos)
 
 func teleport_skip():
 	if weather_manager.prev_stage == 4:
@@ -501,16 +504,28 @@ func generate_labyrinth():
 	await labyrinth.prep(cave_map.entry_v, cave_map.labyrinth_map, cave_map.flat_zones)
 	labyrinth.start()
 
-func find_patrol_node_closest() -> Node3D:
+func find_patrol_node_closest(realy_close := false) -> Node3D:
 	var dist := 999999.0
 	var node_pos : Node3D
 	for node in patrol_nodes:
 		var d : float = (player.global_position - node.global_position).length_squared()
-		if d < dist and d > 800:
-			dist = d
-			node_pos = node
+		if d < dist:
+			if realy_close:
+				dist = d
+				node_pos = node
+			elif d > 800:
+				dist = d
+				node_pos = node
 	return node_pos
 
+@onready var bell: AudioStreamPlayer = $Bell
+
+func add_patrol_nodes(array : Array[Node3D]):
+	patrol_nodes.append_array(array)
+
+func remove_patrol_nodes(array : Array[Node3D]):
+	for node in array:
+		patrol_nodes.erase(node)
 
 
 

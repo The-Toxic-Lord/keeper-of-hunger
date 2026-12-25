@@ -13,7 +13,10 @@ Critical:
 
 -- point arrows
 
+watcher house sound
+
 +- выбивание дверей
+new patrol nodes add when entering plots for the first time
 jump sound
 
 camera FOV sprint

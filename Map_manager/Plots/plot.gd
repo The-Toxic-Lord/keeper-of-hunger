@@ -18,6 +18,8 @@ var item_spawn_nodes: Node3D
 @export var plot_image : Texture2D
 @export var plot_image_name : Texture2D
 
+@export var patrol_nodes : Array[Node3D] = []
+
 func _ready() -> void:
 	if find_child("Item_spawn_nodes") != null:
 		item_spawn_nodes = find_child("Item_spawn_nodes")
@@ -48,7 +50,11 @@ func populate_items():
 		add_child(item_scene)
 		item_scene.position = child.position
 
+func add_patrol(_body):
+	ObjectLink.map_manager.add_patrol_nodes(patrol_nodes)
 
+func remove_patrol(_body):
+	ObjectLink.map_manager.remove_patrol_nodes(patrol_nodes)
 
 
 

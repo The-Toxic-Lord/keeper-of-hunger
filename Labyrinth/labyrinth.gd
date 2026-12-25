@@ -120,20 +120,22 @@ func activate(_ded : Enemy):
 	ded.reparent(self)
 	ded.position = patrol_targets[1].position
 	ded.patrol_targets = patrol_targets
-	await get_tree().create_timer(30).timeout
-	ded.set_physics_process(true)
-	ded.walk_speed = 3
-	ded.sprint_speed = 8
-	ded.stun_time = 5.0
 	ObjectLink.map_manager.ambient.stop()
 	ObjectLink.map_manager.ambient.stream = preload("uid://djlwcpsrvl0pn")
 	ObjectLink.map_manager.ambient.play()
-	
 	var player : Player = ObjectLink.player
 	player.walk_speed = 2.0
 	player.sprint_speed = 6.0
 	player.crouch_speed = 1.0
 	
+	ded.get_closest = true
+	await get_tree().create_timer(30).timeout
+	ded.set_physics_process(true)
+	ded.walk_speed = 3
+	ded.sprint_speed = 8
+	ded.stun_time = 5.0
+	ded.energy_cost = 2.0
+	ObjectLink.map_manager.bell.play()
 
 func calculate_patrol_targets():
 	patrol_targets = []
@@ -257,7 +259,6 @@ func place_arrows():
 			print(dir.angle_to(wall_dir))
 			print()
 			break
-	
 
 
 

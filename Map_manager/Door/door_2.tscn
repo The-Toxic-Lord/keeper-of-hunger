@@ -85,6 +85,7 @@ mesh = SubResource("ArrayMesh_1ccxk")
 
 [node name="Door" type="StaticBody3D" parent="." unique_id=1297357906]
 script = ExtResource("2_2aaha")
+defence = 20.0
 lockes_on_close = true
 metadata/_custom_type_script = "uid://bhldqf2fua223"
 

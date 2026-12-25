@@ -39,6 +39,7 @@
 [ext_resource type="Texture2D" uid="uid://cgo5ns680x8y6" path="res://Blender/Vegetation/Textures/toolbox.png" id="29_h6c68"]
 [ext_resource type="Texture2D" uid="uid://3tk7et0x2f5q" path="res://Blender/Vegetation/Textures/oven.png" id="30_mnh3h"]
 [ext_resource type="Script" uid="uid://c3wh87rajo7ot" path="res://Sound/reverb_data.gd" id="39_rxrvr"]
+[ext_resource type="PackedScene" uid="uid://c8qfnfvd4wjjg" path="res://Map_manager/power_connector.tscn" id="40_3qbib"]
 
 [sub_resource type="NavigationMesh" id="NavigationMesh_vwy4y"]
 vertices = PackedVector3Array(-14.75, 0.5, -8.75, -8.5, 0.5, -8.5, -8.25, 0.5, -10.25, -6, 0.5, -10.25, -6, 0.5, -19.75, -14.75, 0.5, -19.75, -1.5, 0.75, -3, -1.5, 0.75, -1.25, -0.25, 0.75, -1, 4.75, 0.75, -1, 5.5, 0.75, -1.25, 5.75, 0.75, -3.25, -7.5, 0.5, -4, -4.5, 0.5, -4, -4.5, 0.5, -7, -7.5, 0.5, -9.5, 6.5, 0.5, -3, 6.5, 0.5, -1.5, 14.75, 0.5, -1.75, -3.5, 0.5, -9.75, -3.75, 0.5, -7.25, -3.75, 0.5, -10.25, 14.75, 0.5, -19.75, -3.75, 0.5, -3.25, -0.25, 0.75, 0.5, 4.75, 0.75, 0.5, -8.5, 4, -10, -8.5, 4, -3.5, -8.25, 4, -3.5, -3.5, 3.5, -3.5, -3.5, 3.5, -10, -14.75, 0.5, 12, -8.5, 0.5, 11.75, -8.25, 4.25, -3, -8.75, 4, 13, 5.75, 3.75, 12.75, 5.75, 3.75, -2.75, -4.3999996, 4.75, 12.924999, -0.049999237, 3.75, 12.849998, 0.15000057, 3.75, -2.8500004, -5.45, 4.75, -2.9500008, -6.014084, 4.75, 11.510019, -4.4790707, 4.75, 11.521008, -1.5, 1.5, 0.25, -1.5, 0.75, 2, -1, 0.75, 2, -1, 1.5, -0.25, -3, 1.5, 3, -2.75, 1.5, 0.5, -3.5, 1.5, 3, -2.5, 1.5, -0.5, -2.25, 1.5, 0, -7.5, 1.5, 3.5, -7.5, 1.5, 8.5, -6.25, 1.5, 8.75, -3.75, 1.5, 3.5, -2.5, 1.5, -2, -7.5, 1.5, -2, -7.5, 1.5, 2.75, -6.25, 1.5, 11.75, -6.75, 1.5, 12.25, -2.5, 1.5, 12.25, -2.5, 1.5, 3.5, 6.5, 0.5, 11.5, 14.75, 0.5, 11.75, 5.25, 1.5, -0.75, 5.25, 1.5, 10.75, 5.75, 1.5, 10.75, 5.75, 1.5, -0.75, -0.25, 0.75, 2, -1.5, 0.75, 10, 4.75, 0.75, 9.75, 5.75, 0.5, 13.5, 5.5, 0.75, 11.5, 4.75, 0.75, 11.25, -2, 0.5, 13.5, -3.5, 0.5, 13.5, -3.25, 0.5, 19.75, -1.5, 0.75, 13, 6, 0.5, 19.75, 6.5, 0.5, 13, 14.75, 0.5, 19.75, -8.25, 0.5, 13.5, -14.75, 0.5, 19.75)
@@ -1034,10 +1035,15 @@ size = Vector3(0.96358883, 2.934204, 11.986989)
 [sub_resource type="BoxShape3D" id="BoxShape3D_tvbnu"]
 size = Vector3(6.2344933, 2.934204, 15.630524)
 
-[node name="Guard plot" type="Node3D" unique_id=1710766497 node_paths=PackedStringArray("plot_num")]
+[sub_resource type="BoxShape3D" id="BoxShape3D_wnod0"]
+size = Vector3(30, 100, 40)
+
+[node name="Guard plot" type="Node3D" unique_id=1710766497 node_paths=PackedStringArray("power_connector", "plot_num", "patrol_nodes")]
 script = ExtResource("1_eenqj")
+power_connector = NodePath("Power_connector")
 has_fence = false
 plot_num = NodePath("Plot_number")
+patrol_nodes = [NodePath("Node3D"), NodePath("Node3D2")]
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=2117367781]
 visible = false
@@ -1447,5 +1453,24 @@ wet = 0.05
 [node name="CollisionShape3D" type="CollisionShape3D" parent="sound/reverb_2" unique_id=684425106]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.132207, 1.6757538, 5.164627)
 shape = SubResource("BoxShape3D_tvbnu")
+
+[node name="Area3D2" type="Area3D" parent="." unique_id=2094669055]
+collision_layer = 256
+collision_mask = 256
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D2" unique_id=1756881024]
+shape = SubResource("BoxShape3D_wnod0")
+
+[node name="Node3D" type="Node3D" parent="." unique_id=509302710]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25494832, 0)
+
+[node name="Node3D2" type="Node3D" parent="." unique_id=1455435570]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.588204, 1.0374315, 9)
+
+[node name="Power_connector" parent="." unique_id=1368253104 instance=ExtResource("40_3qbib")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -5.590094, 3.2549908, 13)
+
+[connection signal="body_entered" from="Area3D2" to="." method="add_patrol"]
+[connection signal="body_exited" from="Area3D2" to="." method="remove_patrol"]
 
 [editable path="Base"]

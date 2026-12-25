@@ -240,10 +240,14 @@ hand_scene_l = Transform3D(3.090862e-08, -1, 3.090862e-08, -0.70710677, -4.37113
 size = 0
 metadata/_custom_type_script = "uid://3ka35ykxowgl"
 
-[node name="Emtpty_plot" type="Node3D" unique_id=1190620150]
+[sub_resource type="BoxShape3D" id="BoxShape3D_8ul3l"]
+size = Vector3(30, 100, 40)
+
+[node name="Emtpty_plot" type="Node3D" unique_id=1190620150 node_paths=PackedStringArray("patrol_nodes")]
 script = ExtResource("1_nlrjh")
 has_fence = false
 plot_image = ExtResource("2_n1veb")
+patrol_nodes = [NodePath("Node3D")]
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=116595017]
 navigation_mesh = SubResource("NavigationMesh_hw3vm")
@@ -322,3 +326,15 @@ end_position = Vector3(0, 0, -3)
 [node name="NavigationLink3D2" type="NavigationLink3D" parent="." unique_id=532810166]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 19)
 end_position = Vector3(0, 0, 3)
+
+[node name="Node3D" type="Node3D" parent="." unique_id=1042856239]
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1185340554]
+collision_layer = 256
+collision_mask = 256
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=359309721]
+shape = SubResource("BoxShape3D_8ul3l")
+
+[connection signal="body_entered" from="Area3D" to="." method="add_patrol"]
+[connection signal="body_exited" from="Area3D" to="." method="remove_patrol"]
