@@ -30,12 +30,13 @@ func activate():
 	ray_pos.position = Vector3(0, 0, -100)
 	var query := PhysicsRayQueryParameters3D.create(player.camera.global_position, ray_pos.global_position)
 	query.collision_mask = 33
+	query.collide_with_areas = true
 	var space_state = ObjectLink.map_manager.get_world_3d().direct_space_state
 	var result = space_state.intersect_ray(query)
 	ray_pos.queue_free()
 	if !result.has("collider"):
 		return
-	if result["collider"] is Enemy or result["collider"] is Altar:
+	if result["collider"] is Hit_box or result["collider"] is Altar:
 		result["collider"].hit()
 	#elif result["collider"] is Win:
 	#	result["collider"].start()

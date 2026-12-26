@@ -204,6 +204,7 @@ func hit(value := 0.0):
 	if killed:
 		return
 	killed = true
+	player_detected = false
 	#print("Ouch!")
 	if dies_on_hit:
 		var tween := create_tween()
@@ -217,6 +218,7 @@ func hit(value := 0.0):
 	else:
 		if ObjectLink.altars_left != 0:
 			await stun(stun_time)
+			set_to_idle()
 		else:
 			die()
 	killed = false
@@ -242,6 +244,8 @@ func _on_hunger_2_body_exited(body: Node3D) -> void:
 @export var initial_state : String = ""
 var rise := false
 func play_dead_stop(body: Node3D) -> void:
+	if killed:
+		return
 	if rise:
 		return
 	if ObjectLink.player.save.deaths_num == 0:
@@ -270,13 +274,16 @@ func set_to_idle():
 	enemy_hsm.change_active_state(idle)
 
 func die():
+	killed = true
 	set_physics_process(false)
-	animation_tree.active = false
-	var animation_player: AnimationPlayer = $Ded/AnimationPlayer
-	
+	#animation_tree.active = false
+	#var animation_player: AnimationPlayer = $Ded/AnimationPlayer
+	set_to_idle()
+	var tween := create_tween()
+	tween.tween_property(animation_tree, "parameters/fallen/blend_amount", 1.0, 1.0)
 	#animation_player.play("")
 	detection.play()
-	
+	await tween.finished
 	#await animation_player.animation_finished
 	ObjectLink.map_manager.ambient.stop()
 	DialogueBalloon.start(preload("res://Dialogue stuff/All_stuff.dialogue"), "win")

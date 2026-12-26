@@ -303,7 +303,7 @@ func item_moved(item_slot_from : Item_slot, item_slot_to : Item_slot, item : Ite
 		if item_slot_to in [ObjectLink.hand_left, ObjectLink.hand_right]:
 			var hand_to : Node3D = get_hand_from_slot(item_slot_to)
 			if !item_slot_to.item_data.is_empty():
-				await remove_item(hand_to, item_slot_to.item_data.back())
+				await remove_item(hand_to)
 			else:
 				await remove_item(hand_to)
 			await hand_back(hand_to, item)
@@ -349,6 +349,7 @@ func remove_item(hand : Node3D, item : Item_data = null):
 	tween.tween_property(hand, "rotation_degrees", hand.rotation_degrees + Vector3(-40, 0, 0), 0.5)
 	await tween.finished
 	if item:
+		print(item)
 		item.item_node.queue_free()
 
 func hand_back(hand : Node3D, item : Item_data = null):
@@ -439,11 +440,9 @@ func hand_remove_item(hand : Item_slot):
 	
 	await remove_item(hand_node, hand.item_data.back())
 	await hand.remove_item()
-	if hand.item_data.is_empty():
-		await hand_back(hand_node)
-		can_move_items = true
-		return
-	await hand_back(hand_node, hand.item_data.back())
+	if !hand.item_data.is_empty():
+		hand.item_data.back().item_node.show()
+	await hand_back(hand_node)
 	can_move_items = true
 
 

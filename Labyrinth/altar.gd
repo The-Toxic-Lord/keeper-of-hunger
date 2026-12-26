@@ -16,3 +16,4 @@ func hit():
 	$AudioStreamPlayer3D.play()
 	await animation_player.animation_finished
 	ObjectLink.altars_left -= 1
+	ObjectLink.map_manager.labyrinth.ded.player_detected = true

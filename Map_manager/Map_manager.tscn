@@ -42,6 +42,10 @@
 [ext_resource type="Texture2D" uid="uid://dti02wms024k6" path="res://Blender/Vegetation/Textures/Branch_T.png" id="40_8or8f"]
 [ext_resource type="PackedScene" uid="uid://chkn43itsc057" path="res://Labyrinth/labyrinth.tscn" id="41_pcuwa"]
 [ext_resource type="PackedScene" uid="uid://r0s3igm0ijyc" path="res://Labyrinth/cave_map.tscn" id="42_1xg14"]
+[ext_resource type="PackedScene" uid="uid://rn4sogvcb2lu" path="res://Items/Item_scene/rifle.tscn" id="43_8or8f"]
+[ext_resource type="PackedScene" uid="uid://drkvx5s237x6h" path="res://Items/Item_scene/flashlight.tscn" id="44_mikp7"]
+[ext_resource type="PackedScene" uid="uid://bd5baa0ari1k7" path="res://Items/Item_scene/Sandwiche.tscn" id="45_tt2e8"]
+[ext_resource type="PackedScene" uid="uid://beg7yyrlevg7k" path="res://Items/Item_scene/Med_kit.tscn" id="46_l2hqb"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2ea6k"]
 ground_bottom_color = Color(0.89363503, 0.859194, 0.8207843, 1)
@@ -2499,5 +2503,31 @@ render_target_update_mode = 4
 
 [node name="Cave_map" parent="SubViewport" unique_id=658480044 instance=ExtResource("42_1xg14")]
 unique_name_in_owner = true
+
+[node name="Rifle" parent="." unique_id=1903158362 instance=ExtResource("43_8or8f")]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 2.2799516, 0.2101251, 0.03503108)
+charges = 100
+trans = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 2.2799516, 0.2101251, 0.03503108)
+
+[node name="Flashlight" parent="." unique_id=163748841 instance=ExtResource("44_mikp7")]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 3.677, 0, 0.121)
+discharge_speed = 0.01
+trans = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 3.677, 0, 0.121)
+
+[node name="Sandwiche" parent="." unique_id=858463651 instance=ExtResource("45_tt2e8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5115385, 0.08920296, 0.18275249)
+trans = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5115385, 0.08920296, 0.18275249)
+
+[node name="Sandwiche2" parent="." unique_id=1427336350 instance=ExtResource("45_tt2e8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.291581, 0.0892032, 0.07472551)
+trans = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.291581, 0.0892032, 0.07472551)
+
+[node name="Med_kit" parent="." unique_id=1519702716 instance=ExtResource("46_l2hqb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5795527, -0.25, -0.90074944)
+trans = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5795527, -0.25, -0.90074944)
+
+[node name="Sandwiche3" parent="." unique_id=175405596 instance=ExtResource("45_tt2e8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.4958735, 0.08920296, -0.11349559)
+trans = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.4958735, 0.08920296, -0.11349559)
 
 [connection signal="stage_change" from="Managers/Weather_manager" to="." method="_on_weather_manager_stage_change"]
