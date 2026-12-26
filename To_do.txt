@@ -7,17 +7,11 @@ Critical:
 	
 	Coprpses models
 		Hunter
-	Sfx:
-		- door stuck
 	battle plot
 
 -- point arrows
 
-watcher house sound
-
 +- выбивание дверей
-new patrol nodes add when entering plots for the first time
-jump sound
 
 camera FOV sprint
 
@@ -28,8 +22,6 @@ Player UI
 	+- Pockets
 
 fix crouch
-if running back prevent sprint
-при патрулировании если не дошёл до точки и далеко от игрока - выключить колижн
 
 house lamps
 

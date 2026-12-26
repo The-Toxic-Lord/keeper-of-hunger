@@ -95,19 +95,30 @@ func look(pixels: Vector2) -> void:
 
 
 var until_next_step := 0.5
+var is_jumping := false
 func _physics_process(delta: float) -> void:
+	var jump := false
+	var fall := false
+	
+	if is_on_floor():
+		if is_jumping:
+			fall = true
+			is_jumping = false
+		if Input.is_action_just_pressed("crouch"):
+			change_height(crouch_height)
+		elif Input.is_action_just_released("crouch"):
+			change_height(standing_height)
+	
 	if Input.mouse_mode != Input.MOUSE_MODE_CAPTURED and player_ui.is_hidden():
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 	elif Input.is_action_just_pressed("jump"):
 		velocity.y = sqrt(2.0 * get_gravity().length() * jump_height)
+		jump = true
+		is_jumping = true
 
-	if is_on_floor():
-		if Input.is_action_just_pressed("crouch"):
-			change_height(crouch_height)
-		elif Input.is_action_just_released("crouch"):
-			change_height(standing_height)
+	
 
 	var input := Input.get_vector("move_left", "move_right", "move_forward", "move_back")
 	var direction := transform.basis * Vector3(input.x, 0.0, input.y)
@@ -129,7 +140,7 @@ func _physics_process(delta: float) -> void:
 	
 	if direction == Vector3.ZERO:
 		speed = 0.0
-	handle_step_sfx(delta, speed)
+	handle_step_sfx(delta, speed, jump, fall)
 	
 	if height_changing:
 		var cap_shape : CapsuleShape3D = collision_shape_3d.shape
@@ -161,7 +172,15 @@ func _physics_process(delta: float) -> void:
 	else:
 		player_ui.shadow_cross()
 
-func handle_step_sfx(delta : float, speed := 0.0):
+func handle_step_sfx(delta : float, speed := 0.0, jump := false, fall := false):
+	if jump:
+		footsteps.play()
+		until_next_step = 0.5
+		return
+	if fall:
+		footsteps.play()
+		until_next_step = 0.5
+		return
 	if !is_on_floor():
 		return
 	if speed == 0.0:

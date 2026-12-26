@@ -9,6 +9,8 @@ var trail_scene : PackedScene
 func _ready() -> void:
 	super()
 	trail_scene = load("res://Items/Item_scene/rifle_trail.tscn")
+	if Engine.is_editor_hint():
+		return
 	if item_data.loaded:
 		return
 	item_data.charge = charges

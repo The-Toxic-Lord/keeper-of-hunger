@@ -49,6 +49,7 @@
 [ext_resource type="Texture2D" uid="uid://rnbocc74jnd8" path="res://Blender/Vegetation/Textures/BarkDecidious.png" id="47_18rqf"]
 [ext_resource type="Texture2D" uid="uid://dti02wms024k6" path="res://Blender/Vegetation/Textures/Branch_T.png" id="48_cctjm"]
 [ext_resource type="Texture2D" uid="uid://cdjmx5psesdy4" path="res://Blender/Vegetation/Textures/Branch_T2.png" id="49_jk6ya"]
+[ext_resource type="Script" uid="uid://c3wh87rajo7ot" path="res://Sound/reverb_data.gd" id="50_cctjm"]
 
 [sub_resource type="Resource" id="Resource_f8q2r"]
 script = ExtResource("32_5ujkt")
@@ -2049,6 +2050,18 @@ size = Vector3(5.79888, 4.8984375, 24.84536)
 [sub_resource type="BoxShape3D" id="BoxShape3D_8yt24"]
 size = Vector3(30, 100, 40)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_t4vde"]
+size = Vector3(13.291474, 2.74263, 14.219521)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8ul3l"]
+size = Vector3(2.0001147, 6.1983414, 6.8037815)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5xqb6"]
+size = Vector3(14.30876, 15.9066925, 14.21465)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sh4dn"]
+size = Vector3(14.07376, 19.000305, 14.603676)
+
 [node name="Watcher\'s plot" type="Node3D" unique_id=1756335565 node_paths=PackedStringArray("power_connector", "doors", "plot_num", "patrol_nodes")]
 script = ExtResource("1_6vph6")
 power_connector = NodePath("Power_connector")
@@ -3408,6 +3421,39 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5157843, 11.66338, 12.2662
 [node name="NavigationLink3D" type="NavigationLink3D" parent="." unique_id=548334562]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0.5, 16)
 end_position = Vector3(0, 0, 5)
+
+[node name="sound" type="Node3D" parent="." unique_id=1132362938]
+
+[node name="Stone" type="Area3D" parent="sound" unique_id=342543091 groups=["STONE"]]
+collision_layer = 16
+collision_mask = 16
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="sound/Stone" unique_id=128954857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6037164, 1.3294327, 8.540989)
+shape = SubResource("BoxShape3D_t4vde")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="sound/Stone" unique_id=678198671]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.9883795, 3.0572884, 6.5971766)
+shape = SubResource("BoxShape3D_8ul3l")
+
+[node name="Wood" type="Area3D" parent="sound" unique_id=69299 groups=["WOOD"]]
+collision_layer = 16
+collision_mask = 16
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="sound/Wood" unique_id=953477590]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5400743, 11.18188, 8.658039)
+shape = SubResource("BoxShape3D_5xqb6")
+
+[node name="reverb_2" type="Area3D" parent="sound" unique_id=332506531]
+collision_layer = 16
+collision_mask = 16
+script = ExtResource("50_cctjm")
+room_size = 0.1
+wet = 0.05
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="sound/reverb_2" unique_id=931864492]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5313916, 9.708804, 8.453281)
+shape = SubResource("BoxShape3D_sh4dn")
 
 [connection signal="body_entered" from="Area3D2" to="." method="add_patrol"]
 [connection signal="body_exited" from="Area3D2" to="." method="remove_patrol"]

@@ -122,7 +122,7 @@ func set_target(target_pos : Vector3):
 	target_distance = (target_pos - global_position).length()
 
 func detect_player():
-	return false
+	#return false
 	if !rise:
 		return false
 	if player_detected:
